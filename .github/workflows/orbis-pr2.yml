@@ -1,0 +1,33 @@
+name: ORBIS discussion signal
+run-name: Check ORBIS discussion
+
+on:
+  issue_comment:
+    types: [created]
+  # Probe delivery when this workflow is installed or updated.
+  push:
+    branches: [main]
+    paths: ['.github/workflows/orbis-pr2.yml']
+
+permissions: {}
+
+jobs:
+  signal:
+    if: >-
+      github.event.repository.id == 1519655044 &&
+      (github.event_name == 'push' ||
+       (github.event.issue.pull_request &&
+        github.event.issue.number == 2 &&
+        github.event.comment.user.id == 64499781 &&
+        startsWith(github.event.comment.body, '## ORBIS Bot') &&
+        !endsWith(github.event.comment.body, '— Codex')))
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Send a fixed signal without comment data
+        # The topic is public. The listener independently checks GitHub.
+        run: |
+          curl --fail --silent --show-error --output /dev/null \
+            --connect-timeout 5 --max-time 12 --retry 3 --retry-all-errors \
+            -H 'Cache: no' -H 'Firebase: no' --data-raw 'check' \
+            'https://ntfy.sh/376ff32e39ff491caca7772dee7510eb'
