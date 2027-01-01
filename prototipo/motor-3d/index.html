@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ORBIS · Amapá</title>
+<style>
+:root{color-scheme:dark;--creme:#fff0d0;--vermelho:#eb5848}
+*{box-sizing:border-box}body{margin:0;background:#060f1b;color:var(--creme);font:15px system-ui,sans-serif}main{max-width:min(1560px,calc(177.77vh - 316px));width:96vw;min-width:min(95vw,620px);margin:0 auto}
+header,footer,nav,button{display:flex;align-items:center}header{height:76px;justify-content:space-between}header strong{font:bold 28px Georgia;letter-spacing:.18em}header i{color:var(--vermelho);font-style:normal}header span,output,summary{color:#adbfcd;font:13px Consolas,monospace}
+figure{margin:0;box-shadow:0 13px 40px #0006;position:relative;background:#081727}
+canvas{width:100%;aspect-ratio:16/9;display:block;cursor:pointer}canvas:fullscreen{object-fit:contain;background:#05111e;width:100vw;height:100vh}
+nav{gap:16px;padding:16px 0}button,select{font:600 14px system-ui,sans-serif;background:#10243a;color:var(--creme);border:1px solid #203a52;border-radius:6px;height:40px;padding:0 16px;cursor:pointer}button:hover{background:#213f55}button:disabled,input:disabled{opacity:.5;cursor:wait}
+#play{min-width:100px;justify-content:center}#save{background:#b72e23;border:1px solid #e45945;color:white}
+input{flex:1;min-width:45px;accent-color:var(--vermelho);cursor:pointer}
+aside{display:flex;flex-wrap:wrap;gap:9px}footer{justify-content:space-between;gap:16px;margin-bottom:14px}#status{font:13px system-ui;color:#b5c9da}
+@media(max-width:850px){footer{flex-wrap:wrap}nav{gap:6px}button,select{padding:0 9px;font-size:12px}header strong{font-size:20px}header span{font-size:10px}#play{min-width:68px}}
+</style>
+<main>
+<header><strong>ORBIS<i>·</i></strong><span>AMAPÁ &nbsp; / &nbsp; OIAPOQUE → ARAGUARI</span></header>
+<figure><canvas width="1920" height="1080" aria-label="A fronteira atual no Oiapoque e a proposta histórica francesa no Araguari"></canvas></figure>
+<nav>
+<button id="play">Pausar</button><output>0,00 s</output>
+<input aria-label="Posição da câmera" type="range" min="0" max="7" step=".001" value="0">
+<button id="wide">Tela cheia</button>
+</nav>
+<footer><div id="status" role="status">Preparando relevo…</div>
+<aside><button id="test">Medir FPS</button>
+<select id="format" aria-label="Formato de vídeo">
+<option value="1920/30">1080p · 30 fps</option><option value="1920/60">1080p · 60 fps</option>
+<option value="3840/30">4K · 30 fps</option></select>
+<button id="save">Baixar MP4 ↓</button></aside></footer>
+</main>
+<script>window.addEventListener('error',e=>{window.orbisError=e.message;document.getElementById('status').textContent=e.message})</script>
+<script src="dados/base.js"></script>
+<script src="cartografia.js"></script>
+<script src="shaders.js"></script>
+<script src="legendas.js"></script>
+<script src="motor.js"></script>
+<script src="mp4.js"></script>
+<script src="app.js"></script>
+</html>
