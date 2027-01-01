@@ -1,22 +1,23 @@
 # Fontes e indicações para os mapas
 
-[Terceira versão do roteiro](roteiro.md) · [Revisão e escolhas de pauta](revisao.md)
+[Quarta versão do roteiro](roteiro.md) · [Ajustes após a escuta](revisao.md)
 
-**1.397 palavras faladas · 8min45s** a 159,56 palavras por minuto. A contagem exclui linhas de título e separa palavras por espaços. “Lobos-marinhos” conta como uma palavra. Os tempos indicam o início aproximado dos capítulos e dependem da voz aprovada.
+**1.311 palavras faladas · 8min13s** a 159,56 palavras por minuto. A contagem exclui os títulos e separa palavras por espaços. “Lobos-marinhos” conta como uma palavra. Os tempos são estimativas até a aprovação e a gravação da voz.
 
 | Início previsto | Capítulo | Palavras |
 | --- | --- | ---: |
-| 0:00 | A praia dos cangurus | 118 |
-| 0:44 | Dois alfinetes no mesmo lugar | 154 |
-| 1:42 | Do Brasil à Antártida sem sair do Atlântico | 152 |
-| 2:39 | As duas páginas que faltavam | 193 |
-| 3:52 | Pra chegar ao Taiti, dê a volta pela África | 162 |
-| 4:53 | Onde a corrente se aperta | 133 |
-| 5:43 | Três países, uma ilha e uma estação brasileira | 190 |
-| 6:54 | A água fria chega antes | 138 |
-| 7:46 | A ilha do lado frio | 157 |
+| 0:00 | A praia dos cangurus | 109 |
+| 0:41 | Dois alfinetes no mesmo lugar | 161 |
+| 1:42 | Do Brasil à Antártida sem sair do Atlântico | 89 |
+| 2:15 | As duas páginas que faltavam | 105 |
+| 2:54 | O caminho mais longo pro Taiti | 186 |
+| 4:04 | Onde a corrente se aperta | 112 |
+| 4:47 | Três países, uma ilha e uma estação brasileira | 129 |
+| 5:35 | O alfinete que sai do lugar | 128 |
+| 6:23 | A água fria chega antes | 82 |
+| 6:54 | A ilha do lado frio | 210 |
 
-**Proposta visual.** Globo 3D nas viagens e na transição dos alfinetes. Mapas planos nas três divisões de 1953, nas áreas reivindicadas e no detalhe da Geórgia do Sul. Manter o limite geográfico em carmim e a faixa de mudança de temperatura em azul, com legenda junto aos traços. A aprovação do roteiro vem antes da gravação.
+**Proposta visual.** Usar o globo 3D nas viagens e na transição dos alfinetes. Reservar mapas planos para os limites de 1953, as reivindicações sobrepostas e a Geórgia do Sul. Identificar o círculo fixo em carmim e a faixa de água fria em azul, com legendas junto aos traços.
 
 ## 1. A praia dos cangurus
 
@@ -34,10 +35,10 @@
 
 ## 3. Do Brasil à Antártida sem sair do Atlântico
 
-- [Limites dos Oceanos e Mares, edição de 1953](https://iho.int/uploads/user/pubs/standards/s-23/S-23_Ed3_1953_EN.pdf#page=20), entradas 32, 45 e 61. Na vista polar, desenhar o meridiano do cabo Horn a 67°16′ O, o do cabo das Agulhas a 20° L e o da ponta sudeste da Tasmânia a 146°55′ L. As três linhas vão até o continente antártico.
+- [Limites dos Oceanos e Mares, edição de 1953](https://iho.int/uploads/user/pubs/standards/s-23/S-23_Ed3_1953_EN.pdf#page=20), entradas 32, 45 e 61. Na vista polar, desenhar o meridiano do cabo Horn a 67°16′ O, o do cabo das Agulhas a 20° L e o da ponta sudeste da Tasmânia a 146°55′ L. As três linhas vão até o continente antártico. Usar os nomes Atlântico, Índico e Pacífico apenas no mapa durante o desenho das linhas.
 - A passagem pelo cabo Horn fica visível no mapa antes da divisão. O Atlântico de 1953 se estende da costa brasileira à Antártida. O percurso ilustrativo parte do litoral do Rio de Janeiro e segue para o sul pelo setor atlântico.
-- [Nota da terceira edição, página impressa 4, página 6 do PDF](https://iho.int/uploads/user/pubs/standards/s-23/S-23_Ed3_1953_EN.pdf#page=6) e [transcrição oficial da nota](https://legacy.iho.int/mtg_docs/circular_letters/english/1999/Cl26_e.pdf#page=1). A maioria dos pareceres recebidos questionava a classificação. A nota cita o deslocamento sazonal do limite norte e a autonomia dos serviços nacionais. A explicação física da mudança de temperatura está nos capítulos 8 e 9. Evitar desenhar uma única frente medida em 1953.
-- A [mesma circular, página 1](https://legacy.iho.int/mtg_docs/circular_letters/english/1999/Cl26_e.pdf#page=1), registra a posição brasileira favorável às três bacias no resumo de 1976. O roteiro identifica essa preferência como histórica e deixa datas de consultas e totais de respostas fora do áudio.
+- [Nota da terceira edição, página impressa 4, página 6 do PDF](https://iho.int/uploads/user/pubs/standards/s-23/S-23_Ed3_1953_EN.pdf#page=6) e [transcrição oficial da nota](https://legacy.iho.int/mtg_docs/circular_letters/english/1999/Cl26_e.pdf#page=1). A maioria dos pareceres recebidos questionava a classificação. A nota cita o deslocamento sazonal do limite norte e a autonomia dos serviços nacionais. A explicação física da mudança de temperatura está nos capítulos 9 e 10. Evitar desenhar uma única frente medida em 1953.
+- A narração explica a dificuldade de fixar uma linha onde a temperatura muda com as estações. A nota de 1953 também cita a opinião dos países. Não apresentar o fator físico como causa única.
 
 ## 4. As duas páginas que faltavam
 
@@ -46,38 +47,46 @@
 - [Relato da Assembleia de 2023](https://iho.int/en/the-international-community-gathers-in-monaco-for-the-iho-assembly). A OHI relaciona o reconhecimento ao uso já corrente entre geógrafos e cientistas. Os países aprovaram uma decisão específica sobre o oceano. Mostrar o documento de 2023 ao lado da edição de 1953, sem fabricar uma edição de 2023.
 - [Resolução 02/2023, páginas 107 a 110](https://iho.int/uploads/user/pubs/misc/M3-E-2023%20-%20July.pdf#page=107), mantida na [compilação de 2026, páginas 123 a 126](https://portal.iho.int/share/api/files/AAAAAAABI0g/M-3/M3-E-2026.pdf#page=123). A OHI reconheceu o oceano e o limite geográfico de 60° S. As três divisões de 1953 terminam nesse paralelo nos trechos afetados. Para animar a mudança, interromper os três traços ao mesmo tempo. O apêndice registra as posições nacionais, inclusive as reservas argentinas e o uso australiano.
 - A [lista de publicações da OHI](https://iho.int/en/standards-and-specifications) ainda indica a S-23 de 1953. A resolução posterior substitui os limites correspondentes. A escolha cartográfica não define uma fronteira política nem indica unanimidade mundial.
-- Repetir o trajeto do Rio à Antártida. Na segunda passagem, o mesmo navio cruza o círculo. Fechar a sequência com a definição australiana na praia de Lucky Bay.
+- Sobrepor os trajetos do Rio à Antártida em 1953 e 2023. Na segunda passagem, o navio cruza o círculo e muda de oceano antes de chegar ao continente. A comparação usa a definição internacional.
 
-## 5. Pra chegar ao Taiti, dê a volta pela África
+## 5. O caminho mais longo pro Taiti
 
 - A [NOAA](https://oceanservice.noaa.gov/facts/roaring-forties.html) descreve os ventos predominantes de oeste, a dificuldade de navegar para oeste no cabo Horn e os apelidos *Roaring Forties*, *Furious Fifties* e *Screaming Sixties*. Os nomes em português são traduções livres. Exibir faixas indicativas, com os números 40, 50 e 60 nas bordas. A [Divisão Antártica Australiana](https://www.antarctica.gov.au/magazine/issue-4-spring-2002/feature2/the-roaring-forties-sometimes-purr/) ressalta a variação dos ventos. Evitar setas constantes e a ideia de que nada bloqueia o vento.
 - [William Bligh, capítulo II, 9 e 21 de abril de 1788](https://whalesite.org/pitcairn/fatefulvoyage/bligh/blighVoyageCh02.html) e [diário de 22 de abril](https://whalesite.org/pitcairn/fatefulvoyage/logbook/log880422.html). As posições anotadas ao meio-dia passaram de 59°31′ S, 76°58′ O para 58°31′ S, 70°07′ O em doze dias. O recuo para leste foi de 6°51′. A 59° S, 6,85 × 111,32 × cos(59°) ≈ 393 km. Desenhar uma régua horizontal entre os meridianos. É a componente leste do deslocamento, distinta da distância total velejada. Os registros citam vento, neve e mar alto.
 - [Biblioteca Estadual de Nova Gales do Sul, série 46](https://bankspapers.sl.nsw.gov.au/banks/section-08/series-46.html). Depois de 30 dias de tentativas, o capitão mudou de rumo em abril. A rota passou pelo cabo da Boa Esperança em maio e pela baía de Adventure, na Tasmânia. O Bounty chegou ao Taiti em outubro. Distinguir a rota planejada da realizada e manter o destino fixo ao girar o globo. O mês de tentativas inclui os doze dias medidos.
+- Deixar o Taiti no quadro como destino. O plano inicial é seguir para oeste. Depois do recuo, a seta da rota realizada vira para leste. Na locução, apresentar os apelidos como faixas aproximadas de latitude. No detalhe do cabo Horn, destacar vento e ondas. Não atribuir o recuo à corrente do capítulo seguinte.
 
 ## 6. Onde a corrente se aperta
 
 - [IODP, expedição 383, introdução e figura F1](https://publications.iodp.org/proceedings/383/101/383_101.html) e [Nature Communications, figura 1](https://www.nature.com/articles/s41467-023-43499-2). A Corrente Circumpolar Antártica, impulsionada em grande parte pelos ventos de oeste, encontra no Drake a passagem mais estreita da volta, com cerca de 800 km de largura. O cabo das Agulhas fica perto de 35° S, a mais de 2.700 km do próprio paralelo de 60° S. No mapa polar, mostrar o espaço entre os continentes, sem confundir essa distância com a largura da corrente.
 - [Xu e colaboradores, 2020](https://data.coaps.fsu.edu/eric_pub/papers_html/Xu_et_al_20.pdf#page=1) comparam estimativas de 141 e 173,3 milhões de m³/s para o transporte no Drake e situam a média provável entre elas. A [NASA](https://www.nasa.gov/science-research/earth-science/nasa-led-study-provides-new-global-accounting-of-earths-rivers/) estima descarga média dos rios no oceano de 37.411 km³/ano em 1980–2009. Isso equivale a cerca de 1,185 milhão de m³/s. As razões são aproximadamente 119 e 146. A narração usa “mais de cem vezes” para comparar médias obtidas em períodos diferentes.
 - Usar a mesma unidade de tempo nas duas imagens. Desenhar primeiro o conjunto dos rios e depois cem conjuntos iguais, ainda abaixo da estimativa do Drake. O mar transporta água que já circula. Os rios entregam água ao oceano. A conta compara volumes por segundo, sem confundir o estoque de água dos rios com a vazão.
-- A Marinha descreve [a rota do Ary Rongel desde Punta Arenas](https://hotsites.marinha.mil.br/operantar/noticias/chegada-ary-rongel-eacf.html) pela passagem de Drake e [a estação Comandante Ferraz](https://www.marinha.mil.br/secirm/proantar/eacf) na ilha Rei George, a 62°05′ S.
 
 ## 7. Três países, uma ilha e uma estação brasileira
 
+- Identificar a viagem de abastecimento. A Marinha descreve [a rota do Ary Rongel desde Punta Arenas](https://hotsites.marinha.mil.br/operantar/noticias/chegada-ary-rongel-eacf.html) pela passagem de Drake e [a estação Comandante Ferraz](https://www.marinha.mil.br/secirm/proantar/eacf) na ilha Rei George, a 62°05′ S.
 - [Revista Marítima Brasileira](https://portaldeperiodicos.marinha.mil.br/index.php/revistamaritima/article/view/4073) e [Infocirm, figura 1](https://portaldeperiodicos.marinha.mil.br/index.php/infocirm/article/download/1217/1186/4393#page=2). A estação Comandante Ferraz está a 62°05′ S, 58°24′ O, na ilha Rei George, ao sul do limite de 60° S.
 - Marcar a estação uma vez e manter o ponto fixo. Sobrepor as reivindicações de [Argentina, 25°–74° O](https://www.argentina.gob.ar/node/242201), [Chile, 53°–90° O](https://www.inach.cl/oirs-consultas/preguntas-frecuentes/) e [Reino Unido, 20°–80° O](https://www.britishantarcticterritory.org.uk/about/about-the-territory/). A longitude da ilha está na interseção de 53° a 74° O. O [Itamaraty, página 55](https://www.funag.gov.br/chdd/images/Resenhas/RPEB_46_jul_ago_set_1985.pdf#page=55) distingue a participação brasileira de uma reivindicação territorial.
 - [Os sete países e as sobreposições](https://www.antarctica.gov.au/about-antarctica/law-and-treaty/history/antarctic-territorial-claims/) e [mapa oficial do programa australiano](https://www.antarctica.gov.au/site/assets/files/47619/map13567-territorial_claims_b-and-w_13567.pdf#page=1). Manter “áreas reivindicadas” visível e usar hachuras. No setor continental entre 90° e 150° O, destacar a [faixa sem reivindicação](https://history.state.gov/historicaldocuments/frus1955-57v11/d311). Evitar tratar as fatias como fronteiras reconhecidas ou pintar o alto-mar como território nacional.
-- [Instituto Polar Norueguês](https://npolar.no/tema/peter-i-oy/) e [gazetteer antártico](https://data.aad.gov.au/aadc/gaz/display_name.cfm?gaz_id=115750). A ilha Pedro I fica a 68°50′ S, 90°35′ O, 450 km da costa continental. Para o zoom, prolongar o traço de 90° O como guia pontilhada. A ilha fica 35 minutos de longitude a oeste dessa borda. A [reivindicação norueguesa](https://nettarkiv.npolar.no/sorpolen2011.npolar.no/en/did-you-know/2011-12-03-peter-1-oy.html) é anterior ao tratado.
+- [Instituto Polar Norueguês](https://npolar.no/tema/peter-i-oy/) e [gazetteer antártico](https://data.aad.gov.au/aadc/gaz/display_name.cfm?gaz_id=115750). A ilha Pedro I fica a 68°50′ S, 90°35′ O, 450 km da costa continental. Localizar a ilha diretamente no mar, sem prolongar os setores como se fossem fronteiras. A [reivindicação norueguesa](https://nettarkiv.npolar.no/sorpolen2011.npolar.no/en/did-you-know/2011-12-03-peter-1-oy.html) é anterior ao tratado.
 - [Tratado da Antártida, artigos IV e VI, em português](https://www2.camara.leg.br/legin/fed/decret/1970-1979/decreto-75963-11-julho-1975-424556-publicacaooriginal-1-pe.html). Preserva as posições anteriores e impede reivindicações novas ou ampliadas enquanto estiver em vigor. A linha de 60° S define o âmbito geográfico do tratado e, em outro documento, o limite do oceano. São funções distintas.
 
-## 8. A água fria chega antes
+## 8. O alfinete que sai do lugar
 
-- Trocar o ícone do navio brasileiro pelo do navio de pesquisa e voltar à saída do Chile. Mostrar o termômetro na ida, com a linha fixa ainda adiante.
+- Usar a [definição da OHI de 2023](https://iho.int/uploads/user/pubs/misc/M3-E-2023%20-%20July.pdf#page=107) e o [mapa dos continentes do Programa Antártico Australiano](https://www.antarctica.gov.au/site/assets/files/47619/antarctica-continents.pdf). Ao sul do paralelo de 60° S, o Oceano do Sul banha um único continente e também ilhas, como Rei George e Pedro I. A ressalva sobre o mapa internacional é essencial, porque a convenção australiana inclui outra costa continental. A cena fala de continentes e ilhas, sem concluir nada sobre soberania.
+- [NASA, Sea Ice](https://science.nasa.gov/earth/earth-observatory/sea-ice/) e [NSIDC, geografia dos polos](https://nsidc.org/learn/parts-cryosphere/sea-ice/quick-facts-about-sea-ice). No norte, a bacia oceânica é quase toda cercada por terra. No sul, o continente é cercado pelo oceano. Mostrar dois cortes no mesmo enquadramento. No Polo Norte, o gelo marinho flutua. No Polo Sul, o gelo cobre o continente.
+- [Área de gestão especial do Polo Sul, espessura e deslocamento do gelo](https://www.southpole.aq/environment/icesheet.html). Cerca de 2.700 metros de gelo separam a superfície da rocha. O gelo avança cerca de dez metros por ano rumo ao mar de Weddell, carregando os prédios da estação Amundsen-Scott. O alfinete é uma analogia com uma estaca presa ao gelo. Manter a referência geográfica no mesmo ponto durante a animação. Não deslocar o eixo da Terra.
+- [Relato de campo da NASA](https://science.nasa.gov/blogs/notes-from-the-field/2017/12/19/south-pole-station-the-last-stop-before-the-traverse/) e [guia do programa antártico dos Estados Unidos, página 11](https://www.usap.gov/usapgov/travelAndDeployment/documents/USAP-Participant-Guide-2026.pdf#page=11). Todo dia 1º de janeiro, a equipe instala um novo marco geográfico na posição medida. Usar a estaca do polo geográfico. O poste listrado com a esfera e as bandeiras é cerimonial. A estação no Polo Sul e a estação brasileira na ilha Rei George são locais diferentes.
+
+## 9. A água fria chega antes
+
+- Identificar o navio de pesquisa com o nome *Moana Wave* e o ano de 2011 na tela. Voltar ao sul do Chile. A tomada termina com o navio ao norte do paralelo, ainda a mais de 100 km da linha. Reservar a vista polar com a curva completa para o capítulo seguinte.
 - [Programa Antártico Australiano](https://www.antarctica.gov.au/magazine/issue-4-spring-2002/feature2/the-southern-oceans-global-reach/), figura 1 e texto. A corrente leva água e calor de oeste a leste, movida pelos ventos. O fluxo se concentra em faixas, onde temperatura e salinidade podem mudar rapidamente. Entre elas está a Frente Polar.
 - Para a viagem de pesquisa, o [itinerário da NOAA](https://repository.library.noaa.gov/view/noaa/4645/noaa_4645_DS1.pdf#page=10) e o [relato de embarque em Punta Arenas](https://repository.library.noaa.gov/view/noaa/4645/noaa_4645_DS1.pdf#page=80) identificam a viagem do *Moana Wave* às Shetland do Sul em janeiro de 2011. Evitar sugerir que o navio da NOAA tinha como destino a estação brasileira.
 - [Relatório de campo da NOAA, temporada de 2010–2011, capítulo 1 e figura 1.1](https://repository.library.noaa.gov/view/noaa/4645/noaa_4645_DS1.pdf#page=18). No primeiro trecho rumo ao sul, o *Moana Wave* encontrou a frente entre 58° S e 58°40′ S. A temperatura superficial caiu de cerca de 5 °C para 2,5 °C e a salinidade mudou. Restava no mínimo 1°20′ até 60° S, cerca de 148 km na direção norte–sul. São dados dessa passagem específica. O gráfico de volta é diferente. Manter na tela o termômetro e a distância até o círculo, sem sobrepor dados de salinidade ou narrar coordenadas.
+
+## 10. A ilha do lado frio
+
 - [Freeman e Lovenduski, 2016](https://essd.copernicus.org/articles/8/191/2016/) e [dados semanais](https://doi.org/10.1594/PANGAEA.855640). As posições médias entre 2002 e 2014 variaram de 44° S a 64° S ao longo do percurso. A diferença de latitude é de 20°, cerca de 2.220 km. São extremos geográficos em longitudes diferentes. Para animar, manter o paralelo de 60° S fixo e sobrepor a trajetória média da Frente Polar. Evitar uma oscilação de 20° no mesmo lugar.
-
-## 9. A ilha do lado frio
-
 - [Geórgia do Sul, localização de King Edward Point, página 23](https://www.gov.gs/wp-content/uploads/2022/10/EIA.pdf#page=23), a 54°17′ S, cerca de 635 km ao norte do paralelo. O [plano da área marinha protegida, página 5](https://gov.gs/wp-content/uploads/2026/03/SGSSI-MPA-Management-Plan-2026_website.pdf#page=5) localiza a ilha ao sul da Frente Polar. O círculo e a curva deixam a ilha entre as duas linhas. O [Programa Antártico Australiano](https://www.antarctica.gov.au/about-antarctica/animals/seals/antarctic-fur-seals/) também localiza a Geórgia do Sul ao sul da convergência. Mostrar o círculo, marcar a ilha no lado de fora e só então estender o azul da água fria para além da ilha.
 - O programa australiano descreve [a dieta dos lobos-marinhos da ilha](https://www.antarctica.gov.au/about-antarctica/animals/seals/antarctic-fur-seals/), [o krill](https://www.antarctica.gov.au/about-antarctica/animals/krill/) e [o uso histórico de espécies como pistas](https://www.antarctica.gov.au/magazine/issue-4-spring-2002/feature2/the-southern-oceans-global-reach/). O indício depende de quais espécies aparecem nas amostras. Ver krill por si só não localiza uma frente. A [Circular 26/1999, página 3](https://legacy.iho.int/mtg_docs/circular_letters/english/1999/Cl26_e.pdf#page=3) discute por que a linha que acompanha a água serve para estudar o oceano e dificulta a navegação por cartas.

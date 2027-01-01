@@ -1,32 +1,22 @@
-# Terceira versão · leitura e decisões
+# Quarta versão · revisão de escuta
 
-[Pedido de revisão](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8293717147) · [Segunda versão](https://github.com/JorgeHCamara/ORBIS/blob/4eea079f805db8d17579071dfcfc87887e69b299/producao/oceano-do-sul/roteiro.md) · [Primeira lista de ajustes](https://github.com/JorgeHCamara/ORBIS/blob/4eea079f805db8d17579071dfcfc87887e69b299/producao/oceano-do-sul/revisao.md) · [Fontes e contas desta versão](fontes.md)
+[Leitura do ORBIS Bot](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8293945894) · [Terceira versão](https://github.com/JorgeHCamara/ORBIS/blob/ffbec6ca7faf29a970da301345f2cb3f079d3824/producao/oceano-do-sul/roteiro.md) · [Histórico dos ajustes anteriores](https://github.com/JorgeHCamara/ORBIS/blob/ffbec6ca7faf29a970da301345f2cb3f079d3824/producao/oceano-do-sul/revisao.md) · [Roteiro atual](roteiro.md)
 
-A revisão retirou a sequência de consultas, a disputa entre nomes e a contagem de votos. Restou uma frase sobre a opinião dos países consultados em 1953. As duas páginas de 2002 explicam por que o livro parou. A decisão separada de 2023 explica por que o nome voltou.
+O Bounty entra em **2min54s**, 58 segundos antes da versão anterior. Os capítulos sobre a divisão de 1953 e as duas páginas ausentes passaram de 345 para 194 palavras. A leitura completa ficou em **8min13s**, com 1.311 palavras e 94 frases de até 20 palavras.
 
-## O que entrou na história
+| Pontos da revisão | Dúvida na escuta | Ajuste |
+| --- | --- | --- |
+| 1 | O que desapareceu? | O nome saiu da lista. A nota do livro ainda o menciona. |
+| 2–3 | O que se pode concluir sem ver a projeção? | A voz situa os mapas retangulares e localiza o círculo a 60° S antes de comparar as distâncias. |
+| 4–7 | A voz repetia os nomes escritos e as consultas. | Saíram as consultas e a posição brasileira da época. A mudança sazonal dificulta fixar a linha. A viagem do Rio à Antártida mostra a consequência. |
+| 8–10 | O processo de aprovação atrasava a viagem. | Restaram as duas páginas, a disputa que impediu a edição e a decisão separada de 2023. A praia aparece uma vez. |
+| 11–13 | O Bounty mudou de destino? | O destino é o Taiti. A tripulação tenta ir pra oeste. O vento e as ondas empurram o veleiro de volta. O capitão vira pra leste, rumo à África. Os números dos apelidos vêm das faixas de latitude. |
+| 14–16 | Largura da corrente ou distância entre continentes? | A voz distingue o espaço entre as costas dos 800 km da passagem. A quantidade de água se refere a um segundo nos dois casos. O navio brasileiro aparece na chegada à ilha. |
+| 17–20 | A presença do Brasil implica soberania? | A frase diz diretamente que o Brasil mantém uma estação e não reivindica a ilha nem qualquer outra parte da Antártida. A ilha Pedro I é localizada em relação à costa. O acordo mantém abertas as disputas antigas e impede novas reivindicações. |
+| 21–22 | O que o navio descobriu antes da linha? | A pesquisa de 2011 termina na distância que ainda faltava até o limite. A curva completa e o círculo abrem o capítulo da Geórgia do Sul. |
 
-- A praia tem nome e posição verificáveis. O cálculo agora parte de Lucky Bay.
-- Os dois alfinetes e a rodovia canadense mostram o que acontece quando o mesmo círculo sai da tela plana e vai para o globo.
-- O desvio do Bounty transforma as faixas de vento numa viagem com destino e direção. Os dois registros do capitão permitem medir o recuo.
-- No Drake, a comparação com todos os rios é por segundo. O navio de abastecimento segue para a ilha da estação brasileira.
-- A ilha Rei George aparece em três reivindicações. No outro extremo da comparação, a ilha Pedro I fica quase no prolongamento da borda do setor continental sem reivindicação.
+## Verificação da costa
 
-## Por que ficou de fora “o único oceano sem países no litoral”
+Pela definição da OHI, o Oceano do Sul banha várias ilhas e a costa de um único continente. A formulação vale para o mapa internacional. A história compara o gelo sobre a água no norte com o gelo sobre a rocha no sul. O alfinete da abertura volta como uma estaca no gelo que se desloca cerca de dez metros por ano.
 
-O limite de 60° S inclui ilhas. A própria estação brasileira fica em uma delas. Há reivindicações sobre terras e ilhas e [posições nacionais sobre jurisdição marítima](https://www.ga.gov.au/scientific-topics/national-location-information/geography/australian-antarctic-territory). No mapa oficial da Austrália, o oceano chega à costa australiana. A frase confundiria litoral, reconhecimento de soberania e escolha de limite. A comparação das duas ilhas mostra esses fatos com mais precisão.
-
-## Revisão de escuta
-
-| Ponto que podia confundir | Ajuste |
-| --- | --- |
-| “Mapa internacional” sem referência no tempo | Abertura distingue 1937, 1953 e o mapa atual. A identificação da OHI fica na tela. |
-| O canto de um mapa poderia representar um lugar diferente em outra projeção | A fala se refere ao mapa mostrado. A arte exige um mapa retangular completo até os polos. |
-| “Setenta anos depois” logo após 2023 | A viagem do Rio à Antártida mostra a mudança de um para dois oceanos. |
-| Os doze dias do Bounty podiam parecer a duração de toda a tentativa | A voz separa o recuo registrado do mês de tentativas. |
-| A comparação podia sugerir que os rios contêm menos água do que passa em um segundo | As duas quantidades usam a mesma duração. |
-| Uma base brasileira podia parecer território brasileiro | O texto identifica os três países que reivindicam a ilha e separa a presença brasileira. |
-| O setor sem reivindicação podia incluir a ilha norueguesa | A narração restringe o setor ao continente e prolonga as linhas sobre o mar para localizar a ilha. |
-| Dois navios e duas linhas no final | A viagem científica recomeça no Chile. A ilha fica fora do círculo do mapa e cercada de água antártica. |
-
-104 frases, com até 20 palavras por frase. Os títulos e a capa **SUMIU?** permanecem. O ORBIS Bot fará a próxima leitura antes da decisão do Jorge. A gravação continua pendente.
+Os títulos e a capa **SUMIU?** permanecem. A gravação aguarda a aprovação do Jorge. A produção completa depende de uma decisão posterior sobre a prévia.

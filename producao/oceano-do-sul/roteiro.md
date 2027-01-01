@@ -4,13 +4,13 @@
 
 Em mil novecentos e trinta e sete, um livro internacional mostrava o Oceano do Sul em volta da Antártida.
 
-Na edição de mil novecentos e cinquenta e três, os autores tiraram esse oceano da lista.
+Na edição de mil novecentos e cinquenta e três, a água continuou no mesmo lugar.
 
-A água continuou ali. Só que no lugar de um oceano, o livro agora mostrava três.
+Só o nome Oceano do Sul sumiu da lista.
 
-O nome voltou. Mas até hoje tem praia que muda de oceano quando você troca de mapa.
+Anos depois, o nome voltou. Mas até hoje tem praia que muda de oceano quando você troca de mapa.
 
-Numa praia de areia branca no sul da Austrália, até os cangurus vão tomar sol.
+Numa praia do sul da Austrália, até os cangurus vão tomar sol.
 
 Pelo mapa oficial da Austrália, basta molhar o pé nessa praia pra entrar no Oceano do Sul.
 
@@ -18,9 +18,9 @@ Pelo mapa internacional, da mesma praia até o Oceano do Sul são quase dois mil
 
 ## Dois alfinetes no mesmo lugar
 
-Nesse mapa retangular do mundo, a Antártida parece uma faixa de terra que vai de uma ponta à outra.
+Existem mapas retangulares do mundo em que a Antártida parece uma faixa de terra de uma ponta à outra.
 
-Imagine um alfinete no canto de baixo à esquerda e outro bem no meio da borda de baixo.
+Imagine um alfinete no canto de baixo à esquerda e outro no meio da borda de baixo.
 
 Qual é a distância entre esses dois lugares na Terra?
 
@@ -28,11 +28,13 @@ Zero.
 
 A borda de baixo inteira representa um único ponto. O Polo Sul.
 
-Nesse mesmo mapa, o limite do Oceano do Sul parece tão comprido quanto a linha do Equador.
+Nesse mesmo mapa, a linha a sessenta graus ao sul do Equador parece tão comprida quanto o próprio Equador.
 
-Só que a distância de uma volta pelo Equador dá pra quase duas voltas no limite do Oceano do Sul.
+Essa linha marca o limite do Oceano do Sul no mapa internacional de hoje.
 
-São cerca de vinte mil quilômetros de mar, a sessenta graus ao sul do Equador.
+Com a distância de uma volta pelo Equador, dá pra dar quase duas voltas nesse limite.
+
+Cada volta lá no sul tem cerca de vinte mil quilômetros.
 
 Um navio pode seguir sempre pra leste nessa linha e voltar ao ponto de partida sem esbarrar num continente.
 
@@ -42,87 +44,69 @@ No Canadá, o navio teria que atravessar uma rodovia.
 
 ## Do Brasil à Antártida sem sair do Atlântico
 
-Se o mar dá a volta inteira na Antártida, onde termina o Atlântico e começa o Pacífico?
+O limite da água fria da Antártida muda de lugar com as estações.
 
-No livro de mil novecentos e cinquenta e três, três linhas dividiam o mar em volta da Antártida.
+Por isso, era difícil marcar no mapa onde começava o Oceano do Sul.
 
-Uma saía do cabo Horn, na ponta da América do Sul, e ia até a Antártida.
+Em mil novecentos e cinquenta e três, os autores do livro dividiram aquelas águas entre três oceanos.
 
-De um lado era Atlântico. Do outro, Pacífico.
+Traçaram uma linha do cabo Horn, na ponta da América do Sul, até a Antártida.
 
 As outras duas saíam do sul da África e da Tasmânia, na Austrália.
 
-Entre essas duas linhas, o Índico também chegava à Antártida.
-
-Pelo mapa daquela época, dava pra embarcar no Rio de Janeiro e chegar à Antártida sem sair do Atlântico.
-
-O próprio Brasil chegou a defender essa divisão.
-
-Por que o Oceano do Sul ficou de fora?
-
-A maioria dos países ouvidos não via motivo pra considerar aquelas águas um oceano separado.
-
-Também era difícil decidir onde o oceano começava. O limite da água fria muda de lugar com as estações.
+Por essa divisão, dava pra embarcar no Rio de Janeiro e chegar à Antártida sem sair do Atlântico.
 
 ## As duas páginas que faltavam
 
-O Oceano do Sul quase voltou ao livro em dois mil e dois.
+Em dois mil e dois, o Oceano do Sul quase voltou ao livro.
 
-Mas, do outro lado do planeta, Japão e Coreia do Sul discordavam sobre o nome do mar entre os dois.
+Mas o Japão e a Coreia do Sul discordavam sobre o nome do mar entre os dois países.
 
-Os autores mandaram o livro pra votação sem as duas páginas sobre esse mar.
+Os autores enviaram o livro pra aprovação sem as duas páginas sobre esse mar.
 
-Quando os governos pediram explicações sobre as páginas que faltavam, a organização responsável pelo livro suspendeu a votação.
+A disputa travou o livro inteiro. A nova edição nunca saiu.
 
-Ainda nem tinha chegado o primeiro voto.
+Em dois mil e vinte e três, uma decisão separada trouxe o Oceano do Sul de volta, sem livro novo.
 
-A nova edição nunca saiu. Como é que o Oceano do Sul voltou ao mapa internacional?
+No mapa internacional, o limite ficou a sessenta graus ao sul do Equador.
 
-Geógrafos e cientistas do mundo todo já usavam o nome Oceano do Sul.
+Hoje, quem navega do Rio à Antártida sai do Atlântico e entra no Oceano do Sul.
 
-Em dois mil e vinte e três, os países aprovaram uma mudança separada.
-
-A decisão substituiu só os limites do livro antigo que dividiam as águas em volta da Antártida.
-
-O círculo dos sessenta graus ao sul do Equador passou a marcar o começo do Oceano do Sul.
-
-A viagem do Rio até a Antártida, que antes cabia inteira no Atlântico, agora passa por dois oceanos.
-
-Só que cada país ainda pode usar seus próprios limites.
-
-Por isso, no mapa australiano, o Oceano do Sul continua chegando até a praia dos cangurus.
-
-## Pra chegar ao Taiti, dê a volta pela África
+## O caminho mais longo pro Taiti
 
 Por que um veleiro na ponta da América do Sul virou em direção à África pra chegar ao Taiti?
 
-Em mil setecentos e oitenta e oito, o veleiro Bounty tentou contornar o cabo Horn pra entrar no Pacífico.
+Em mil setecentos e oitenta e oito, o veleiro Bounty queria chegar ao Taiti, no meio do Pacífico.
 
-Pra isso, precisava seguir pra oeste.
+O plano era contornar o cabo Horn, na ponta da América do Sul, seguindo pra oeste.
 
-Só que nessa parte do mundo o vento costuma soprar pra leste e encontra pouca terra pelo caminho.
+Só que nessa região o vento costuma soprar com força pra leste.
 
-Os apelidos que os marinheiros deram a essas faixas de vento vêm dos graus ao sul do Equador.
+Tão ao sul, o vento encontra pouca terra pelo caminho.
 
-Quarenta rugidores, cinquenta furiosos e sessenta uivantes.
+Os marinheiros apelidaram de quarenta rugidores a faixa de ventos que começa a quarenta graus ao sul do Equador.
 
-Em abril, o capitão do Bounty anotou a posição mais a oeste que o navio tinha conseguido alcançar.
+Mais ao sul vêm os cinquenta furiosos e, depois, os sessenta uivantes.
 
-Doze dias depois, o veleiro estava quase quatrocentos quilômetros mais pra leste.
+Perto do cabo Horn, o vento e as ondas empurraram o Bounty de volta pra leste.
 
-Depois de um mês tentando passar pelo cabo Horn, o capitão resolveu seguir a favor do vento.
+Em doze dias, o veleiro voltou quase quatrocentos quilômetros.
 
-O Bounty atravessou o Atlântico, contornou a África e cruzou o Índico.
+Depois de um mês tentando contornar o cabo Horn, o capitão desistiu dessa rota.
 
-Passou pela Tasmânia, no sul da Austrália, e chegou ao Taiti pelo outro lado do Pacífico.
+Virou o navio pra leste, a favor do vento, e atravessou o Atlântico rumo à África.
+
+O Bounty contornou o sul da África, cruzou o Índico e passou pelo sul da Austrália.
+
+Assim, chegou ao Taiti pelo outro lado do Pacífico.
 
 ## Onde a corrente se aperta
 
 Os mesmos ventos que empurravam os veleiros põem em movimento uma corrente de água que dá a volta na Antártida.
 
-Entre a África e a Antártida, a corrente tem milhares de quilômetros de espaço.
+A África fica a milhares de quilômetros da Antártida.
 
-A América do Sul chega bem mais perto da Antártida.
+A América do Sul chega bem mais perto.
 
 E da Antártida sai uma península comprida, apontando de volta pra América do Sul.
 
@@ -130,55 +114,67 @@ Entre as duas pontas fica a passagem de Drake.
 
 É o trecho mais estreito de toda a volta da corrente, com cerca de oitocentos quilômetros de largura.
 
-Imagine juntar a água que o Amazonas e todos os outros rios do mundo despejam no mar em um segundo.
+Imagine toda a água que os rios do mundo despejam juntos no mar em um segundo.
 
-Em média, passa pelo Drake mais de cem vezes esse volume de água por segundo.
-
-Os navios que abastecem a estação brasileira na Antártida precisam atravessar essa corrente.
+No mesmo tempo, a corrente transporta pela passagem de Drake mais de cem vezes esse volume, em média.
 
 ## Três países, uma ilha e uma estação brasileira
 
-Saindo do sul do Chile, os navios brasileiros atravessam o Drake até a ilha Rei George.
+Do sul do Chile, navios da Marinha do Brasil atravessam a passagem de Drake até a ilha Rei George.
 
-É nessa ilha que fica a estação brasileira Comandante Ferraz.
+Argentina, Chile e Reino Unido reivindicam essa mesma ilha.
 
-A estação fica dentro da área que a Argentina reivindica na Antártida.
+O Brasil mantém ali a estação de pesquisa Comandante Ferraz.
 
-Também fica dentro da área que o Chile reivindica.
-
-E o Reino Unido? Reivindica a mesma ilha.
-
-Três países reivindicam a ilha onde fica a estação brasileira. O Brasil não é nenhum dos três.
+Mas o Brasil não reivindica a ilha nem qualquer outra parte da Antártida.
 
 Ao todo, sete países reivindicam terras na Antártida.
 
 Olhando de cima do Polo Sul, as áreas parecem fatias de pizza.
 
-Perto da América do Sul, tem fatia em cima de fatia.
-
 Do lado do Pacífico, sobra um pedaço do continente que nenhum país reivindica.
 
-Mas se a gente prolongar essa fatia pelo mar, quase na borda aparece a ilha Pedro Primeiro.
+No mar, perto desse pedaço de terra, fica a ilha Pedro Primeiro, quase toda coberta de gelo.
 
-A ilha fica a cerca de quatrocentos e cinquenta quilômetros da costa e é quase toda coberta de gelo.
+A Noruega reivindica essa ilha.
 
-Quem reivindica a ilha? A Noruega.
+Um acordo entre os países deixou essas disputas em aberto.
 
-O Tratado da Antártida deixou em aberto a questão de quem é dono dessas terras.
+Enquanto o acordo valer, nenhum país pode reivindicar uma área nova na Antártida.
 
-Enquanto o tratado valer, nenhum país pode fazer uma nova reivindicação ou aumentar a que já fez.
+## O alfinete que sai do lugar
+
+Pelo mapa internacional, o Oceano do Sul banha várias ilhas, mas só um continente, a Antártida.
+
+A água cerca a Antártida inteira. No norte, é a terra que cerca quase todo o oceano Ártico.
+
+Se você furasse o gelo bem no Polo Norte, encontraria água do mar.
+
+No Polo Sul, teria que atravessar cerca de dois mil e setecentos metros de gelo até chegar à rocha.
+
+E se alguém espetasse um alfinete de verdade no gelo pra marcar o Polo Sul?
+
+Um ano depois, o alfinete estaria a uns dez metros do lugar certo.
+
+O gelo se move e carrega até os prédios da estação de pesquisa que fica no Polo Sul.
+
+Todo primeiro de janeiro, a equipe coloca uma nova marca no lugar exato do Polo Sul.
 
 ## A água fria chega antes
 
 Em dois mil e onze, um navio de pesquisa saiu do Chile rumo ao grupo de ilhas da estação brasileira.
 
-Durante a travessia, a temperatura da água na superfície caiu de cerca de cinco graus pra dois e meio.
+Durante a travessia, os cientistas mediram uma queda brusca na temperatura da água.
+
+Na superfície, a água passou de cerca de cinco graus pra dois e meio.
 
 O navio cruzava a faixa onde a água fria da Antártida encontra a água mais quente que vem do norte.
 
 Pelo mapa internacional, ainda faltavam mais de cem quilômetros pra entrar no Oceano do Sul.
 
-Com imagens de satélite, pesquisadores acompanharam essa mudança de temperatura em volta de toda a Antártida.
+## A ilha do lado frio
+
+A faixa onde a água fria encontra a mais quente dá a volta na Antártida inteira.
 
 No mapa internacional, o limite do Oceano do Sul forma um círculo.
 
@@ -186,11 +182,7 @@ Já a faixa onde a água esfria passa ora por dentro, ora por fora desse círcul
 
 Entre o trecho mais ao norte e o mais ao sul da faixa, a diferença passa de dois mil quilômetros.
 
-## A ilha do lado frio
-
-No sul do Atlântico, cabe uma ilha inteira entre o limite do mapa e o da água fria.
-
-É a Geórgia do Sul.
+A Geórgia do Sul é uma ilha no sul do Atlântico.
 
 Pelo mapa internacional, a ilha fica centenas de quilômetros ao norte de onde começa o Oceano do Sul.
 
@@ -202,7 +194,7 @@ Os lobos-marinhos da ilha comem principalmente krill, um bichinho parecido com u
 
 Certas espécies de krill são comuns de um lado da faixa onde a temperatura muda e raras do outro.
 
-Pelo tipo de krill que vinha na rede, dava pra saber de que lado o navio estava.
+Pelo tipo de krill que vinha na rede, os cientistas conseguiam saber de que lado o navio estava.
 
 Se o mapa fosse seu, onde você marcaria o começo do Oceano do Sul?
 
