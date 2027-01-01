@@ -11,6 +11,12 @@ A capa repete a vista do globo pelo Polo Sul em 1937 e em 1953. A água ocupa o 
 
 A pergunta que guia o roteiro é como marcar o fim de um oceano em volta de um continente sem outra costa à frente. A abertura compara duas edições da publicação sobre limites dos oceanos. O fim contrapõe o círculo de 60° sul à mudança da água e à distribuição do krill.
 
+## Primeira versão
+
+[Roteiro completo](roteiro.md) · [Fontes e mapas](fontes.md)
+
+O texto tem 1.413 palavras de narração. A 159,56 palavras por minuto, a estimativa é de 8min51s. Os títulos de capítulo e as indicações de arte ficam fora da locução.
+
 ## Próximas decisões
 
 1. Revisar o roteiro inteiro em português brasileiro, a contagem de palavras, a duração e as fontes.
