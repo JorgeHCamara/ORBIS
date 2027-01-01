@@ -11,16 +11,16 @@ A capa repete a vista do globo pelo Polo Sul em 1937 e em 1953. A água ocupa o 
 
 A pergunta que guia o roteiro é como marcar o fim de um oceano em volta de um continente sem outra costa à frente. A abertura compara duas edições da publicação sobre limites dos oceanos. O fim contrapõe o círculo de 60° sul à mudança da água e à distribuição do krill.
 
-## Segunda versão
+## Terceira versão
 
-[Roteiro completo](roteiro.md) · [Fontes e mapas](fontes.md) · [Ajustes após a leitura do ORBIS Bot](revisao.md)
+[Roteiro completo](roteiro.md) · [Fontes, mapas e cálculos](fontes.md) · [Decisões de revisão](revisao.md)
 
-O texto tem 1.030 palavras de narração. A 159,56 palavras por minuto, a estimativa é de 6min27s. A contagem exclui títulos e instruções de arte. A redução de 383 palavras explica a diferença em relação à meta inicial do PR.
+O texto tem 1.397 palavras de narração, com duração estimada de 8min45s a 159,56 palavras por minuto. Os nove capítulos incluem a praia dos cangurus, dois alfinetes no Polo Sul, a viagem do Bounty e a ilha da estação brasileira.
 
 ## Próximas decisões
 
-1. Jorge avalia a segunda versão do texto antes de qualquer gravação paga.
-2. Depois da aprovação do roteiro, preparar uma prévia curta. A proposta visual combina globo 3D nas viagens e mapas planos nas comparações com muitos nomes.
+1. ORBIS Bot revisa o texto e leva a versão ao Jorge. Qualquer gravação aguarda a aprovação do Jorge.
+2. Depois da aprovação do roteiro, preparar uma prévia curta. A proposta combina globo 3D nas viagens e mapas planos nas cenas com muitos nomes.
 3. A produção completa aguarda a aprovação da prévia pelo Jorge.
 
-A discussão deste vídeo fica no [PR de produção](https://github.com/JorgeHCamara/ORBIS/pull/6). O [estudo técnico do Amapá](https://github.com/JorgeHCamara/ORBIS/pull/5) permanece separado.
+Discussão no [PR de produção](https://github.com/JorgeHCamara/ORBIS/pull/6). O [estudo técnico do Amapá](https://github.com/JorgeHCamara/ORBIS/pull/5) permanece separado.
