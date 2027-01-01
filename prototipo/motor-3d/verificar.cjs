@@ -1,10 +1,12 @@
 'use strict'
 // Decodifica todos os quadros em ordem de apresentação. Exige uma pista e PTS uniformes.
 const path=require('node:path'), {execFileSync}=require('node:child_process')
+const vila=process.argv[2]==='vila'
+if(vila)process.argv.splice(2,1)
 const files={'atual':[1920,30],'orbis-1920-30':[1920,30],'orbis-1920-60':[1920,60],'orbis-3840-30':[3840,30],'comparacao':[1920,30]}
-for(const name of process.argv.length>2?process.argv.slice(2):Object.keys(files)){
+for(const name of process.argv.length>2?process.argv.slice(2):vila?['atual','orbis-1920-30','comparacao']:Object.keys(files)){
  const [width,fps]=files[name]
- const pathMP4=path.join(__dirname,'saida',name+'.mp4')
+ const pathMP4=path.join(__dirname,vila?'vila/saida':'saida',name+'.mp4')
  const lines=execFileSync('ffprobe',['-v','error','-threads','3','-show_entries',
   'stream=codec_name,width,height,avg_frame_rate,time_base,duration,pix_fmt:frame=pts',
   '-of','json',pathMP4],{encoding:'utf8',windowsHide:true})

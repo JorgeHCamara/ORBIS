@@ -1,5 +1,7 @@
 # ORBIS · Do Oiapoque ao Araguari
 
+[Segundo estudo · O vapor francês chega à vila do Amapá](vila/README.md) · [Comparação em vídeo](vila/comparacao.mp4)
+
 **Estudo técnico de uma cena de sete segundos.** O ponto de partida é o mesmo trecho do mapa do Amapá, do quadro 111 ao 320 a 30 fps. O Oiapoque aparece em carmim. A câmera desce pelo litoral, o Oiapoque passa a azul e o traço carmim acompanha a proposta francesa no antigo curso do Araguari.
 
 [![A cena nos dois motores](comparacao.jpg)](comparacao.mp4)

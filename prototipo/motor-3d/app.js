@@ -5,7 +5,7 @@
  const next=()=>new Promise(r=>requestAnimationFrame(r))
  const auto=new URLSearchParams(location.search).has('ensaio')
  const start=performance.now()
- const scene=await motorORBIS(canvas,ORBIS_GEO)
+ const scene=await motorORBIS(canvas,window.ORBIS_GEO)
  const {gl,draw}=scene
  const debug=gl.getExtension('WEBGL_debug_renderer_info')
  scene.renderer=debug?gl.getParameter(debug.UNMASKED_RENDERER_WEBGL):gl.getParameter(gl.RENDERER)
@@ -73,7 +73,7 @@
    try{
      const [width,fps]=$('#format').value.split('/').map(Number)
      const blob=await exportMovie(width,fps)
-     const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='orbis-amapa-'+width+'-'+fps+'.mp4';a.click()
+     const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=(canvas.dataset.file||'orbis-amapa')+'-'+width+'-'+fps+'.mp4';a.click()
      setTimeout(()=>URL.revokeObjectURL(a.href),30000)
    }catch(e){status('Falha ao exportar. '+e.message)}
  }

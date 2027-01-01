@@ -6,9 +6,10 @@ const path = require('node:path')
 const {execFileSync} = require('node:child_process')
 const {createCanvas,GlobalFonts} = require('../../lima/previa/node_modules/@napi-rs/canvas')
 
-const out = path.join(__dirname,'saida')
+const vila=process.argv[2]==='vila'
+const out = path.join(__dirname,vila?'vila/saida':'saida')
 const local = name => path.join(out,name)
-const W=1920, H=1080, FPS=30, COUNT=210, POSTER=186
+const W=1920, H=1080, FPS=30, COUNT=210, POSTER=vila?119:186
 const panels=[48,976], top=268, pw=896, ph=504
 const opts={windowsHide:true, maxBuffer:4*1024*1024}
 const read = name => JSON.parse(fs.readFileSync(local(name),'utf8'))
@@ -49,15 +50,18 @@ function board(cpuMs,webMs){
   text('O R B I S',117,78,33,cream,'Inter',700)
   text('·',292,78,34,red,'Plex')
   text('A M A P Á',335,77,29,ice,'Plex')
+  if(vila)text('Vila do Amapá    /    Maio de 1895',1872,77,32,cream,'Inter',500,'right')
+  else {
   text('Oiapoque',1625,77,32,cream,'Inter',500,'right')
   line(1648,66,1700,66,red,3)
   line(1688,54,1700,66,red,3); line(1688,78,1700,66,red,3)
   text('Araguari',1721,77,32)
+  }
   line(48,126,W-48,126,rule); line(48,126,131,126,red,5)
 
   for(let i=0;i<2;i++){
     const x=panels[i]
-    text(['Mapa atual','Protótipo 3D'][i],x,222,80,cream,'Cormorant',700)
+    text([vila?'Cena atual':'Mapa atual','Protótipo 3D'][i],x,222,80,cream,'Cormorant',700)
     text(['CPU · Canvas + x264','WebGL 2 + WebCodecs'][i],x+pw,215,26,ice,'Plex',500,'right')
     c.save(); c.shadowColor='#01091199'; c.shadowBlur=19; c.shadowOffsetY=10
     c.fillStyle='#5c7181'; c.fillRect(x-2,top-2,pw+4,ph+4); c.restore()
@@ -97,8 +101,8 @@ function compose(left,right,background,dest,poster=false){
   const seek=poster?['-ss',String(POSTER/FPS)]:[]
   const codec=poster
     ? ['-c:v','mjpeg','-threads','1','-q:v','2','-update','1']
-    : ['-c:v','libx264','-threads','3','-preset','medium','-crf','17','-maxrate','2360k',
-       '-bufsize','2400k','-pix_fmt','yuv420p','-color_range','tv','-colorspace','bt709',
+    : ['-c:v','libx264','-threads','3','-preset','medium','-crf','17','-maxrate',vila?(process.env.ORBIS_ALTA?'12M':'2650k'):'2360k',
+       '-bufsize',vila?(process.env.ORBIS_ALTA?'14M':'2900k'):'2400k','-pix_fmt','yuv420p','-color_range','tv','-colorspace','bt709',
        '-color_trc','bt709','-color_primaries','bt709','-video_track_timescale','30000',
        '-movflags','+faststart']
   execFileSync('ffmpeg',['-hide_banner','-v','error','-nostdin','-xerror','-y',
@@ -115,7 +119,7 @@ function main(){
   if(![cpu,web].every(v=>Number.isFinite(v)&&v>0))throw Error('Tempos de exportação inválidos')
   check(left); check(right)
   const background=board(cpu,web)
-  const poster=local('comparacao.jpg'), clip=local('comparacao.mp4')
+  const poster=local('comparacao.jpg'), clip=local(vila&&process.env.ORBIS_ALTA?'comparacao-hq.mp4':'comparacao.mp4')
   compose(left,right,background,poster,true)
   compose(left,right,background,clip)
   check(clip,true)

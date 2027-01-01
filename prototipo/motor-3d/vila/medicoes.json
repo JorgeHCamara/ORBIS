@@ -1,0 +1,67 @@
+{
+  "scene": "Vila do Amapá",
+  "seconds": 7,
+  "machine": {
+    "cpu": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "logical_cpus": 12,
+    "gpu": "NVIDIA GeForce GTX 1650, 621.24, 4096 MiB",
+    "node": "v22.22.2",
+    "platform": "win32 10.0.26300",
+    "ram_GiB": 23.7689,
+    "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "canvas": "0.1.80"
+  },
+  "original": {
+    "source": "amapa/previa_v2/chegada.cjs",
+    "first": 768,
+    "last": 977,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frames": 210,
+    "renderMs": 39533.7127,
+    "exportMs": 58715.0587
+  },
+  "webgl": {
+    "width": 1920,
+    "height": 1080,
+    "initMs": 1929.699999988079,
+    "frames": 210,
+    "renderMs": 1803,
+    "renderFps": 116.47254575707154,
+    "rafFps": 86.40730758944184,
+    "p50": 7.200000000000728,
+    "p95": 21.200000000000728,
+    "intervalsOver25": 17,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1650 (0x00001F9D) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36"
+  },
+  "exports": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "frames": 210,
+      "bytes": 17485227,
+      "ms": 5284.8
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "fps": 60,
+      "frames": 420,
+      "bytes": 34570202,
+      "ms": 4146.3
+    },
+    {
+      "width": 3840,
+      "height": 2160,
+      "fps": 30,
+      "frames": 210,
+      "bytes": 69893548,
+      "ms": 8334.5
+    }
+  ],
+  "other1080p30Ms": 6139.8,
+  "notes": "Os dois testes 1080p30 se sobrepuseram em parte. O painel usa o tempo do clipe exibido. No Canvas o cronômetro inclui o arquivo no disco. No WebGL ele termina com o MP4 em memória. Carga, taxa de bits e codificador variam."
+}
