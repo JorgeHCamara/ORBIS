@@ -59,8 +59,8 @@
   "entregas": [
     {
       "file": "orbis_oceano_do_sul_previa_1080p.mp4",
-      "bytes": 107824627,
-      "size_MiB": 102.83,
+      "bytes": 108328921,
+      "size_MiB": 103.31,
       "frames": 1461,
       "width": 1920,
       "height": 1080,
@@ -80,12 +80,12 @@
         "tp": -2.0,
         "lra": 3.1
       },
-      "sha256": "5286cec52386417bf55abdf5b3784ed2d2fabc518695541a2ab1b55e7fd5bbbb"
+      "sha256": "723c20342291b5a4c703e135cda46569c0771f25ef433cc454e31097db076dbe"
     },
     {
       "file": "orbis_oceano_do_sul_previa_celular.mp4",
-      "bytes": 17614780,
-      "size_MiB": 16.8,
+      "bytes": 16308053,
+      "size_MiB": 15.55,
       "frames": 1461,
       "width": 1280,
       "height": 720,
@@ -105,7 +105,7 @@
         "tp": -1.7,
         "lra": 3.1
       },
-      "sha256": "1deeade59c2c25b4062092d563a21e22d4e2b263519a38f96936b10058702f9e"
+      "sha256": "d200ace8bbdc0a574707212c439101705821eb0b6270c0a17506162bc8b21ffb"
     }
   ]
 }

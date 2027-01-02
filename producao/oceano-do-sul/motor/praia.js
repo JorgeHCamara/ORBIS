@@ -278,10 +278,17 @@ window.criarPraia = function criarPraia(canvas) {
     }
     const vec3 adult=vec3(-.58,0.,.18);
     const vec3 calf=vec3(1.26,0.,-.46);
-    // A fase do voo também controla a sombra de contato na areia.
-    float flight(){return clamp((p-.425)/.074,0.,1.);}
+    // Focinho, pés, trajetória e sombras usam o mesmo rumo no plano da areia.
+    const float heading=-.105;
+    mat2 turn(float a) {float s=sin(a),c=cos(a);return mat2(c,s,-s,c);}
+    const float launch=3.68, airTime=.5, land=launch+airTime;
+    float flight(){return clamp((t-launch)/airTime,0.,1.);}
     float arc(float s){return 4.*s*(1.-s);}
-    vec3 stepOfCalf(float s){return vec3(1.09*s,.345*arc(s),-.155*s);}
+    vec3 stepOfCalf(float s){
+      vec2 advance=turn(heading)*vec2(.84*s,0.);
+      float height=.5*9.81*airTime*airTime*s*(1.-s);
+      return vec3(advance.x,height,advance.y);
+    }
   `;
   const model=common+`
     layout(location=0) in vec3 position;
@@ -291,7 +298,6 @@ window.criarPraia = function criarPraia(canvas) {
     out vec3 world,N,tint,local;
     flat out int kind;
     uniform int shadowPass;
-    mat2 turn(float a) {float s=sin(a),c=cos(a);return mat2(c,s,-s,c);}
     void main(){
       N=normal;world=position;local=position;tint=color;
       kind=int(part+.5);
@@ -310,9 +316,9 @@ window.criarPraia = function criarPraia(canvas) {
         float perk=smoothstep(.12,.24,p)-smoothstep(.32,.405,p)
                   +smoothstep(.52,.63,p)-smoothstep(.79,.935,p);
         float s=flight(),liftOff=arc(s);
-        float dip=smoothstep(.342,.405,p)-smoothstep(.405,.425,p)
-                 +.79*(smoothstep(.499,.523,p)-smoothstep(.523,.606,p));
-        float bow=young?-.27+.24*perk-.38*dip-.46*liftOff:
+        float dip=smoothstep(launch-.70,launch-.15,t)-smoothstep(launch-.15,launch,t)
+                 +.79*(smoothstep(land,land+.16,t)-smoothstep(land+.16,land+.82,t));
+        float bow=young?-.27+.24*perk-.32*dip-.32*liftOff:
                         -.11+.21*look-.19*watch+.15*scan;
         if(bone>=4&&bone<=5){
           float at=young?.245:.175;
@@ -326,7 +332,7 @@ window.criarPraia = function criarPraia(canvas) {
         }
         if(bone>=3&&bone<=6) {
           vec3 hinge=vec3(.196,1.428,0.);
-          mat2 tilt=turn((young?-.12+.25*perk+.40*liftOff+.23*dip:
+          mat2 tilt=turn((young?-.12+.25*perk+.32*liftOff+.23*dip:
                          .01+.125*look-.24*watch+.175*scan)+breath*.043);
           mat2 glance=turn((young?.04+.62*perk-.11*liftOff:
                            .06+1.05*look-.24*watch+.76*scan)+.08*sin(1.82*t));
@@ -355,17 +361,19 @@ window.criarPraia = function criarPraia(canvas) {
           if(bone>=7){
             if(bone==9){
               vec2 heel=vec2(world.z>0.?-.146:-.048,.062);
-              mat2 toe=turn(liftOff*(-.62+.91*s));
+              mat2 toe=turn(liftOff*(-.20+.30*s));
               world.xy=heel+toe*(world.xy-heel);N.xy=toe*N.xy;
             }
-            mat2 leg=turn(liftOff*(-.79+1.33*smoothstep(.06,.84,s)));
+            mat2 leg=turn(liftOff*(-.22+.40*smoothstep(.06,.84,s)));
             vec2 hip=vec2(-.076,.69);
             world.xy=hip+leg*(world.xy-hip); N.xy=leg*N.xy;
-            world.x+=.116*dip*smoothstep(.09,.38,world.y)*(1.-smoothstep(.47,.72,world.y));
+            if(bone!=9)world.x+=.116*dip*smoothstep(.13,.38,world.y)*(1.-smoothstep(.47,.72,world.y));
           }
-          world.y-=.151*dip*smoothstep(.091,.68,world.y);
+          if(bone!=9)world.y-=.151*dip*smoothstep(.13,.68,world.y);
         }
-        mat2 az=turn(young?.095-.265*liftOff:-.105);
+        // A planta afunda ligeiramente na areia quando recebe o peso.
+        if(bone>=7)world.y-=.011*(young?1.-liftOff:1.);
+        mat2 az=turn(heading);
         world.xz=az*world.xz;N.xz=az*N.xz;
         world=world*(young?.713:1.)+(young?calf:adult);
         if(young)world+=stepOfCalf(s);
@@ -446,8 +454,11 @@ window.criarPraia = function criarPraia(canvas) {
       return exp(-dot(q*vec2(6.5,19.),q*vec2(6.5,19.)));
     }
     float shade(vec2 q) {
+      q=turn(-heading)*q;
       float a=length(q*vec2(1.51,3.6));
-      return .19*exp(-a*a)+.17*footprint(q-vec2(.09,.165))+.17*footprint(q-vec2(.16,-.16));
+      vec2 nearFoot=(q-vec2(.085,.17))*vec2(4.6,17.);
+      vec2 farFoot=(q-vec2(.183,-.17))*vec2(4.6,17.);
+      return .15*exp(-a*a)+.35*(exp(-dot(nearFoot,nearFoot))+exp(-dot(farFoot,farFoot)));
     }
     vec3 sand(vec2 q,float shore,vec2 grain){
       vec3 k=mix(vec3(.955,.845,.695),vec3(1.,.975,.86),fb(q*1.61));
@@ -556,9 +567,8 @@ window.criarPraia = function criarPraia(canvas) {
     throw Error('Não foi possível criar as sombras da praia.');
   gl.bindFramebuffer(gl.FRAMEBUFFER,null);
   return function draw(t,p) {
-    const travel=smooth(.35,.99,p),e=smooth(0,1,p);
-    const eye=[-.72+.94*e+1.19*travel,1.53+.12*e+.61*travel,5.45-.57*e+1.72*travel];
-    const aim=[.12+.24*e+.39*travel,.918-.013*e-.158*travel,-.14-.96*travel];
+    // Câmera fixa. O apoio das patas fica visível em relação aos grãos de areia.
+    const eye=[.05,1.61,5.3],aim=[.33,.891,-.2];
     const view=unit(sub(aim,eye)),right=unit(cross(view,[0,1,0])),up=cross(right,view);
     function use({pr,u},cast=0){
       gl.useProgram(pr);

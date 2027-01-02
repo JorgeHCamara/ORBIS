@@ -8,7 +8,7 @@ A [abertura](../abertura.js) monta seis planos com três objetos 3D reutilizáve
 | --- | --- | --- |
 | [criarLivro](livro.js) | tempo, progresso, posição da folha, aproximação | Duas páginas com mapas polares e datas, folha curva, sombra e perspectiva. |
 | [criarGlobo](globo.js) | tempo, câmera e paralelo | Globo com iluminação, grade, relevo do atlas e atmosfera. Os métodos `point` e `path` projetam marcadores e traçados com a mesma rotação da superfície. |
-| [criarPraia](praia.js) | tempo, progresso | Cangurus, vegetação, pedras, areia e arrebentação. A posição da câmera e a luz controlam a composição. |
+| [criarPraia](praia.js) | tempo, progresso | Câmera fixa em Lucky Bay. O filhote salta na direção do corpo. O movimento das patas e a sombra na areia usam a mesma fase do salto. |
 
 Cada fábrica recebe uma tela WebGL 2 de 1920 × 1080 e o atlas. Ela devolve uma função de desenho. O motor reutiliza o contexto de cada objeto. Um plano define `asset`, `start`, `params`, a duração opcional da transição em `blend` e a função opcional `overlay`. O motor entrega o tempo total em `t`, o tempo local em `u` e o progresso de zero a um em `p`. A troca de plano ocorre na fala ou na pausa indicada pelos tempos das palavras. O campo opcional `holdAt` fixa o tempo do plano e de seus letreiros. As legendas e o escurecimento seguem o relógio da montagem.
 
@@ -19,7 +19,7 @@ Na pasta deste episódio, com o acervo do ORBIS já instalado, use PowerShell. A
 ```powershell
 python -B tempo.py
 python -B preparar.py
-node render.cjs provas 1 10 14 17.5 22 24 29.1 31.65 32.22 32.83 36.4 46.6 48.05
+node render.cjs provas 1 10 14 17.5 22 24 28.8 31.75 31.9 32.15 32.4 32.56 36.8 46.6 48.05
 node render.cjs export
 python -B finalizar.py
 python -B finalizar.py --verify

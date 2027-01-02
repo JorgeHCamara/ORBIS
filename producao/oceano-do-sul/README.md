@@ -23,7 +23,9 @@ O [texto enviado pelo ORBIS Bot](https://github.com/JorgeHCamara/ORBIS/pull/6#is
 
 A cópia do PR tem 960 × 540 pixels. As cópias locais em 1080p e 720p têm a mesma duração de 48,70 s. A conferência de sincronismo compara o áudio original com a mixagem no início, no meio e no fim.
 
-Nesta [revisão visual](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8295269759), os cangurus e a arrebentação ganharam movimento. O mapa final permanece imóvel por 1,77 s depois da última legenda e antes do escurecimento. A tomada original de **45,82 s** continua inteira, com 0,42 s antes e 2,46 s depois da gravação. A nova leitura de “mas até hoje tem praia que muda de oceano quando você troca de mapa” aguarda autorização do Jorge. Os demais capítulos aguardam a aprovação da prévia.
+A [revisão de Lucky Bay](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8295455422) fixa a câmera na praia. O adulto mantém as patas no mesmo ponto da areia. O filhote salta para a direita de 0:31,90 a 0:32,40 e pousa na direção do focinho. Veja [20 quadros consecutivos do salto](previa/salto.jpg), com o mesmo recorte do início ao fim.
+
+O mapa final permanece imóvel por 1,77 s depois da última legenda e antes do escurecimento. A tomada original de **45,82 s** continua inteira, com 0,42 s antes e 2,46 s depois da gravação. A nova leitura de “mas até hoje tem praia que muda de oceano quando você troca de mapa” aguarda autorização do Jorge. Os demais capítulos aguardam a aprovação da prévia.
 
 [Critérios de produção](PRODUCAO.md) · [Legendas em português](orbis_oceano_do_sul_previa_pt-BR.srt) · [Tempos de palavras e cenas](tempo.json) · [Motor 3D e montagem](motor/README.md)
 
