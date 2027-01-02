@@ -1,22 +1,21 @@
-# Quarta versão · revisão de escuta
+# Quinta versão · revisão de escuta
 
-[Leitura do ORBIS Bot](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8293945894) · [Terceira versão](https://github.com/JorgeHCamara/ORBIS/blob/ffbec6ca7faf29a970da301345f2cb3f079d3824/producao/oceano-do-sul/roteiro.md) · [Histórico dos ajustes anteriores](https://github.com/JorgeHCamara/ORBIS/blob/ffbec6ca7faf29a970da301345f2cb3f079d3824/producao/oceano-do-sul/revisao.md) · [Roteiro atual](roteiro.md)
+[Leitura do ORBIS Bot](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8294181791) · [Quarta versão](https://github.com/JorgeHCamara/ORBIS/blob/a1d0242ecd5bcbae389306d7b0cc9d0689bfdae1/producao/oceano-do-sul/roteiro.md) · [Histórico dos ajustes anteriores](https://github.com/JorgeHCamara/ORBIS/blob/a1d0242ecd5bcbae389306d7b0cc9d0689bfdae1/producao/oceano-do-sul/revisao.md) · [Roteiro atual](roteiro.md) · [Fontes e mapas](fontes.md)
 
-O Bounty entra em **2min54s**, 58 segundos antes da versão anterior. Os capítulos sobre a divisão de 1953 e as duas páginas ausentes passaram de 345 para 194 palavras. A leitura completa ficou em **8min13s**, com 1.311 palavras e 94 frases de até 20 palavras.
+O roteiro tem **1.471 palavras em 109 frases de até 20 palavras**. O tempo previsto passou de 8min13s para **9min13s**. O Bounty entra em 3min17s. A leitura distingue o círculo fixo do mapa internacional da faixa de água que muda de lugar.
 
-| Pontos da revisão | Dúvida na escuta | Ajuste |
-| --- | --- | --- |
-| 1 | O que desapareceu? | O nome saiu da lista. A nota do livro ainda o menciona. |
-| 2–3 | O que se pode concluir sem ver a projeção? | A voz situa os mapas retangulares e localiza o círculo a 60° S antes de comparar as distâncias. |
-| 4–7 | A voz repetia os nomes escritos e as consultas. | Saíram as consultas e a posição brasileira da época. A mudança sazonal dificulta fixar a linha. A viagem do Rio à Antártida mostra a consequência. |
-| 8–10 | O processo de aprovação atrasava a viagem. | Restaram as duas páginas, a disputa que impediu a edição e a decisão separada de 2023. A praia aparece uma vez. |
-| 11–13 | O Bounty mudou de destino? | O destino é o Taiti. A tripulação tenta ir pra oeste. O vento e as ondas empurram o veleiro de volta. O capitão vira pra leste, rumo à África. Os números dos apelidos vêm das faixas de latitude. |
-| 14–16 | Largura da corrente ou distância entre continentes? | A voz distingue o espaço entre as costas dos 800 km da passagem. A quantidade de água se refere a um segundo nos dois casos. O navio brasileiro aparece na chegada à ilha. |
-| 17–20 | A presença do Brasil implica soberania? | A frase diz diretamente que o Brasil mantém uma estação e não reivindica a ilha nem qualquer outra parte da Antártida. A ilha Pedro I é localizada em relação à costa. O acordo mantém abertas as disputas antigas e impede novas reivindicações. |
-| 21–22 | O que o navio descobriu antes da linha? | A pesquisa de 2011 termina na distância que ainda faltava até o limite. A curva completa e o círculo abrem o capítulo da Geórgia do Sul. |
+| Pontos | O que muda na escuta |
+| --- | --- |
+| 2 e 12 | A abertura explica o uso do livro por quem faz mapas e guias de navegação. O nome sai da lista de oceanos em 1953 e só então vem a frase sobre a água. Os cangurus aparecem na areia. A troca entre o mapa australiano e o mapa internacional tem uma referência explícita. |
+| 1, 8 e 9 | O mapa retangular inclui o polo. A borda inteira representa um ponto. No globo esférico, duas voltas a 60° equivalem a uma no Equador. A viagem a 60° N para em terra firme no Canadá. Sai a rodovia. |
+| 10 e 11 | A falta de terra no caminho leva à pergunta sobre o fim do Atlântico. A narração define a borda da água gelada e explica o problema de fixá-la. A narração situa as outras duas linhas na África e na Tasmânia. O Índico e a viagem do Rio mostram duas consequências da divisão. |
+| 3 | A edição de 2002 ficou sem as duas páginas. Em 2023, a organização responsável pelo livro mudou os limites em volta da Antártida. A mesma viagem do Rio atravessa dois oceanos. |
+| 4 e 13 | A narração liga a força dos ventos à falta de grandes barreiras de terra. Os apelidos viram parte da rota. O veleiro chegou a 60°24′ S e voltou à faixa dos cinquenta. A tripulação chegou a bombear água de hora em hora. |
+| 14 | O Drake é o trecho mais estreito da volta e a corrente inteira passa por ele. A comparação com os rios mantém um segundo dos dois lados. |
+| 15 e 16 | A ilha tem três reivindicações. O Brasil mantém uma estação e não reivindica terras. O acordo preserva as posições anteriores e impede reivindicações novas ou maiores. |
+| 6 | O continente cercado pelo oceano explica o contraste entre os polos. Mesmo com rocha por baixo, o gelo leva o alfinete e os prédios da estação. |
+| 5 | O navio segue rumo à Antártida. A queda de temperatura cabe em uma frase. A largura de 74 km e a medição na volta dão escala à mudança. Na ida, ainda faltava o dobro da largura da faixa até o círculo. |
+| 7 | A borda também separa grupos de animais. O krill liga os lobos-marinhos às redes de pesquisa. A volta do nome leva à escolha entre as duas formas de marcar o limite. |
+| 17 | A leitura entre capítulos usa a mesma viagem do Rio nos dois mapas, segue o vento até a corrente e passa do marco do polo ao termômetro no mar. A Geórgia do Sul mostra a consequência da diferença entre a borda e o círculo. |
 
-## Verificação da costa
-
-Pela definição da OHI, o Oceano do Sul banha várias ilhas e a costa de um único continente. A formulação vale para o mapa internacional. A história compara o gelo sobre a água no norte com o gelo sobre a rocha no sul. O alfinete da abertura volta como uma estaca no gelo que se desloca cerca de dez metros por ano.
-
-Os títulos e a capa **SUMIU?** permanecem. A gravação aguarda a aprovação do Jorge. A produção completa depende de uma decisão posterior sobre a prévia.
+A gravação aguarda a aprovação do Jorge. A produção completa depende de uma decisão posterior sobre a prévia.

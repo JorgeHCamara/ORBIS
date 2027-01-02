@@ -11,11 +11,11 @@ A capa repete a vista do globo pelo Polo Sul em 1937 e em 1953. A água ocupa o 
 
 A pergunta que guia o roteiro é como marcar o fim de um oceano em volta de um continente sem outra costa à frente. A abertura compara duas edições da publicação sobre limites dos oceanos. O fim contrapõe o círculo de 60° sul à mudança da água e à distribuição do krill.
 
-## Quarta versão
+## Quinta versão
 
 [Roteiro completo](roteiro.md) · [Fontes, mapas e cálculos](fontes.md) · [Decisões de revisão](revisao.md)
 
-O texto tem 1.311 palavras de narração. A 159,56 palavras por minuto, a estimativa é de 8min13s. O Bounty entra em 2min54s. O novo capítulo sobre os polos retoma os alfinetes do mapa e mostra por que o marco no gelo muda de lugar todo ano.
+O texto tem 1.471 palavras de narração. A 159,56 palavras por minuto, a estimativa é de 9min13s. O Bounty entra em 3min17s. O círculo de sessenta graus reaparece na rota do veleiro e na comparação entre a temperatura da água e o limite do mapa.
 
 ## Próximas decisões
 
