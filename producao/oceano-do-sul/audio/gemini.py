@@ -11,7 +11,24 @@ model='gemini-3.8-flash-tts'
 voice='voice_3h1dmgpmtylt'
 style='narrador brasileiro de documentário moderno, tom acolhedor, curioso e conversacional, ritmo envolvente, sem pressa. Mantenha o ritmo natural do canal, cerca de 155 palavras por minuto. Respire meio segundo entre frases e mantenha a entonação natural. Leia só o texto, em português do Brasil.'
 stem=sys.argv[1]
-if stem=='retomadas':
+if stem=='continente':
+    script=json.loads((A/'roteiro.json').read_text(encoding='utf8'))['alfinetes'].split('\n\n')[8]
+    assert len(script.split())==19 and script=='Um navio pode seguir esse círculo sempre pra leste e dar a volta no mundo sem esbarrar num continente.'
+    style+=(' É uma frase no meio do documentário. Fale com fluidez em cerca de cinco segundos e meio. '
+            'Mantenha exatamente “pra leste” e “num continente”. Pronuncie o N inicial e a vogal nasal de NUM com nitidez, '
+            'como na contração de em e um, sem separar as sílabas. Termine continente com uma queda natural da voz.')
+elif stem=='ajustes':
+    # Seis frases e uma única solicitação autorizada. Não repetir automaticamente.
+    source=json.loads((A/'roteiro.json').read_text(encoding='utf8'))
+    selected=[('bounty',7),('bounty',10),('drake',2),('ferraz',6),('termometro',3),('termometro',5)]
+    script='\n\n'.join(source[k].strip().split('\n\n')[i-1] for k,i in selected)
+    assert len(script.split())==70
+    style+=(' Leia cada uma das seis frases separadamente, com uma pausa de um segundo entre elas. '
+            'Pronuncie com nitidez marinheiros (ma-ri-NHEI-ros), Bounty (BÁUN-ti) e Drake (DRÊI-que). '
+            'As frases três, quatro e seis começam claramente por A África, Essas áreas e O navio. '
+            'Articule as preposições e não acrescente sons antes da primeira vogal. '
+            'Mantenha a mesma voz e o andamento natural de documentário durante toda a leitura.')
+elif stem=='retomadas':
     # Uma única sessão, somente os dois trechos da abertura confirmados pelo Jorge.
     paragraphs=(ROOT/'producao/oceano-do-sul/roteiro.md').read_text(encoding='utf-8-sig').split('\n## ')[1]
     words=paragraphs.partition('\n')[2].split()

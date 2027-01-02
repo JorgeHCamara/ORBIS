@@ -561,7 +561,7 @@ window.criarPraia = function criarPraia(canvas) {
                   texture(shadows,a+vec3(-d.y,d.x,0.))+texture(shadows,a+vec3(d.y,-d.x,0.)));
     }
     vec3 finishColor(vec3 rgb){
-      vec2 v=gl_FragCoord.xy/vec2(1920.,1080.)-.5;
+      vec2 v=gl_FragCoord.xy/vec2(${canvas.width}.,${canvas.height}.)-.5;
       float grain=.019*(n(gl_FragCoord.xy)-.5);
       return rgb*(1.027-.235*dot(v,v))+grain;
     }

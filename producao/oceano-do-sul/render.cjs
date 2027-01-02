@@ -2,7 +2,10 @@
 // Chrome isolated from the user profile. No sockets, no dependencies.
 const {spawn}=require('node:child_process'),fs=require('node:fs'),path=require('node:path'),{pathToFileURL}=require('node:url')
 const {once}=require('node:events')
-const root=path.join(__dirname,'previa')
+const cap=process.argv[2]==='cap'?Number(process.argv[3]):null
+if(cap!==null&&(!Number.isInteger(cap)||cap<1||cap>10))throw Error('Capítulo inválido')
+if(cap)process.argv.splice(2,2)
+const root=cap?path.join(__dirname,'filme',process.env.ORBIS_REVIEW_DIR==='retomada'?'retomada':'',String(cap).padStart(2,'0')):path.join(__dirname,'previa')
 const sleep=ms=>new Promise(r=>setTimeout(r,ms))
 const mode=process.argv[2]||'gpu'
 async function main(){
@@ -64,6 +67,13 @@ async function main(){
       if(!Number.isFinite(+arg)||+arg<0)throw Error('Tempo inválido')
       await frame(+arg,'quadro'+Number(arg))
     }
+  }else if(mode==='ensaio'){
+    const samples=await ev("TEMPOS.sentences.map(s=>(s.start+s.end)/2)")
+    for(const [idx,t] of samples.entries()){
+      const url=await ev(`(()=>{orbis.draw(${t});let c=document.createElement('canvas');c.width=768;c.height=432;c.getContext('2d').drawImage(orbis.canvas,0,0,768,432);return c.toDataURL('image/jpeg',.95)})()`)
+      fs.writeFileSync(path.join(base,'fala'+String(idx+1).padStart(2,'0')+'.jpg'),Buffer.from(url.split(',')[1],'base64'))
+    }
+    console.log('Quadros:',samples.length)
   }else if(mode==='export'){
    async function save(w,fps){
     const result=await ev(`orbis.export(${w},${fps}).then(blob=>{window.movie=blob;return {bytes:blob.size,ms:orbis.exportTime}})`)
@@ -77,7 +87,7 @@ async function main(){
     stream.end();await once(stream,'finish')
     fs.writeFileSync(out+'.json',JSON.stringify({...result,...gpu,width:w,fps},null,2))
    }
-   await save(1920,30)
+   await save(await ev('orbis.canvas.width'),30)
   }else throw Error('gpu | provas [s...] | export')
  }finally{
   if(p.exitCode===null){try{await send('Browser.close',{},false)}catch{};await closed}

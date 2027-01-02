@@ -1,0 +1,43 @@
+{
+  "original": "917819d781eebbc651cb15b06c88b095de63c40b02201fdf1c2448f6f2852173",
+  "replacement": "cb271881a1e7a62f0832851acd220bdfdd4cb3af2db7c3abc29b08d887fc5755",
+  "voice": "voice_3h1dmgpmtylt",
+  "model": "gemini-3.8-flash-tts",
+  "text": "Por que um veleiro na ponta da América do Sul virou em direção à África pra chegar ao Taiti?\n\nEm mil setecentos e oitenta e oito, um veleiro chamado Bounty tentou contornar o cabo Horn.\n\nPra chegar ao Taiti por ali, o veleiro precisava seguir pra oeste.\n\nSó que perto do cabo o vento costuma soprar pra leste.\n\nNo sul, tem menos terra pra frear o vento do que no norte.\n\nPor isso, os ventos dos quarenta graus sul costumam ser mais fortes que os dos quarenta graus norte.\n\nOs marinheiros apelidaram essa faixa do sul de quarenta rugidores.\n\nMais ao sul vêm os cinquenta furiosos e os sessenta uivantes.\n\nO Bounty chegou até os sessenta uivantes, onde hoje fica o Oceano do Sul.\n\nMesmo assim, o vento e as ondas empurraram o Bounty de volta pra leste.\n\nEm doze dias, o veleiro recuou quase quatrocentos quilômetros.\n\nAs ondas entravam no navio, e a tripulação tinha que bombear água pra fora de hora em hora.\n\nDepois de um mês tentando contornar o cabo Horn, o capitão desistiu dessa rota.\n\nVirou o navio pra leste, a favor do vento, e atravessou o Atlântico rumo à África.\n\nO Bounty contornou o sul da África, cruzou o Índico e passou pelo sul da Austrália.\n\nAssim, chegou ao Taiti pelo outro lado do Pacífico.",
+  "splices": [
+    {
+      "sentence": 7,
+      "text": "Os marinheiros apelidaram essa faixa do sul de quarenta rugidores.",
+      "old": [
+        684000,
+        787680
+      ],
+      "source": [
+        0,
+        88560
+      ],
+      "gain_db": 0.26,
+      "samples": 92160,
+      "wpm": 156.25,
+      "original_speed": true
+    },
+    {
+      "sentence": 10,
+      "text": "Mesmo assim, o vento e as ondas empurraram o Bounty de volta pra leste.",
+      "old": [
+        1032240,
+        1138080
+      ],
+      "source": [
+        96960,
+        207360
+      ],
+      "gain_db": 1.6,
+      "samples": 110400,
+      "wpm": 182.61,
+      "original_speed": true
+    }
+  ],
+  "transition": 432,
+  "sha256": "6ebf3ac1abc74c800af093fb980a1d760dcd8b69529785a97e291756d4024daa"
+}

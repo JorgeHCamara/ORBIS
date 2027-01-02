@@ -11,11 +11,29 @@ A capa repete a vista do globo pelo Polo Sul em 1937 e em 1953. A água ocupa o 
 
 A pergunta que guia o roteiro é como marcar o fim de um oceano em volta de um continente sem outra costa à frente. A abertura compara duas edições da publicação sobre limites dos oceanos. O fim contrapõe o círculo de 60° sul à mudança da água e à distribuição do krill.
 
+## Filme completo
+
+[**Quadros dos dez capítulos**](filme/quadros.jpg) · [Capa](filme/capa.jpg) · [Comparação com a vila do Amapá](filme/comparacao.jpg) · [Legendas em português](filme/orbis_oceano_do_sul_pt-BR.srt)
+
+O filme dura **8min55,3s**. São **16.059 quadros** a 30 por segundo e **231 legendas**. O [roteiro](roteiro.md) tem 1.454 palavras. Os [tempos dos capítulos](fontes.md) seguem a gravação. Os primeiros 49,70 segundos preservam a mixagem aprovada da abertura.
+
+No mapa de 1953, o narrador vai do Rio à Antártida sem sair do Atlântico. O convite à inscrição começa aos 2min26,81s. O botão “Inscreva-se” entra na margem do mapa quando a voz pede a inscrição e sai ao fim de “uma história”. A [pergunta final](roteiro.md#a-ilha-do-lado-frio) deixa a escolha do limite para o público.
+
+As cópias locais ficam na pasta `filme`. O arquivo `orbis_oceano_do_sul_4k.mp4` preserva os quadros originais de 3840 × 2160. Os arquivos `orbis_oceano_do_sul_1080p.mp4` e `orbis_oceano_do_sul_celular.mp4` usam 1920 × 1080 e 1280 × 720. Os três têm legendas na imagem e a mesma faixa de áudio estéreo a 48 kHz. O SRT separado serve para consulta e acessibilidade.
+
+A [cópia compacta](filme/compacto.json), `orbis_oceano_do_sul_compacto.mp4`, cabe em 28,42 MiB. Ela preserva o áudio integral e reduz a imagem para 640 × 360 a 15 quadros por segundo. O último quadro se estende 0,033 s além do som.
+
+[Descrição, capítulos e comentário para o YouTube](DESCRICAO_YOUTUBE.md) · [Três ideias para Shorts](SHORTS.md)
+
+[Controle dos arquivos](filme/controle.json) · [Relógio de palavras e legendas](filme/tempo.json) · [Mixagem](filme/mix.json) · [Movimento e pausas](movimento.json) · [Conferência da narração](audio/escuta-filme.md) · [Como montar o filme](motor/README.md#filme-completo)
+
+Os navios, as estações, os animais e o relevo são ilustrações. As rotas reconstituem o sentido das viagens. As réguas medem a distância entre paralelos. A curva azul do último capítulo usa a média por longitude das posições semanais da Frente Polar de 2002 a 2014, de [Natalie M. Freeman e Nicole S. Lovenduski, 2016](https://doi.org/10.1594/PANGAEA.855640), sob [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). A média e o desenho na projeção do globo são do ORBIS.
+
 ## Roteiro com pedido de inscrição
 
 [Roteiro completo](roteiro.md) · [Fontes, mapas e cálculos](fontes.md) · [Decisões de revisão](revisao.md)
 
-O [pedido de inscrição](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8297846066) acrescenta duas frases ao fim do terceiro capítulo. O texto passa a ter **1.454 palavras**. A 159,56 palavras por minuto, a estimativa é de **9min07s**. As 139 palavras da abertura continuam iguais. Restam 1.315 para gravar após a confirmação do Jorge. A [regra do canal](../../REGRAS.md) mantém a pergunta final para os comentários.
+O [pedido de inscrição](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8297846066) acrescenta duas frases ao fim do terceiro capítulo. O texto passa a ter **1.454 palavras**. A gravação preserva as 139 palavras da abertura. As duas frases novas foram gravadas com o terceiro capítulo, como pede a [regra do canal](../../REGRAS.md).
 
 ## Prévia · A praia dos cangurus
 
@@ -33,7 +51,7 @@ Na [sequência de 0:31,83 a 0:33,33](previa/apoio.jpg), as marcas vermelhas indi
 
 A última legenda sai em 0:47,41. A distância de quase 2.900 km permanece visível por 1,76 s antes de a imagem escurecer.
 
-Com a confirmação direta do Jorge, o narrador regravou as [duas passagens](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8296339672) na mesma sessão. Em 0:24, a nova leitura começa em “mas até hoje”. Em 0:42, ouvimos a frase completa “Da mesma praia até o Oceano do Sul são quase dois mil e novecentos quilômetros”. As [emendas](audio/praia_revisada.emendas.json) preservam a velocidade da gravação. Os demais capítulos aguardam a aprovação da nova prévia pelo Jorge.
+Com a confirmação direta do Jorge, o narrador regravou as [duas passagens](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8296339672) na mesma sessão. Em 0:24, a nova leitura começa em “mas até hoje”. Em 0:42, ouvimos a frase completa “Da mesma praia até o Oceano do Sul são quase dois mil e novecentos quilômetros”. As [emendas](audio/praia_revisada.emendas.json) preservam a velocidade da gravação.
 
 [Critérios de produção](PRODUCAO.md) · [Legendas em português](orbis_oceano_do_sul_previa_pt-BR.srt) · [Tempos de palavras e cenas](tempo.json) · [Motor 3D e montagem](motor/README.md)
 

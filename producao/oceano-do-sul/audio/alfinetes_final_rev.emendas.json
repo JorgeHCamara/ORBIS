@@ -1,0 +1,30 @@
+{
+  "original": "15496451b04a40574bea40585ec10a7f101ebdae480389cd54ac5066c684d31e",
+  "replacement": "3c397c69f913d21549341198eb84d7cce59aa90ba2176506c0190a8318beabb4",
+  "voice": "voice_3h1dmgpmtylt",
+  "model": "gemini-3.8-flash-tts",
+  "text": "Imagine um mapa retangular que mostre o mundo inteiro até o Polo Sul.\n\nEspete um alfinete no canto de baixo à esquerda e outro no meio da borda de baixo.\n\nNa Terra, que distância separa os dois alfinetes?\n\nZero.\n\nNesse mapa, o Polo Sul, que é um ponto só, fica esticado pela borda de baixo inteira.\n\nO limite do Oceano do Sul fica a sessenta graus ao sul do Equador.\n\nNo mapa retangular, essa linha parece tão comprida quanto o Equador.\n\nMas, num globo, uma volta pelo Equador é tão comprida quanto duas voltas nesse círculo.\n\nUm navio pode seguir esse círculo sempre pra leste e dar a volta no mundo sem esbarrar num continente.\n\nA sessenta graus ao norte do Equador, o navio não completaria a volta.\n\nNo Canadá, por exemplo, a linha passa por terra firme.",
+  "sha256": "87facc3acc0a74eca392a19345a2f5bddc0f7c15de051e100c422a32cb5d9f77",
+  "samples": 1148640,
+  "transition": 432,
+  "rate": 24000,
+  "original_speed": true,
+  "splices": [
+    {
+      "sentence": 9,
+      "text": "Um navio pode seguir esse círculo sempre pra leste e dar a volta no mundo sem esbarrar num continente.",
+      "old": [
+        817200,
+        967680
+      ],
+      "source": [
+        0,
+        150480
+      ],
+      "gain_db": -0.83,
+      "wpm": 181.82,
+      "baseline_wpm": 173.0,
+      "original_speed": true
+    }
+  ]
+}

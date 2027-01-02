@@ -2,20 +2,20 @@
 
 [Roteiro com pedido de inscrição](roteiro.md) · [Ajustes após a escuta](revisao.md)
 
-**1.454 palavras faladas · 9min07s** a 159,56 palavras por minuto. A contagem exclui os títulos e separa palavras por espaços. “Lobos-marinhos” conta como uma palavra. A duração da voz gravada determinará os tempos definitivos.
+**1.454 palavras faladas · 8min55,30s** na [montagem final](filme/tempo.json), com as pausas de leitura. A estimativa anterior era de 9min07s a 159,56 palavras por minuto. A contagem exclui os títulos e separa palavras por espaços. “Lobos-marinhos” conta como uma palavra.
 
-| Início previsto | Capítulo | Palavras |
+| Início no filme | Capítulo | Palavras |
 | --- | --- | ---: |
-| 0:00 | A praia dos cangurus | 139 |
-| 0:52 | Dois alfinetes no mesmo lugar | 138 |
-| 1:44 | Do Brasil à Antártida sem sair do Atlântico | 159 |
-| 2:44 | As duas páginas que faltavam | 109 |
-| 3:25 | O caminho mais longo pro Taiti | 220 |
-| 4:48 | Onde a corrente se aperta | 116 |
-| 5:31 | Três países, uma ilha e uma estação brasileira | 130 |
-| 6:20 | O alfinete que sai do lugar | 118 |
-| 7:05 | A água fria chega antes | 94 |
-| 7:40 | A ilha do lado frio | 231 |
+| 0:00,00 | A praia dos cangurus | 139 |
+| 0:49,70 | Dois alfinetes no mesmo lugar | 138 |
+| 1:40,47 | Do Brasil à Antártida sem sair do Atlântico | 159 |
+| 2:36,77 | As duas páginas que faltavam | 109 |
+| 3:16,63 | O caminho mais longo pro Taiti | 220 |
+| 4:35,93 | Onde a corrente se aperta | 116 |
+| 5:19,63 | Três países, uma ilha e uma estação brasileira | 130 |
+| 6:11,40 | O alfinete que sai do lugar | 118 |
+| 6:54,70 | A água fria chega antes | 94 |
+| 7:29,13 | A ilha do lado frio | 231 |
 
 Usar o motor de cenas e a biblioteca de objetos em 3D. Quando houver muitos nomes simultâneos, apresentar um mapa plano. Identificar o círculo fixo em carmim e a borda da água gelada como uma faixa azul.
 

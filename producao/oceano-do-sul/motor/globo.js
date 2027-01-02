@@ -17,6 +17,7 @@ window.criarGlobo=function criarGlobo(surface,atlas){
  uniform sampler2D fibres;
  uniform float limit;
  uniform float lineStrength;
+ uniform vec2 sectors;
  out vec4 color;
  const float pi=3.14159265359;
  float noise(vec2 p){
@@ -56,7 +57,7 @@ window.criarGlobo=function criarGlobo(surface,atlas){
    return ice*mix(vec3(.59,.73,.82),vec3(1.025,1.018,1.),light);
  }
  void main(){
-   vec2 pixel=gl_FragCoord.xy;
+   vec2 pixel=gl_FragCoord.xy*${(1920/surface.width).toFixed(4)};
    vec2 q=(pixel-camera.xy)/camera.z;
    float r=length(q),dist=(r-1.)*camera.z;
    float incidence=dot(q/max(r,.001),sun);
@@ -109,6 +110,24 @@ window.criarGlobo=function criarGlobo(surface,atlas){
    sea+=vec3(.091,.16,.16)*pow(spec,19.)*(.94+.52*pool.y)*(1.-shelf*.54);
    sea+=vec3(.125,.135,.124)*pow(spec,93.)*(.72+.59*detail+.32*eddy.y)*(1.-shelf*.74);
    vec3 rgb=mix(mix(sea,rock,land),snow,ice);
+   // Reivindicações no continente. O mar continua com a cor da água.
+   if(sectors.x>0. && ice>.001 && lat< -pi/3.){
+     float x=degrees(lon);
+     bool ar=x>=-74.&&x<=-25.,cl=x>=-90.&&x<=-53.,uk=x>=-80.&&x<=-20.;
+     bool freeArea=x< -90. && x> -150.;
+     vec3 dye;
+     if(freeArea)dye=mix(vec3(.68,.83,.86),vec3(1.,.67,.17),sectors.y);
+     else if(cl||ar||uk)dye=cl&&ar&&uk?vec3(.75,.12,.12):ar?vec3(.27,.51,.65):cl?vec3(.91,.41,.22):vec3(.52,.34,.66);
+     else if(x< -150.||x>=160.)dye=vec3(.36,.55,.83);
+     else if(x<45.)dye=vec3(.16,.45,.47);
+     else if(x>=136.&&x<142.)dye=vec3(.71,.32,.5);
+     else dye=vec3(.89,.61,.23);
+     float h=sin((pixel.x+pixel.y)*.53);
+     float stripe=smoothstep(-.18,.54,h);
+     if(ar&&cl&&uk)stripe=max(stripe,smoothstep(-.18,.54,sin((pixel.x-pixel.y)*.54)));
+     vec3 paint=dye*(.86+.18*light);
+     rgb=mix(rgb,paint,ice*sectors.x*(.55+.37*stripe));
+   }
    // Atmosfera no limbo. A luz rasante é mais quente na face iluminada.
    float limb=max(0.,1.-n.z);
    float haze=skyLight*(.17*limb*limb+.83*pow(limb,4.6));
@@ -127,7 +146,7 @@ window.criarGlobo=function criarGlobo(surface,atlas){
  if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program))
  gl.useProgram(program)
  const loc=s=>gl.getUniformLocation(program,s)
- const u={}; for(const n of ['camera','frame','limit','lineStrength'])u[n]=loc(n)
+ const u={}; for(const n of ['camera','frame','limit','lineStrength','sectors'])u[n]=loc(n)
  gl.activeTexture(gl.TEXTURE0)
  gl.bindTexture(gl.TEXTURE_2D,gl.createTexture())
  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,atlas)
@@ -150,12 +169,12 @@ window.criarGlobo=function criarGlobo(surface,atlas){
  gl.generateMipmap(gl.TEXTURE_2D)
  gl.uniform1i(loc('fibres'),1)
  const rad=Math.PI/180, {sin,cos}=Math
- return function globe(t,{x=960,y=540,r=550,lon=0,lat=-90,limit=-60,amount=0}){
+ return function globe(t,{x=960,y=540,r=550,lon=0,lat=-90,limit=-60,amount=0,claims=0,unclaimed=0}){
    let a=lon*rad,b=lat*rad,ca=cos(a),sa=sin(a),cb=cos(b),sb=sin(b)
    gl.uniformMatrix3fv(u.frame,false,[-sa,ca,0,-ca*sb,-sa*sb,cb,ca*cb,sa*cb,sb])
    gl.uniform3f(u.camera,x,1080-y,r)
-   gl.uniform1f(u.limit,limit*rad);gl.uniform1f(u.lineStrength,amount)
-   gl.viewport(0,0,1920,1080);gl.drawArrays(gl.TRIANGLES,0,3)
+   gl.uniform1f(u.limit,limit*rad);gl.uniform1f(u.lineStrength,amount);gl.uniform2f(u.sectors,claims,unclaimed)
+   gl.viewport(0,0,surface.width,surface.height);gl.drawArrays(gl.TRIANGLES,0,3)
    function point(lon1,lat1){
      const h=rad*(lon1-lon),g=rad*lat1,k=cos(g)*cos(h)
      return [x+r*cos(g)*sin(h),y-r*(cb*sin(g)-sb*k),sb*sin(g)+cb*k]

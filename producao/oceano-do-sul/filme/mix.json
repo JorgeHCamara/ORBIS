@@ -1,0 +1,1006 @@
+{
+  "master_sha256": "2df2ad714b08e9b9a5dc8d21b32e6327033eedc2526855efe2f740fa4c0c437f",
+  "voice_sha256": "a826d97543ec4cf0910144e88f84804c34d1ff2c4f4de8f34c6e15a9443a5f99",
+  "sample_rate": 48000,
+  "channels": 2,
+  "bits": 24,
+  "voice_rate": 24000,
+  "master_samples": 25694400,
+  "voice_samples": 12847200,
+  "video_frames": 16059,
+  "duration_s": 535.3,
+  "preview_sha256": "2d61270b0611c12a4a5908fa6f9947b13c01bfc14ece739b75fadf39e6c5feb7",
+  "preview_identical_samples": 2385600,
+  "preview_identical_seconds": 49.7,
+  "preview_pcm_identical": true,
+  "timeline_sha256": "53815e3c8ce135c16cde6652927285e6e3538e4961fcb2bd285364a9b09e5c8c",
+  "script_sha256": "a2d43ab0894109a88d5e367aa93861dc83701fb7f3cda0ad7365d943c0a22d29",
+  "placed": [
+    {
+      "index": 1,
+      "section": "praia_revisada",
+      "file": "praia_revisada.wav",
+      "sha256": "432b62aaa853d10e3c924419482115e1933070f31c119e0f446d69a4716fc6f8",
+      "pcm_sha256": "11dc99216c6a2dcd5f2f1ee51e43fe1a041bd78ac7541441f85214d691cedd3d",
+      "start_sample": 20160,
+      "end_sample": 2266270,
+      "start_24k": 10080,
+      "end_24k": 1133135,
+      "native_samples": 1123055,
+      "start_s": 0.42,
+      "end_s": 47.21395833333333,
+      "gap_before_s": 0.42,
+      "source": {
+        "i": -21.0,
+        "tp": -1.4,
+        "lra": 3.6
+      }
+    },
+    {
+      "index": 2,
+      "section": "alfinetes_final_rev",
+      "file": "alfinetes_final_rev.wav",
+      "sha256": "87facc3acc0a74eca392a19345a2f5bddc0f7c15de051e100c422a32cb5d9f77",
+      "pcm_sha256": "079edb49007501cecb3fe3eaed45532d4f41b5a4b495abf0134ffa5bccf7ebd8",
+      "start_sample": 2405760,
+      "end_sample": 4703040,
+      "start_24k": 1202880,
+      "end_24k": 2351520,
+      "native_samples": 1148640,
+      "start_s": 50.12,
+      "end_s": 97.98,
+      "gap_before_s": 2.906041666666667,
+      "source": {
+        "i": -20.8,
+        "tp": -1.7,
+        "lra": 4.1
+      },
+      "level_db": -0.2,
+      "premix_voice_dbfs": -21.11,
+      "premix_bed_dbfs": -40.14,
+      "voice_above_bed_db": 19.03
+    },
+    {
+      "index": 3,
+      "section": "atlantico",
+      "file": "atlantico.wav",
+      "sha256": "a9a87c843b3db30e426a983ad01200dc4f7881a8471c8b28dcce3c5f3d6b01de",
+      "pcm_sha256": "0bd435e0bac6fc6c5f835465946f545794489734abdd451e30b2108479b16b4f",
+      "start_sample": 4842560,
+      "end_sample": 7405280,
+      "start_24k": 2421280,
+      "end_24k": 3702640,
+      "native_samples": 1281360,
+      "start_s": 100.88666666666667,
+      "end_s": 154.27666666666667,
+      "gap_before_s": 2.9066666666666667,
+      "source": {
+        "i": -19.8,
+        "tp": -1.2,
+        "lra": 4.4
+      },
+      "level_db": -1.2,
+      "premix_voice_dbfs": -21.15,
+      "premix_bed_dbfs": -39.65,
+      "voice_above_bed_db": 18.5
+    },
+    {
+      "index": 4,
+      "section": "paginas",
+      "file": "paginas.wav",
+      "sha256": "1dea81d17d2bffda62263a45c58230d196c87e14a73aeb9c2292605c90adbe63",
+      "pcm_sha256": "dbf69d2e2ebdf68fcca55857f64709a05e1c1cc778c725ea32267773ee0edfcd",
+      "start_sample": 7544960,
+      "end_sample": 9319040,
+      "start_24k": 3772480,
+      "end_24k": 4659520,
+      "native_samples": 887040,
+      "start_s": 157.18666666666667,
+      "end_s": 194.14666666666668,
+      "gap_before_s": 2.91,
+      "source": {
+        "i": -20.4,
+        "tp": -1.7,
+        "lra": 3.2
+      },
+      "level_db": -0.6,
+      "premix_voice_dbfs": -21.24,
+      "premix_bed_dbfs": -40.7,
+      "voice_above_bed_db": 19.46
+    },
+    {
+      "index": 5,
+      "section": "bounty_rev",
+      "file": "bounty_rev.wav",
+      "sha256": "6ebf3ac1abc74c800af093fb980a1d760dcd8b69529785a97e291756d4024daa",
+      "pcm_sha256": "805b4ba695f187cb50cc1fb169784ac580d3c459108132fe548f1ae6a5bf9bed",
+      "start_sample": 9458560,
+      "end_sample": 13126240,
+      "start_24k": 4729280,
+      "end_24k": 6563120,
+      "native_samples": 1833840,
+      "start_s": 197.05333333333334,
+      "end_s": 273.4633333333333,
+      "gap_before_s": 2.9066666666666667,
+      "source": {
+        "i": -20.0,
+        "tp": -0.2,
+        "lra": 3.2
+      },
+      "level_db": -1.0,
+      "premix_voice_dbfs": -21.17,
+      "premix_bed_dbfs": -40.09,
+      "voice_above_bed_db": 18.92
+    },
+    {
+      "index": 6,
+      "section": "drake_rev",
+      "file": "drake_rev.wav",
+      "sha256": "a2c1b818d6ff5ed7472d108cfb54a34e49fda41642f71dc2da5b0e743ee366ed",
+      "pcm_sha256": "cef4183807b94dfa21a81a0fd07d36d968d64ef76b411e17d6cbcccf1e6b0484",
+      "start_sample": 13264960,
+      "end_sample": 15223840,
+      "start_24k": 6632480,
+      "end_24k": 7611920,
+      "native_samples": 979440,
+      "start_s": 276.35333333333335,
+      "end_s": 317.16333333333336,
+      "gap_before_s": 2.89,
+      "source": {
+        "i": -21.0,
+        "tp": -0.7,
+        "lra": 3.5
+      },
+      "level_db": 0.0,
+      "premix_voice_dbfs": -21.09,
+      "premix_bed_dbfs": -40.17,
+      "voice_above_bed_db": 19.08
+    },
+    {
+      "index": 7,
+      "section": "ferraz_rev",
+      "file": "ferraz_rev.wav",
+      "sha256": "05cd64089bd3a93dbed4a13cf7b8b2d9a41f70800dae76bd9b349c52aa3dac49",
+      "pcm_sha256": "36169423ba30c205116f9e91a095504945bd4b7ce1d8fe8ab6802720227cfa92",
+      "start_sample": 15362560,
+      "end_sample": 17708800,
+      "start_24k": 7681280,
+      "end_24k": 8854400,
+      "native_samples": 1173120,
+      "start_s": 320.05333333333334,
+      "end_s": 368.93333333333334,
+      "gap_before_s": 2.89,
+      "source": {
+        "i": -19.8,
+        "tp": -0.2,
+        "lra": 3.7
+      },
+      "level_db": -1.2,
+      "premix_voice_dbfs": -21.2,
+      "premix_bed_dbfs": -40.16,
+      "voice_above_bed_db": 18.96
+    },
+    {
+      "index": 8,
+      "section": "polo",
+      "file": "polo.wav",
+      "sha256": "76d9da1074e728f57b219e9b7c54ad96739a84cdadb525ad1ae1d29b1c9fda3f",
+      "pcm_sha256": "7300fb75b3436d4db3b5e6e3d444db2ce9f66f07e66bf8a924cd2c83db9857dd",
+      "start_sample": 17847360,
+      "end_sample": 19786560,
+      "start_24k": 8923680,
+      "end_24k": 9893280,
+      "native_samples": 969600,
+      "start_s": 371.82,
+      "end_s": 412.22,
+      "gap_before_s": 2.8866666666666667,
+      "source": {
+        "i": -20.5,
+        "tp": -1.5,
+        "lra": 3.1
+      },
+      "level_db": -0.5,
+      "premix_voice_dbfs": -21.3,
+      "premix_bed_dbfs": -40.41,
+      "voice_above_bed_db": 19.11
+    },
+    {
+      "index": 9,
+      "section": "termometro_rev",
+      "file": "termometro_rev.wav",
+      "sha256": "610a6f256b5fa66cad7607c4997897e38c4f895cbd61ac5dc79bf0f5d81ca74f",
+      "pcm_sha256": "1b9ded0d6fa53570bc86c84bb35e52b747daf451971ec18c04c10bcc38c4a9e1",
+      "start_sample": 19925760,
+      "end_sample": 21439200,
+      "start_24k": 9962880,
+      "end_24k": 10719600,
+      "native_samples": 756720,
+      "start_s": 415.12,
+      "end_s": 446.65,
+      "gap_before_s": 2.9,
+      "source": {
+        "i": -20.5,
+        "tp": -1.6,
+        "lra": 2.3
+      },
+      "level_db": -0.5,
+      "premix_voice_dbfs": -21.11,
+      "premix_bed_dbfs": -40.25,
+      "voice_above_bed_db": 19.14
+    },
+    {
+      "index": 10,
+      "section": "krill",
+      "file": "krill.wav",
+      "sha256": "7a1650c71591a3850e6b6646b6f553aa3c483889757af40d79ba83943355ad84",
+      "pcm_sha256": "cfa6e1ca9497953ad96ec3c2fd15964eeab8481f52e7c7c6e6c503073f67c96b",
+      "start_sample": 21578560,
+      "end_sample": 25576000,
+      "start_24k": 10789280,
+      "end_24k": 12788000,
+      "native_samples": 1998720,
+      "start_s": 449.55333333333334,
+      "end_s": 532.8333333333334,
+      "gap_before_s": 2.9033333333333333,
+      "source": {
+        "i": -20.0,
+        "tp": -1.2,
+        "lra": 4.3
+      },
+      "level_db": -1.0,
+      "premix_voice_dbfs": -21.57,
+      "premix_bed_dbfs": -39.34,
+      "voice_above_bed_db": 17.77
+    }
+  ],
+  "filters": "aresample=96000,volume=4.56000dB,alimiter=limit=0.7798301:attack=5:release=78:level=0:latency=1,aresample=48000",
+  "master_wav": {
+    "i": -14.3,
+    "tp": -2.0,
+    "lra": 3.7
+  },
+  "post_intro_gain_db": 4.56,
+  "score": [
+    {
+      "chapter": 2,
+      "window": "g",
+      "music": "music-90s-4119bb5c9ee6.wav",
+      "sha256": "a2368c52564fc4f2003229495dc34eb0ea7390576e050e7d16db69e7d2ab298b",
+      "start_s": 49.7,
+      "end_s": 74.7,
+      "source_s": 61.9865,
+      "overlap_s": 0.0,
+      "rms_dbfs": -39.95
+    },
+    {
+      "chapter": 2,
+      "window": "h",
+      "music": "music-85s-75da0df2a76a.wav",
+      "sha256": "a655992567fd6190bb13b86d1fb3d9143c725212816ca5ee508f0f2aaec09a47",
+      "start_s": 72.5,
+      "end_s": 101.56666666666666,
+      "source_s": 9.0685,
+      "overlap_s": 2.2,
+      "rms_dbfs": -40.62
+    },
+    {
+      "chapter": 3,
+      "window": "d",
+      "music": "music-85s-75da0df2a76a.wav",
+      "sha256": "a655992567fd6190bb13b86d1fb3d9143c725212816ca5ee508f0f2aaec09a47",
+      "start_s": 99.36666666666666,
+      "end_s": 119.66666666666667,
+      "source_s": 64.453,
+      "overlap_s": 2.2,
+      "rms_dbfs": -39.67
+    },
+    {
+      "chapter": 3,
+      "window": "a",
+      "music": "music-85s-75da0df2a76a.wav",
+      "sha256": "a655992567fd6190bb13b86d1fb3d9143c725212816ca5ee508f0f2aaec09a47",
+      "start_s": 117.46666666666667,
+      "end_s": 136.76666666666668,
+      "source_s": 0.4065,
+      "overlap_s": 2.2,
+      "rms_dbfs": -41.19
+    },
+    {
+      "chapter": 3,
+      "window": "f",
+      "music": "music-90s-4119bb5c9ee6.wav",
+      "sha256": "a2368c52564fc4f2003229495dc34eb0ea7390576e050e7d16db69e7d2ab298b",
+      "start_s": 134.56666666666666,
+      "end_s": 157.86666666666667,
+      "source_s": 33.792791666666666,
+      "overlap_s": 2.2,
+      "rms_dbfs": -40.29
+    },
+    {
+      "chapter": 4,
+      "window": "b",
+      "music": "music-85s-75da0df2a76a.wav",
+      "sha256": "a655992567fd6190bb13b86d1fb3d9143c725212816ca5ee508f0f2aaec09a47",
+      "start_s": 155.66666666666666,
+      "end_s": 175.8,
+      "source_s": 25.403166666666667,
+      "overlap_s": 2.2,
+      "rms_dbfs": -41.56
+    },
+    {
+      "chapter": 4,
+      "window": "g",
+      "music": "music-90s-4119bb5c9ee6.wav",
+      "sha256": "a2368c52564fc4f2003229495dc34eb0ea7390576e050e7d16db69e7d2ab298b",
+      "start_s": 173.6,
+      "end_s": 197.73333333333332,
+      "source_s": 62.15116666666667,
+      "overlap_s": 2.2,
+      "rms_dbfs": -40.37
+    },
+    {
+      "chapter": 5,
+      "window": "f",
+      "music": "music-90s-4119bb5c9ee6.wav",
+      "sha256": "a2368c52564fc4f2003229495dc34eb0ea7390576e050e7d16db69e7d2ab298b",
+      "start_s": 195.53333333333333,
+      "end_s": 216.56666666666666,
+      "source_s": 34.948791666666665,
+      "overlap_s": 2.2,
+      "rms_dbfs": -41.33
+    },
+    {
+      "chapter": 5,
+      "window": "e",
+      "music": "music-90s-4119bb5c9ee6.wav",
+      "sha256": "a2368c52564fc4f2003229495dc34eb0ea7390576e050e7d16db69e7d2ab298b",
+      "start_s": 214.36666666666667,
+      "end_s": 239.36666666666667,
+      "source_s": 2.786,
+      "overlap_s": 2.2,
+      "rms_dbfs": -41.3
+    },
+    {
+      "chapter": 5,
+      "window": "d",
+      "music": "music-85s-75da0df2a76a.wav",
+      "sha256": "a655992567fd6190bb13b86d1fb3d9143c725212816ca5ee508f0f2aaec09a47",
+      "start_s": 237.16666666666666,
+      "end_s": 254.23333333333332,
+      "source_s": 64.64733333333334,
+      "overlap_s": 2.2,
+      "rms_dbfs": -42.08
+    },
+    {
+      "chapter": 5,
+      "window": "b",
+      "music": "music-85s-75da0df2a76a.wav",
+      "sha256": "a655992567fd6190bb13b86d1fb3d9143c725212816ca5ee508f0f2aaec09a47",
+      "start_s": 252.03333333333333,
+      "end_s": 277.03333333333336,
+      "source_s": 21.2365,
+      "overlap_s": 2.2,
+      "rms_dbfs": -40.16
+    },
+    {
+      "chapter": 6,
+      "window": "g",
+      "music": "music-90s-4119bb5c9ee6.wav",
+      "sha256": "a2368c52564fc4f2003229495dc34eb0ea7390576e050e7d16db69e7d2ab298b",
+      "start_s": 274.8333333333333,
+      "end_s": 298.9,
+      "source_s": 64.73383333333334,
+      "overlap_s": 2.2,
+      "rms_dbfs": -40.47
+    },
+    {
+      "chapter": 6,
+      "window": "e",
+      "music": "music-90s-4119bb5c9ee6.wav",
+      "sha256": "a2368c52564fc4f2003229495dc34eb0ea7390576e050e7d16db69e7d2ab298b",
+      "start_s": 296.7,
+      "end_s": 320.73333333333335,
+      "source_s": 0.9296666666666666,
+      "overlap_s": 2.2,
+      "rms_dbfs": -41.41
+    },
+    {
+      "chapter": 7,
+      "window": "a",
+      "music": "music-85s-75da0df2a76a.wav",
+      "sha256": "a655992567fd6190bb13b86d1fb3d9143c725212816ca5ee508f0f2aaec09a47",
+      "start_s": 318.53333333333336,
+      "end_s": 337.6666666666667,
+      "source_s": 0.9235,
+      "overlap_s": 2.2,
+      "rms_dbfs": -40.59
+    },
+    {
+      "chapter": 7,
+      "window": "f",
+      "music": "music-90s-4119bb5c9ee6.wav",
+      "sha256": "a2368c52564fc4f2003229495dc34eb0ea7390576e050e7d16db69e7d2ab298b",
+      "start_s": 335.46666666666664,
+      "end_s": 355.56666666666666,
+      "source_s": 37.23920833333333,
+      "overlap_s": 2.2,
+      "rms_dbfs": -41.15
+    },
+    {
+      "chapter": 7,
+      "window": "d",
+      "music": "music-85s-75da0df2a76a.wav",
+      "sha256": "a655992567fd6190bb13b86d1fb3d9143c725212816ca5ee508f0f2aaec09a47",
+      "start_s": 353.3666666666667,
+      "end_s": 372.5,
+      "source_s": 64.25466666666667,
+      "overlap_s": 2.2,
+      "rms_dbfs": -41.28
+    },
+    {
+      "chapter": 8,
+      "window": "b",
+      "music": "music-85s-75da0df2a76a.wav",
+      "sha256": "a655992567fd6190bb13b86d1fb3d9143c725212816ca5ee508f0f2aaec09a47",
+      "start_s": 370.3,
+      "end_s": 393.6333333333333,
+      "source_s": 22.0865,
+      "overlap_s": 2.2,
+      "rms_dbfs": -41.28
+    },
+    {
+      "chapter": 8,
+      "window": "g",
+      "music": "music-90s-4119bb5c9ee6.wav",
+      "sha256": "a2368c52564fc4f2003229495dc34eb0ea7390576e050e7d16db69e7d2ab298b",
+      "start_s": 391.43333333333334,
+      "end_s": 415.8,
+      "source_s": 64.49683333333333,
+      "overlap_s": 2.2,
+      "rms_dbfs": -40.27
+    },
+    {
+      "chapter": 9,
+      "window": "a",
+      "music": "music-85s-75da0df2a76a.wav",
+      "sha256": "a655992567fd6190bb13b86d1fb3d9143c725212816ca5ee508f0f2aaec09a47",
+      "start_s": 413.6,
+      "end_s": 431.53333333333336,
+      "source_s": 0.6661666666666667,
+      "overlap_s": 2.2,
+      "rms_dbfs": -41.27
+    },
+    {
+      "chapter": 9,
+      "window": "f",
+      "music": "music-90s-4119bb5c9ee6.wav",
+      "sha256": "a2368c52564fc4f2003229495dc34eb0ea7390576e050e7d16db69e7d2ab298b",
+      "start_s": 429.3333333333333,
+      "end_s": 450.23333333333335,
+      "source_s": 35.01679166666667,
+      "overlap_s": 2.2,
+      "rms_dbfs": -40.85
+    },
+    {
+      "chapter": 10,
+      "window": "g",
+      "music": "music-90s-4119bb5c9ee6.wav",
+      "sha256": "a2368c52564fc4f2003229495dc34eb0ea7390576e050e7d16db69e7d2ab298b",
+      "start_s": 448.03333333333336,
+      "end_s": 474.26666666666665,
+      "source_s": 63.022166666666664,
+      "overlap_s": 2.2,
+      "rms_dbfs": -40.21
+    },
+    {
+      "chapter": 10,
+      "window": "b",
+      "music": "music-85s-75da0df2a76a.wav",
+      "sha256": "a655992567fd6190bb13b86d1fb3d9143c725212816ca5ee508f0f2aaec09a47",
+      "start_s": 472.06666666666666,
+      "end_s": 493.3,
+      "source_s": 21.58416666666667,
+      "overlap_s": 2.2,
+      "rms_dbfs": -41.37
+    },
+    {
+      "chapter": 10,
+      "window": "d",
+      "music": "music-85s-75da0df2a76a.wav",
+      "sha256": "a655992567fd6190bb13b86d1fb3d9143c725212816ca5ee508f0f2aaec09a47",
+      "start_s": 491.1,
+      "end_s": 508.3333333333333,
+      "source_s": 65.821,
+      "overlap_s": 2.2,
+      "rms_dbfs": -39.81
+    },
+    {
+      "chapter": 10,
+      "window": "o",
+      "music": "music-85s-75da0df2a76a.wav",
+      "sha256": "a655992567fd6190bb13b86d1fb3d9143c725212816ca5ee508f0f2aaec09a47",
+      "start_s": 506.1333333333333,
+      "end_s": 535.3,
+      "source_s": 32.68333333333333,
+      "overlap_s": 2.2,
+      "rms_dbfs": -39.78
+    }
+  ],
+  "effects": [
+    {
+      "chapter": 2,
+      "anchor": "alfinete",
+      "at_s": 55.28,
+      "asset": "tick",
+      "sha256": "ec463978a4e1f64be4a689d4c620e010faba8baa0c01545c8529a6ec34104a31",
+      "relative_db": -23,
+      "start_s": 55.278958333333335,
+      "duration_s": 0.15
+    },
+    {
+      "chapter": 2,
+      "anchor": "outro",
+      "at_s": 57.76,
+      "asset": "tick",
+      "sha256": "ec463978a4e1f64be4a689d4c620e010faba8baa0c01545c8529a6ec34104a31",
+      "relative_db": -23,
+      "start_s": 57.75895833333333,
+      "duration_s": 0.15
+    },
+    {
+      "chapter": 2,
+      "anchor": "globo",
+      "at_s": 79.6,
+      "asset": "zip",
+      "sha256": "8fdc8f26600e85f9a7598f63f07369c0a9a362ad24f729eb4faf0da71606181a",
+      "relative_db": -25,
+      "start_s": 79.284125,
+      "duration_s": 0.62
+    },
+    {
+      "chapter": 2,
+      "anchor": "navio",
+      "at_s": 84.41,
+      "asset": "beach",
+      "sha256": "66e2ca04c773c0533b5e36659f3d3a85caf06175c4c1c599262a4cf524f58940",
+      "relative_db": -26,
+      "start_s": 84.41,
+      "duration_s": 8.5
+    },
+    {
+      "chapter": 3,
+      "anchor": "gelada",
+      "at_s": 108.52667,
+      "asset": "deep",
+      "sha256": "2499d671a0be7c54832a35bc880fa4deb5fe0f0920c19e9242bb96c7e3d932de",
+      "relative_db": -25,
+      "start_s": 108.52666666666667,
+      "duration_s": 9.3
+    },
+    {
+      "chapter": 3,
+      "anchor": "rio",
+      "at_s": 142.90667,
+      "asset": "beach",
+      "sha256": "66e2ca04c773c0533b5e36659f3d3a85caf06175c4c1c599262a4cf524f58940",
+      "relative_db": -26,
+      "start_s": 142.90666666666667,
+      "duration_s": 7.8
+    },
+    {
+      "chapter": 4,
+      "anchor": "páginas",
+      "at_s": 163.90667,
+      "asset": "zip",
+      "sha256": "8fdc8f26600e85f9a7598f63f07369c0a9a362ad24f729eb4faf0da71606181a",
+      "relative_db": -25,
+      "start_s": 163.59079166666666,
+      "duration_s": 0.62
+    },
+    {
+      "chapter": 4,
+      "anchor": "voltou",
+      "at_s": 181.33667,
+      "asset": "ping",
+      "sha256": "0edd6beaa032c97a5c887b8e3deff0351d3b7ae795455d544bdcbd84c329cd30",
+      "relative_db": -27,
+      "start_s": 181.32675,
+      "duration_s": 0.85
+    },
+    {
+      "chapter": 5,
+      "anchor": "veleiro",
+      "at_s": 197.63333,
+      "asset": "beach",
+      "sha256": "66e2ca04c773c0533b5e36659f3d3a85caf06175c4c1c599262a4cf524f58940",
+      "relative_db": -25,
+      "start_s": 197.63333333333333,
+      "duration_s": 10.0
+    },
+    {
+      "chapter": 5,
+      "anchor": "rugidores",
+      "at_s": 228.69333,
+      "asset": "deep",
+      "sha256": "2499d671a0be7c54832a35bc880fa4deb5fe0f0920c19e9242bb96c7e3d932de",
+      "relative_db": -23,
+      "start_s": 228.69333333333333,
+      "duration_s": 11.6
+    },
+    {
+      "chapter": 5,
+      "anchor": "ondas",
+      "at_s": 241.67333,
+      "asset": "beach",
+      "sha256": "66e2ca04c773c0533b5e36659f3d3a85caf06175c4c1c599262a4cf524f58940",
+      "relative_db": -21.8,
+      "start_s": 241.67333333333335,
+      "duration_s": 11.9
+    },
+    {
+      "chapter": 5,
+      "anchor": "virou o navio",
+      "at_s": 259.76333,
+      "asset": "zip",
+      "sha256": "8fdc8f26600e85f9a7598f63f07369c0a9a362ad24f729eb4faf0da71606181a",
+      "relative_db": -26,
+      "start_s": 259.4474583333333,
+      "duration_s": 0.62
+    },
+    {
+      "chapter": 6,
+      "anchor": "passagem de drake",
+      "at_s": 296.45333,
+      "asset": "deep",
+      "sha256": "2499d671a0be7c54832a35bc880fa4deb5fe0f0920c19e9242bb96c7e3d932de",
+      "relative_db": -24,
+      "start_s": 296.4533333333333,
+      "duration_s": 10.5
+    },
+    {
+      "chapter": 6,
+      "anchor": "cem",
+      "at_s": 315.33333,
+      "asset": "dive",
+      "sha256": "d14bdcf7e230914fa614750e7b226969213219969500b0c01a6587e3cc815baf",
+      "relative_db": -26,
+      "start_s": 314.7372916666667,
+      "duration_s": 2.8
+    },
+    {
+      "chapter": 7,
+      "anchor": "rei george",
+      "at_s": 324.73333,
+      "asset": "beach",
+      "sha256": "66e2ca04c773c0533b5e36659f3d3a85caf06175c4c1c599262a4cf524f58940",
+      "relative_db": -25,
+      "start_s": 324.73333333333335,
+      "duration_s": 7.5
+    },
+    {
+      "chapter": 7,
+      "anchor": "ferraz",
+      "at_s": 334.17333,
+      "asset": "tick",
+      "sha256": "ec463978a4e1f64be4a689d4c620e010faba8baa0c01545c8529a6ec34104a31",
+      "relative_db": -23,
+      "start_s": 334.1722916666667,
+      "duration_s": 0.15
+    },
+    {
+      "chapter": 8,
+      "anchor": "água do mar",
+      "at_s": 382.2,
+      "asset": "dive",
+      "sha256": "d14bdcf7e230914fa614750e7b226969213219969500b0c01a6587e3cc815baf",
+      "relative_db": -25,
+      "start_s": 381.6039583333333,
+      "duration_s": 2.8
+    },
+    {
+      "chapter": 8,
+      "anchor": "alfinete",
+      "at_s": 395.14,
+      "asset": "tick",
+      "sha256": "ec463978a4e1f64be4a689d4c620e010faba8baa0c01545c8529a6ec34104a31",
+      "relative_db": -23,
+      "start_s": 395.13895833333333,
+      "duration_s": 0.15
+    },
+    {
+      "chapter": 8,
+      "anchor": "nova marca",
+      "at_s": 410.34,
+      "asset": "tick",
+      "sha256": "ec463978a4e1f64be4a689d4c620e010faba8baa0c01545c8529a6ec34104a31",
+      "relative_db": -23,
+      "start_s": 410.3389583333333,
+      "duration_s": 0.15
+    },
+    {
+      "chapter": 9,
+      "anchor": "esfriou",
+      "at_s": 427.04,
+      "asset": "deep",
+      "sha256": "2499d671a0be7c54832a35bc880fa4deb5fe0f0920c19e9242bb96c7e3d932de",
+      "relative_db": -24,
+      "start_s": 427.04,
+      "duration_s": 9.2
+    },
+    {
+      "chapter": 9,
+      "anchor": "dois e meio",
+      "at_s": 433.4,
+      "asset": "ping",
+      "sha256": "0edd6beaa032c97a5c887b8e3deff0351d3b7ae795455d544bdcbd84c329cd30",
+      "relative_db": -28,
+      "start_s": 433.39008333333334,
+      "duration_s": 0.85
+    },
+    {
+      "chapter": 10,
+      "anchor": "geórgia",
+      "at_s": 471.09333,
+      "asset": "tick",
+      "sha256": "ec463978a4e1f64be4a689d4c620e010faba8baa0c01545c8529a6ec34104a31",
+      "relative_db": -25,
+      "start_s": 471.09229166666665,
+      "duration_s": 0.15
+    },
+    {
+      "chapter": 10,
+      "anchor": "animais",
+      "at_s": 490.92333,
+      "asset": "dive",
+      "sha256": "d14bdcf7e230914fa614750e7b226969213219969500b0c01a6587e3cc815baf",
+      "relative_db": -23,
+      "start_s": 490.32729166666667,
+      "duration_s": 2.8
+    },
+    {
+      "chapter": 10,
+      "anchor": "krill",
+      "at_s": 492.54333,
+      "asset": "deep",
+      "sha256": "2499d671a0be7c54832a35bc880fa4deb5fe0f0920c19e9242bb96c7e3d932de",
+      "relative_db": -23.5,
+      "start_s": 492.54333333333335,
+      "duration_s": 11.8
+    },
+    {
+      "chapter": 10,
+      "anchor": "redes",
+      "at_s": 508.30333,
+      "asset": "deep",
+      "sha256": "2499d671a0be7c54832a35bc880fa4deb5fe0f0920c19e9242bb96c7e3d932de",
+      "relative_db": -26,
+      "start_s": 508.30333333333334,
+      "duration_s": 6.5
+    },
+    {
+      "chapter": 10,
+      "anchor": "mapas apagaram",
+      "at_s": 515.78333,
+      "asset": "zip",
+      "sha256": "8fdc8f26600e85f9a7598f63f07369c0a9a362ad24f729eb4faf0da71606181a",
+      "relative_db": -26,
+      "start_s": 515.4674583333333,
+      "duration_s": 0.62
+    }
+  ],
+  "music_dips": [
+    {
+      "chapter": 2,
+      "phrase": "zero",
+      "time": 63.5
+    },
+    {
+      "chapter": 4,
+      "phrase": "travou",
+      "time": 171.72667
+    },
+    {
+      "chapter": 5,
+      "phrase": "desistiu",
+      "time": 257.99333
+    },
+    {
+      "chapter": 6,
+      "phrase": "cem",
+      "time": 315.33333
+    },
+    {
+      "chapter": 8,
+      "phrase": "dez metros",
+      "time": 401.3
+    },
+    {
+      "chapter": 10,
+      "phrase": "mapa fosse seu",
+      "time": 524.76333
+    }
+  ],
+  "sync_check": [
+    {
+      "chapter": 1,
+      "second": 0.42,
+      "lag_samples_24k": 0,
+      "correlation": 0.984251
+    },
+    {
+      "chapter": 1,
+      "second": 23.983625,
+      "lag_samples_24k": 0,
+      "correlation": 0.994978
+    },
+    {
+      "chapter": 1,
+      "second": 45.380625,
+      "lag_samples_24k": 0,
+      "correlation": 0.995657
+    },
+    {
+      "chapter": 2,
+      "second": 50.12,
+      "lag_samples_24k": 0,
+      "correlation": 0.992706
+    },
+    {
+      "chapter": 2,
+      "second": 73.05,
+      "lag_samples_24k": 0,
+      "correlation": 0.98502
+    },
+    {
+      "chapter": 2,
+      "second": 96.64666666666666,
+      "lag_samples_24k": 0,
+      "correlation": 0.98444
+    },
+    {
+      "chapter": 3,
+      "second": 100.88666666666667,
+      "lag_samples_24k": 0,
+      "correlation": 0.993156
+    },
+    {
+      "chapter": 3,
+      "second": 128.415,
+      "lag_samples_24k": 0,
+      "correlation": 0.986723
+    },
+    {
+      "chapter": 3,
+      "second": 152.11,
+      "lag_samples_24k": 0,
+      "correlation": 0.99057
+    },
+    {
+      "chapter": 4,
+      "second": 157.18666666666667,
+      "lag_samples_24k": 0,
+      "correlation": 0.993309
+    },
+    {
+      "chapter": 4,
+      "second": 175.83333333333334,
+      "lag_samples_24k": 0,
+      "correlation": 0.995467
+    },
+    {
+      "chapter": 4,
+      "second": 192.81333333333333,
+      "lag_samples_24k": 0,
+      "correlation": 0.996403
+    },
+    {
+      "chapter": 5,
+      "second": 197.05333333333334,
+      "lag_samples_24k": 0,
+      "correlation": 0.990971
+    },
+    {
+      "chapter": 5,
+      "second": 234.75833333333333,
+      "lag_samples_24k": 0,
+      "correlation": 0.98593
+    },
+    {
+      "chapter": 5,
+      "second": 270.9633333333333,
+      "lag_samples_24k": 0,
+      "correlation": 0.98116
+    },
+    {
+      "chapter": 6,
+      "second": 276.35333333333335,
+      "lag_samples_24k": 0,
+      "correlation": 0.99235
+    },
+    {
+      "chapter": 6,
+      "second": 296.09166666666664,
+      "lag_samples_24k": 0,
+      "correlation": 0.984247
+    },
+    {
+      "chapter": 6,
+      "second": 314.99666666666667,
+      "lag_samples_24k": 0,
+      "correlation": 0.996352
+    },
+    {
+      "chapter": 7,
+      "second": 320.05333333333334,
+      "lag_samples_24k": 0,
+      "correlation": 0.994534
+    },
+    {
+      "chapter": 7,
+      "second": 344.66,
+      "lag_samples_24k": 0,
+      "correlation": 0.972709
+    },
+    {
+      "chapter": 7,
+      "second": 367.76666666666665,
+      "lag_samples_24k": 0,
+      "correlation": 0.994309
+    },
+    {
+      "chapter": 8,
+      "second": 371.82,
+      "lag_samples_24k": 0,
+      "correlation": 0.983298
+    },
+    {
+      "chapter": 8,
+      "second": 390.85333333333335,
+      "lag_samples_24k": 0,
+      "correlation": 0.987528
+    },
+    {
+      "chapter": 8,
+      "second": 409.72,
+      "lag_samples_24k": 0,
+      "correlation": 0.982618
+    },
+    {
+      "chapter": 9,
+      "second": 415.9533333333333,
+      "lag_samples_24k": 0,
+      "correlation": 0.989312
+    },
+    {
+      "chapter": 9,
+      "second": 429.385,
+      "lag_samples_24k": 0,
+      "correlation": 0.974341
+    },
+    {
+      "chapter": 9,
+      "second": 444.98333333333335,
+      "lag_samples_24k": 0,
+      "correlation": 0.985431
+    },
+    {
+      "chapter": 10,
+      "second": 449.55333333333334,
+      "lag_samples_24k": 0,
+      "correlation": 0.99161
+    },
+    {
+      "chapter": 10,
+      "second": 489.52666666666664,
+      "lag_samples_24k": 0,
+      "correlation": 0.994364
+    },
+    {
+      "chapter": 10,
+      "second": 531.5,
+      "lag_samples_24k": 0,
+      "correlation": 0.980015
+    }
+  ],
+  "min_correlation": 0.972709
+}

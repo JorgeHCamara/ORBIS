@@ -42,12 +42,13 @@ window.ORBIS=(()=>{
       line(c,[[0,108],[level*75,108]],'#ec5240',5)
     })
   }
-  function subtitles(track){
+  function subtitles(track,scale){
     let n=0
     const list=track.cues.map(cue=>{
       const words=cue.text.trim().split(/\s+/),timings=track.words.slice(n,n+=words.length)
       if(words.length!==timings.length)throw Error('Legenda fora do áudio')
-      let layer=canvas(W,114),c=layer.getContext('2d')
+      let layer=canvas(W*scale,114*scale),c=layer.getContext('2d')
+      c.scale(scale,scale)
       let size=52
       c.font=font(size,'Inter',700)
       while(c.measureText(cue.text).width>1630&&size>42)c.font=font(--size,'Inter',700)
@@ -68,7 +69,7 @@ window.ORBIS=(()=>{
     return (c,t)=>{
       const q=list.find(q=>t>=q.start&&t<q.end)
       if(!q)return
-      c.drawImage(q.layer,0,913)
+      c.drawImage(q.layer,0,913,W,114)
       for(const w of q.spans){
         const v=ease(w.start-.072,w.start+.004,t)*(1-ease(w.end-.05,w.end+.032,t))
         fade(c,v,()=>line(c,[[w.left,998],[w.right,998]],'#e54e3c',5))
@@ -79,13 +80,16 @@ window.ORBIS=(()=>{
     const pic=new Image();pic.src=source
     await Promise.all([pic.decode(),...['600 72px Serif','700 52px Inter','500 24px Plex'].map(f=>document.fonts.load(f))])
     const atlas=canvas(pic.width,pic.height);atlas.getContext('2d').drawImage(pic,0,0)
-    const cc=output.getContext('2d',{alpha:false}),captions=subtitles(track)
+    const scale=output.width/W
+    if(output.height!==scale*H||![1,2].includes(scale))throw Error('Tela incompatível')
+    const cc=output.getContext('2d',{alpha:false}),captions=subtitles(track,scale)
+    cc.scale(scale,scale)
     const layers=new Map()
     const duration=track.duration
     let renderer='WebGL2'
     function object(key){
       if(!layers.has(key)){
-        const target=canvas(),render=objects[key](target,atlas)
+        const target=canvas(output.width,output.height),render=objects[key](target,atlas)
         if(typeof render!=='function')throw Error('Objeto inválido '+key)
         const gl=target.getContext('webgl2')
         const ext=gl?.getExtension('WEBGL_debug_renderer_info')
@@ -94,7 +98,8 @@ window.ORBIS=(()=>{
       }
       return layers.get(key)
     }
-    const stage=canvas(),c=stage.getContext('2d',{alpha:false})
+    const stage=canvas(output.width,output.height),c=stage.getContext('2d',{alpha:false})
+    c.scale(scale,scale)
     if(!shots.length||shots[0].start!==0||shots.some((s,i)=>!objects[s.asset]||(i>0&&s.start<=shots[i-1].start)))throw Error('Ordem de cenas')
     const seq=shots.map((s,i)=>({...s,stop:shots[i+1]?.start??duration}))
     function layer(s,t,opacity){
@@ -103,8 +108,8 @@ window.ORBIS=(()=>{
       const data={t,u,p:sat(u/(s.stop-s.start)),len:s.stop-s.start,track}
       const ctx=l.render(...s.params(data))
       if(l.gl&&l.gl.isContextLost())throw Error('Contexto perdido '+s.asset)
-      c.save();c.drawImage(l.target,0,0);s.overlay?.(c,data,ctx);c.restore()
-      fade(cc,opacity,()=>cc.drawImage(stage,0,0))
+      c.save();c.drawImage(l.target,0,0,W,H);s.overlay?.(c,data,ctx);c.restore()
+      fade(cc,opacity,()=>cc.drawImage(stage,0,0,W,H))
     }
     function draw(t){
       t=Math.min(Math.max(t,0),duration)
@@ -129,7 +134,11 @@ window.ORBIS=(()=>{
   const objetos=Object.freeze({
     livro:(canvas,atlas)=>criarLivro(canvas,atlas),
     terra:(canvas,atlas)=>criarGlobo(canvas,atlas),
-    praia:canvas=>criarPraia(canvas)
+    praia:canvas=>criarPraia(canvas),
+    carta:(canvas,atlas)=>criarCarta(canvas,atlas),
+    navio:(canvas,atlas)=>criarNavio(canvas,atlas),
+    estacao:(canvas,atlas)=>criarEstacao(canvas,atlas),
+    fauna:(canvas,atlas)=>criarFauna(canvas,atlas)
   })
   return {engine,objetos,canvas,fade,text,line,pin,dot,title,font,mix,sat,ease,marfim,vermelho,azul}
 })();
