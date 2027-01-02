@@ -9,11 +9,12 @@ os.environ['PATH']=str(dll)+os.pathsep+os.environ['PATH']
 os.add_dll_directory(str(dll))
 from faster_whisper import WhisperModel
 A=Path(__file__).resolve().parent
-import time
-device=sys.argv[1] if len(sys.argv)>1 else 'cuda'
-model=WhisperModel('medium',device=device,compute_type='int8_float16' if device=='cuda' else 'int8',cpu_threads=4,local_files_only=True)
-def process(stem):
-    src=A/(stem+'.wav')
+
+def load_model(device, name='medium'):
+    return WhisperModel(name,device=device,compute_type='int8_float16' if device=='cuda' else 'int8',cpu_threads=4,local_files_only=True)
+
+
+def transcribe(model,src):
     audio=np.frombuffer(sp.check_output(['ffmpeg','-loglevel','error','-i',str(src),'-ac','1','-ar','16000','-f','f32le','pipe:1']),np.float32)
     
     print('Whisper ready, seconds',len(audio)/16000,flush=True)
@@ -33,16 +34,21 @@ def process(stem):
         def tm(t):return round(max(start/16000,min(end/16000,start/16000+t-.30)),4)
         segs,_=model.transcribe(piece,language='pt',word_timestamps=True,beam_size=2,condition_on_previous_text=False,vad_filter=False)
         for s in segs:
-            pass
             for w in s.words:
                 if w.word.strip():out.append(dict(w=w.word.strip(),s=tm(w.start),e=tm(w.end),confidence=round(w.probability,3)))
-    (A/(stem+'.asr.json')).write_text(json.dumps(out,ensure_ascii=False,indent=1),encoding='utf-8')
-script=json.loads((A/'roteiro.json').read_text(encoding='utf8'))
-for stem in list(sys.argv[2:]) or script:
-    if (A/(stem+'.asr.json')).exists():continue
-    for _ in range(180):
-        if (A/(stem+'.wav')).exists():break
-        time.sleep(2)
-    else:break
-    print(stem,flush=True)
-    process(stem)
+    return out
+
+
+if __name__ == '__main__':
+    import time
+    model=load_model(sys.argv[1] if len(sys.argv)>1 else 'cuda')
+    script=json.loads((A/'roteiro.json').read_text(encoding='utf8'))
+    for stem in list(sys.argv[2:]) or script:
+        if (A/(stem+'.asr.json')).exists():continue
+        for _ in range(180):
+            if (A/(stem+'.wav')).exists():break
+            time.sleep(2)
+        else:break
+        print(stem,flush=True)
+        out=transcribe(model,A/(stem+'.wav'))
+        (A/(stem+'.asr.json')).write_text(json.dumps(out,ensure_ascii=False,indent=1),encoding='utf-8')

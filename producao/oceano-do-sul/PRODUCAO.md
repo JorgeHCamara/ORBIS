@@ -16,7 +16,22 @@ Nos animais, acompanhe cada pata na impulsão, no voo e na chegada. Enquanto sus
 
 Quando a última legenda sair, mantenha o quadro final legível por 1,5 a 2 segundos antes da transição. Desconte o tempo de escurecimento. Na abertura, mantenha o ponto de Lucky Bay, a régua, o paralelo de 60° S e a distância de quase 2.900 km no mesmo lugar durante a pausa.
 
-## Narração e revisão
+## Conferência obrigatória da narração
+
+Antes de enviar ao Jorge qualquer prévia ou vídeo final, faça uma transcrição automática em português da voz gravada e confira também a cópia que ele vai ouvir. Compare cada palavra com o trecho aprovado de [roteiro.md](roteiro.md). Na prévia, use o primeiro capítulo. Na entrega final, use o roteiro inteiro. As legendas e as marcações de tempo vêm do texto e não verificam o que o narrador disse.
+
+1. Execute [audio/conferir.py](audio/conferir.py) no ambiente local do Whisper. Use um relatório novo por versão. O programa lê o áudio dos arquivos sem enviar o roteiro ao reconhecedor. Exemplo para a abertura com a voz original e o MP4 de revisão, a partir da pasta do episódio.
+
+   ```powershell
+   python -B audio/conferir.py audio/praia.wav previa/revisao.mp4 --relatorio audio/conferencia-abertura.md
+   ```
+
+2. Para uma revisão, indique o WAV com as emendas e o MP4 correspondente. Para o vídeo completo, acrescente `--completo`. A saída 2 com relatório indica trechos para escuta. Uma falha de execução ou um relatório de outra versão também impede o envio.
+3. Ouça cada divergência, palavra incerta e corte de voz. Confira nomes, números e preposições mesmo quando a transcrição coincidir com o texto. Registre a conclusão de cada escuta. Uma grafia numérica, como “2.900”, precisa corresponder à leitura de todas as palavras. Não descarte automaticamente diferenças como “pra” e “para”.
+4. Se uma palavra dita for diferente da aprovada, regrave o trecho antes de postar. Um erro ouvido pelo Jorge continua pendente mesmo que o transcritor tenha previsto a palavra certa. Confira especialmente “Oceano **do** Sul” na última frase da abertura. Se faltar autorização para uma gravação paga, pare a entrega e peça a confirmação ao Jorge.
+5. Após cada emenda, refaça a transcrição e a comparação. Só envie o vídeo sem pendências. Publique junto dele o relatório da versão conferida, com os arquivos analisados, o modelo, as divergências, os tempos e a resolução de cada alerta.
+
+## Emendas e aprovação
 
 Preserve a velocidade e as pausas naturais da gravação. Se for preciso substituir uma frase, obtenha autorização do Jorge antes de uma nova gravação paga. Use a mesma voz e confira a cadência em relação ao restante da fala, com tolerância de 10%. Faça a emenda nas pausas com uma transição curta de áudio e iguale o volume. Ajuste a animação e as legendas à nova tomada.
 
