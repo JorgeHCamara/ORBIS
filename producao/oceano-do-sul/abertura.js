@@ -84,7 +84,7 @@
       fade(c,1-a,()=>title(c,'AUSTRÁLIA OCIDENTAL','Lucky Bay',u))
       fade(c,a,()=>title(c,'MAPA AUSTRALIANO','Oceano do Sul',t-s(8)+.38))
    }},
-  {asset:'terra',start:s(9)-.32,blend:.38,
+  {asset:'terra',start:s(9)-.32,blend:.38,holdAt:TEMPOS.cues.at(-1).end,
    params:({t,u,p})=>{
     const k=ease(s(9)-.07,w(119)+.85,t)
     return [t,{x:905,y:mix(516,490,k),r:mix(1940,1105,k)-p*18,lon:praia[0],lat:mix(-37,-47,k),amount:ease(w(115),w(118)+.2,t),limit:-60}]

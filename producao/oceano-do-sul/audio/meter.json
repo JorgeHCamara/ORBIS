@@ -1,6 +1,6 @@
 {
-  "duration_s": 47.1,
-  "video_frames": 1413,
+  "duration_s": 48.7,
+  "video_frames": 1461,
   "sample_rate": 48000,
   "channels": 2,
   "take_sha256": "de7232c8ea81749aa2a81ebba2492e3ea079c16dc86294974888186fe32248dd",
@@ -8,7 +8,7 @@
   "take_samples_24k": 1099680,
   "voice_offset_samples": 20160,
   "uncut_samples_48k": 2199360,
-  "extra_tail_samples": 41280,
+  "extra_tail_samples": 118080,
   "original_music": "music-85s-75da0df2a76a.wav",
   "music_offset_s": 7.9,
   "music_sha256": "a655992567fd6190bb13b86d1fb3d9143c725212816ca5ee508f0f2aaec09a47",
@@ -39,7 +39,7 @@
       "relative_db": -25
     }
   ],
-  "timeline_sha256": "57281b61774a41f52582d9456d84b078f180374f6404fe92f1f9034ee069b654",
+  "timeline_sha256": "3d9c0f9776d84268c83147cad4c46fa57c84b93a492105bbd5e23fdd91019656",
   "scene_times_s": {
     "edicao": 15.94,
     "agua": 20.94,
@@ -49,17 +49,17 @@
   },
   "premix_rms_dbfs": {
     "voice": -21.08,
-    "music": -39.46,
-    "effects": -51.41
+    "music": -39.49,
+    "effects": -51.56
   },
   "master_wav": {
-    "i": -14.32,
+    "i": -14.33,
     "tp": -2.0,
-    "lra": 3.2,
-    "thresh": -24.87
+    "lra": 3.5,
+    "thresh": -25.16
   },
-  "master_sha256": "a1af538cf1c4837b0ab19f4cc929cafe035f7085d653c19b2c0af41b416e6d39",
-  "master_samples": 2260800,
+  "master_sha256": "ac913f17de3a10e6e96408905edfe910476928754314d7c0451ecfeed743337c",
+  "master_samples": 2337600,
   "filters": "aresample=96000,volume=4.6000dB,alimiter=limit=0.7807284:attack=5:release=78:level=0:latency=1,aresample=48000",
   "sync_check": [
     {

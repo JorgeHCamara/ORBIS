@@ -98,6 +98,7 @@ window.ORBIS=(()=>{
     if(!shots.length||shots[0].start!==0||shots.some((s,i)=>!objects[s.asset]||(i>0&&s.start<=shots[i-1].start)))throw Error('Ordem de cenas')
     const seq=shots.map((s,i)=>({...s,stop:shots[i+1]?.start??duration}))
     function layer(s,t,opacity){
+      t=Math.min(t,s.holdAt??Infinity)
       const l=object(s.asset),u=t-s.start
       const data={t,u,p:sat(u/(s.stop-s.start)),len:s.stop-s.start,track}
       const ctx=l.render(...s.params(data))

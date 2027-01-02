@@ -20,7 +20,7 @@ CLOCK = HERE / 'tempo.json'
 FPS = 30
 RATE = 24000
 LEAD = 10080   # 0.42 s, em amostras do WAV original
-TAIL = 20640   # pelo menos 0.86 s
+TAIL = 59040   # 2,46 s para encerrar a legenda, segurar a régua e escurecer
 
 
 def script():

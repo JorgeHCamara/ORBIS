@@ -15,7 +15,7 @@ from pathlib import Path
 
 import numpy as np
 
-from tempo import (AUDIO, CLOCK, FPS, LEAD, PREFIX, PREVIEW, RATE, SRT, TAKE,
+from tempo import (AUDIO, CLOCK, FPS, LEAD, PREFIX, PREVIEW, RATE, SRT, TAIL, TAKE,
                    captions, read, timing)
 from amapa.full import finalizar as qc
 from amapa.previa_v2.audio import mix
@@ -58,7 +58,7 @@ def premix(t, frames):
     with wave.open(str(TAKE)) as raw:
         count = raw.getnframes()
     stop = offset + len(voice)
-    if len(voice) != count * 2 or n-stop < mix.seconds(.86):
+    if len(voice) != count * 2 or n-stop < TAIL * mix.RATE // RATE:
         raise ValueError('A duração da locução ou da cauda mudou')
     dialogue = np.zeros((n, 2), dtype='f')
     dialogue[offset:stop] = voice
@@ -198,7 +198,9 @@ def verify(folder, audio_folder, t, frames):
     with wave.open(str(TAKE)) as w:
         assert w.getnframes()*2 == meter['uncut_samples_48k']
     assert meter['voice_offset_samples'] == LEAD*2
-    assert meter['extra_tail_samples'] >= mix.seconds(.86)
+    assert meter['extra_tail_samples'] >= TAIL * mix.RATE // RATE
+    hold = t['duration'] - .53 - t['cues'][-1]['end']
+    assert 1.5 <= hold <= 2, f'Pausa final fora do intervalo de leitura: {hold:.3f} s'
     assert meter['timeline_sha256'] == qc.digest(CLOCK)
     assert meter['take_sha256'] == qc.digest(TAKE)
     assert meter['master_sha256'] == qc.digest(master)
@@ -209,6 +211,7 @@ def verify(folder, audio_folder, t, frames):
     report = dict(quadros=frames, duracao_s=t['duration'], legendas=len(t['cues']),
                   palavras=len(t['words']), voz_integral_s=meter['take_duration_s'],
                   entrada_s=LEAD/RATE, cauda_s=meter['extra_tail_samples']/mix.RATE,
+                  mapa_final_imovel_s=round(hold, 3),
                   master=meter['master_wav'], atraso=meter['sync_check'],
                   amostras=sheet_frames(t), srt_sha256=qc.digest(SRT),
                   timeline_sha256=qc.digest(CLOCK), master_sha256=meter['master_sha256'],

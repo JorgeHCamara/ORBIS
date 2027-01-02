@@ -1,16 +1,17 @@
 {
-  "quadros": 1413,
-  "duracao_s": 47.1,
+  "quadros": 1461,
+  "duracao_s": 48.7,
   "legendas": 24,
   "palavras": 139,
   "voz_integral_s": 45.82,
   "entrada_s": 0.42,
-  "cauda_s": 0.86,
+  "cauda_s": 2.46,
+  "mapa_final_imovel_s": 1.77,
   "master": {
-    "i": -14.32,
+    "i": -14.33,
     "tp": -2.0,
-    "lra": 3.2,
-    "thresh": -24.87
+    "lra": 3.5,
+    "thresh": -25.16
   },
   "atraso": [
     {
@@ -53,18 +54,18 @@
     1355
   ],
   "srt_sha256": "871566b8c9b8736cb31b32724e36de99e7822a02d64ad1d3c149c260aa3956e7",
-  "timeline_sha256": "57281b61774a41f52582d9456d84b078f180374f6404fe92f1f9034ee069b654",
-  "master_sha256": "a1af538cf1c4837b0ab19f4cc929cafe035f7085d653c19b2c0af41b416e6d39",
+  "timeline_sha256": "3d9c0f9776d84268c83147cad4c46fa57c84b93a492105bbd5e23fdd91019656",
+  "master_sha256": "ac913f17de3a10e6e96408905edfe910476928754314d7c0451ecfeed743337c",
   "entregas": [
     {
       "file": "orbis_oceano_do_sul_previa_1080p.mp4",
-      "bytes": 108100808,
-      "size_MiB": 103.09,
-      "frames": 1413,
+      "bytes": 107824627,
+      "size_MiB": 102.83,
+      "frames": 1461,
       "width": 1920,
       "height": 1080,
-      "video": 47.1,
-      "audio": 47.1,
+      "video": 48.7,
+      "audio": 48.7,
       "fps": "30/1",
       "codec": "h264",
       "color_space": "bt709",
@@ -73,23 +74,23 @@
       "audio_codec": "aac",
       "sample_rate": 48000,
       "channels": 2,
-      "keyframes": 24,
+      "keyframes": 25,
       "volume": {
-        "i": -14.2,
-        "tp": -1.9,
-        "lra": 3.0
+        "i": -14.3,
+        "tp": -2.0,
+        "lra": 3.1
       },
-      "sha256": "7a56dde96464a75864a69e2469dd85edf3f470836683022fe1fdcce7934650d4"
+      "sha256": "5286cec52386417bf55abdf5b3784ed2d2fabc518695541a2ab1b55e7fd5bbbb"
     },
     {
       "file": "orbis_oceano_do_sul_previa_celular.mp4",
-      "bytes": 17546628,
-      "size_MiB": 16.73,
-      "frames": 1413,
+      "bytes": 17614780,
+      "size_MiB": 16.8,
+      "frames": 1461,
       "width": 1280,
       "height": 720,
-      "video": 47.1,
-      "audio": 47.1,
+      "video": 48.7,
+      "audio": 48.7,
       "fps": "30/1",
       "codec": "h264",
       "color_space": "bt709",
@@ -102,9 +103,9 @@
       "volume": {
         "i": -14.3,
         "tp": -1.7,
-        "lra": 2.9
+        "lra": 3.1
       },
-      "sha256": "4670d976af81622f4ccb55b34a52218574d7829576c5fad16a89687a077403a6"
+      "sha256": "1deeade59c2c25b4062092d563a21e22d4e2b263519a38f96936b10058702f9e"
     }
   ]
 }

@@ -21,11 +21,11 @@ O [texto enviado pelo ORBIS Bot](https://github.com/JorgeHCamara/ORBIS/pull/6#is
 
 [**Assistir à cópia de revisão**](previa/revisao.mp4) · [Quadros das 24 legendas](previa/quadros.jpg) · [Conferência das entregas](previa/controle.json)
 
-A cópia do PR tem 960 × 540 pixels. Os arquivos locais em 1080p e 720p mantêm a duração de 47,10 segundos. A sincronização da voz com a mixagem foi verificada no início, no meio e no fim da tomada, sem deslocamento nas três medições.
+A cópia do PR tem 960 × 540 pixels. As cópias locais em 1080p e 720p têm a mesma duração de 48,70 s. A conferência de sincronismo compara o áudio original com a mixagem no início, no meio e no fim.
 
-O Jorge confirmou a gravação da abertura e a prévia. A primeira tomada dura **45,82 s**. A prévia dura **47,10 s** com 0,42 s antes da fala e 0,86 s depois. Foram preservadas todas as pausas da voz. A produção dos demais capítulos aguarda a avaliação do Jorge.
+Nesta [revisão visual](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8295269759), os cangurus e a arrebentação ganharam movimento. O mapa final permanece imóvel por 1,77 s depois da última legenda e antes do escurecimento. A tomada original de **45,82 s** continua inteira, com 0,42 s antes e 2,46 s depois da gravação. A nova leitura de “mas até hoje tem praia que muda de oceano quando você troca de mapa” aguarda autorização do Jorge. Os demais capítulos aguardam a aprovação da prévia.
 
-[Legendas em português](orbis_oceano_do_sul_previa_pt-BR.srt) · [Tempos de palavras e cenas](tempo.json) · [Motor 3D e montagem](motor/README.md)
+[Critérios de produção](PRODUCAO.md) · [Legendas em português](orbis_oceano_do_sul_previa_pt-BR.srt) · [Tempos de palavras e cenas](tempo.json) · [Motor 3D e montagem](motor/README.md)
 
 | Tempo | Imagem |
 | --- | --- |
@@ -33,7 +33,7 @@ O Jorge confirmou a gravação da abertura e a prévia. A primeira tomada dura *
 | 0:12 | Vista polar do Oceano do Sul antes da retirada do nome. |
 | 0:16 | A página vira. Em 1953, os três nomes aparecem em torno do mesmo continente. |
 | 0:20 | O globo mantém a água no lugar enquanto os nomes mudam. O limite de 2023 aparece a 60° S. |
-| 0:28 | Em Lucky Bay, na Austrália, os cangurus estão na areia junto ao mar. |
+| 0:28 | Em Lucky Bay, o adulto vira a cabeça e o filhote dá um salto enquanto as ondas avançam pela areia. |
 | 0:37 | No mapa internacional, a régua acompanha o meridiano da praia até o paralelo de 60° S. |
 
 O livro é uma reconstituição com texto em português e a praia é uma representação em 3D. A posição de Lucky Bay e a conta da distância estão nas [fontes](fontes.md). Para comparar as duas convenções, a régua representa a separação norte–sul entre a praia e o limite, independentemente da rota de navegação.

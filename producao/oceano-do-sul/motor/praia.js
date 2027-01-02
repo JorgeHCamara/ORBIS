@@ -106,19 +106,19 @@ window.criarPraia = function criarPraia(canvas) {
       loft([[-.109+dx,.046,z*1.12,.026,.027],[-.116+dx,.079,z*1.10,.047,.048],
         [-.054+dx,.184,z*1.07,.043,.044],[.066+dx,.321,z*1.03,.062,.054],
         [.16+dx,.418,z,.094,.076],[.202+dx,.493,z,.049,.055]],
-        (p,c,s,t)=>fur(fur(tawny,sand,.32+.29*c),tip,(1-smooth(.02,.36,t))*.52),id,14);
+        (p,c,s,t)=>fur(fur(tawny,sand,.32+.29*c),tip,(1-smooth(.02,.36,t))*.52),id+7,14);
       loft([[-.112,.835,z*.74,.004,.001],[-.116,.773,z*.82,.121,.099],
         [-.074+dx*.2,.682,z,.179,.145],[.018+dx*.48,.576,z,.19,.144],
         [.114+dx*.83,.48,z,.146,.112],[.186+dx,.426,z,.089,.071],
-        [.227+dx,.409,z,.008,.01]],thigh,id,20);
+        [.227+dx,.409,z,.008,.01]],thigh,id+8,20);
       loft([[-.15+dx,.063,z*1.1,.002,.001],[-.114+dx,.062,z*1.1,.05,.053],
         [.013+dx,.047,z*1.15,.042,.043],[.161+dx,.043,z*1.2,.037,.042],
         [.287+dx,.035,z*1.21,.033,.049],[.35+dx,.027,z*1.22,.008,.019]],
-        (p,c,s,t)=>fur(fur(tawny,sand,.39),tip,smooth(.37,.84,t)),id,14);
+        (p,c,s,t)=>fur(fur(tawny,sand,.39),tip,smooth(.37,.84,t)),id+9,14);
       for(const r of [-1,0,1]) {
         const x=.33+dx-(r===0?0:.041),zz=z*1.22+.032*r;
-        oval([x,.024,zz],[.052,.021,.018],tip,id,-.09,8,5);
-        oval([x+.045,.014,zz],[.022,.009,.011],soot,id,-.24,8,4);
+        oval([x,.024,zz],[.052,.021,.018],tip,id+9,-.09,8,5);
+        oval([x+.045,.014,zz],[.022,.009,.011],soot,id+9,-.24,8,4);
       }
 
       // Braços curtos, com dedos recolhidos.
@@ -278,6 +278,10 @@ window.criarPraia = function criarPraia(canvas) {
     }
     const vec3 adult=vec3(-.58,0.,.18);
     const vec3 calf=vec3(1.26,0.,-.46);
+    // A fase do voo também controla a sombra de contato na areia.
+    float flight(){return clamp((p-.425)/.074,0.,1.);}
+    float arc(float s){return 4.*s*(1.-s);}
+    vec3 stepOfCalf(float s){return vec3(1.09*s,.345*arc(s),-.155*s);}
   `;
   const model=common+`
     layout(location=0) in vec3 position;
@@ -300,39 +304,71 @@ window.criarPraia = function criarPraia(canvas) {
         bool young=kind>=20;
         int bone=kind%10;
         float breath=sin(3.2*t+(young?3.7:0.));
-        float look=smoothstep(.02,.20,p)-smoothstep(.36,.60,p);
-        float perk=smoothstep(.18,.38,p)-smoothstep(.64,.89,p);
-        float bow=young?-.29+.25*perk:-.015+.041*look-.05*smoothstep(.59,.8,p);
+        float look=smoothstep(.03,.16,p)-smoothstep(.275,.38,p);
+        float watch=smoothstep(.39,.485,p)-smoothstep(.61,.745,p);
+        float scan=smoothstep(.69,.84,p)-smoothstep(.89,1.,p);
+        float perk=smoothstep(.12,.24,p)-smoothstep(.32,.405,p)
+                  +smoothstep(.52,.63,p)-smoothstep(.79,.935,p);
+        float s=flight(),liftOff=arc(s);
+        float dip=smoothstep(.342,.405,p)-smoothstep(.405,.425,p)
+                 +.79*(smoothstep(.499,.523,p)-smoothstep(.523,.606,p));
+        float bow=young?-.27+.24*perk-.38*dip-.46*liftOff:
+                        -.11+.21*look-.19*watch+.15*scan;
         if(bone>=4&&bone<=5){
-          float at=young?.325:.18;
-          float twitch=exp(-3400.*pow(abs(p-at-.023*float(bone-4)),2.))*sin(124.*p);
+          float at=young?.245:.175;
+          float beat=p-.023*float(bone-4);
+          float twitch=(exp(-1400.*pow(abs(beat-at),2.))+
+                        exp(-1600.*pow(abs(beat-.652),2.)))*sin(104.*beat);
           float b=float(bone==4?1:-1);
-          mat2 lift=turn(.26*twitch+b*.064*breath+.08*look);
+          mat2 lift=turn(.54*twitch+b*.11*breath+.23*watch-.18*look+(young?.58*liftOff:0.));
           world.xy=vec2(.169,1.56)+lift*(world.xy-vec2(.169,1.56));
           N.xy=lift*N.xy;
         }
-        if(bone>=3) {
+        if(bone>=3&&bone<=6) {
           vec3 hinge=vec3(.196,1.428,0.);
-          mat2 tilt=turn((young?-.23+.29*perk:-.04+.11*look)+breath*.021);
-          mat2 glance=turn((young?.046+.37*perk:.09+.54*look)+.044*sin(1.44*t));
+          mat2 tilt=turn((young?-.12+.25*perk+.40*liftOff+.23*dip:
+                         .01+.125*look-.24*watch+.175*scan)+breath*.043);
+          mat2 glance=turn((young?.04+.62*perk-.11*liftOff:
+                           .06+1.05*look-.24*watch+.76*scan)+.08*sin(1.82*t));
           world-=hinge; world.xy=tilt*world.xy;world.xz=glance*world.xz;world+=hinge;
           N.xy=tilt*N.xy;N.xz=glance*N.xz;
         }
         if(bone==2){
-          mat2 flex=turn(.032*breath+.08*bow);
+          mat2 flex=turn(.077*breath+.12*bow+(young?.31*dip+.48*liftOff:0.));
           world.xy=vec2(.139,1.106)+flex*(world.xy-vec2(.139,1.106));N.xy=flex*N.xy;
         }
-        if(bone!=0) {
+        if(bone>=1&&bone<=6) {
           float weight=bone==1?smoothstep(.65,1.03,world.y):1.;
-          mat2 lean=turn((bow+breath*.007)*weight);
+          mat2 lean=turn((bow+breath*.024)*weight);
+          world.y+=.022*breath*weight;
+          if(bone==1) world.z*=1.+.055*breath*weight*(1.-smoothstep(1.1,1.4,world.y));
           world.xy=vec2(-.025,.746)+lean*(world.xy-vec2(-.025,.746));
           N.xy=lean*N.xy;
-        } else if(world.x<-.55){
-          world.z+=.036*smoothstep(.55,1.6,-world.x)*sin(1.72*t);
+        } else if(bone==0){
+          float tip=smoothstep(.24,1.54,-world.x);
+          world.z+=.078*tip*sin(1.72*t);
+          if(young) world.y+=tip*(.085*dip+liftOff*(.56-.41*s));
         }
-        mat2 az=turn(young?.095:-.105);
+        if(young){
+          // Pés firmes na areia durante a flexão. A perna só gira ao redor
+          // do quadril durante o voo, até os dedos tocarem o chão.
+          if(bone>=7){
+            if(bone==9){
+              vec2 heel=vec2(world.z>0.?-.146:-.048,.062);
+              mat2 toe=turn(liftOff*(-.62+.91*s));
+              world.xy=heel+toe*(world.xy-heel);N.xy=toe*N.xy;
+            }
+            mat2 leg=turn(liftOff*(-.79+1.33*smoothstep(.06,.84,s)));
+            vec2 hip=vec2(-.076,.69);
+            world.xy=hip+leg*(world.xy-hip); N.xy=leg*N.xy;
+            world.x+=.116*dip*smoothstep(.09,.38,world.y)*(1.-smoothstep(.47,.72,world.y));
+          }
+          world.y-=.151*dip*smoothstep(.091,.68,world.y);
+        }
+        mat2 az=turn(young?.095-.265*liftOff:-.105);
         world.xz=az*world.xz;N.xz=az*N.xz;
         world=world*(young?.713:1.)+(young?calf:adult);
+        if(young)world+=stepOfCalf(s);
       }
       vec3 v=world-eye;
       float z=dot(v,view);
@@ -423,13 +459,14 @@ window.criarPraia = function criarPraia(canvas) {
         k-=vec3(.13,.135,.13)*(footprint(d+vec2(.0,.127))+footprint(d-vec2(.095,.146)));
       }
       k*=mix(vec3(.766,.798,.83),vec3(1.),smoothstep(.76,1.46,shore+.22*fb(q*5.)));
-      float contact=shade(q-adult.xz)+shade((q-calf.xz)/.713);
+      vec3 leap=stepOfCalf(flight());
+      float contact=shade(q-adult.xz)+shade((q-calf.xz-leap.xz)/.713)*exp(-11.*leap.y);
       k*=1.-contact;
       return k*mix(vec3(.49,.535,.605),vec3(1.),shadow(vec3(q.x,0.,q.y)));
     }
     vec3 water(vec2 q,float shore,float range){
       float lateral=q.x+.59*q.y;
-      float swell=fb(vec2(lateral*.74,shore*2.07-t*.86));
+      float swell=fb(vec2(lateral*.74,shore*1.62-t*1.92));
       float d=-shore;
       float sea=smoothstep(.1,4.8,d);
       float deep=smoothstep(4.,18.,d)+.04*(swell-.5);
@@ -439,25 +476,31 @@ window.criarPraia = function criarPraia(canvas) {
       base=mix(base,vec3(.065,.286,.436),smoothstep(19.,50.,range));
       base+=vec3(.16,.11,.078)*(b-.46)+.095*(swell-.47);
       // Cristas oblíquas, borda de espuma e pequenos reflexos nas ondulações.
-      float wave=.071*sin(t*1.19+q.x*1.63)+.113*sin(lateral*.85+t*.57);
-      float swash=.43*sin(t*1.51+.25*lateral+.6*sin(t*.8))+.47*swell+wave;
+      float wave=.071*sin(t*1.91+q.x*1.63)+.089*sin(lateral*.85+t*.87);
+      // Um novo rolo chega a cada 2,65 s. A água avança e depois recua
+      // sobre a areia úmida, com o mesmo período das cristas no mar.
+      float phase=t*2.371+.28*lateral-.63*swell;
+      float swash=.695*sin(phase-.31*sin(phase))+.33*(swell-.5)+.106+wave;
       float u=d+swash;
-      vec2 f=vec2(lateral,shore-t*.26);
+      vec2 f=vec2(lateral-.19*t,shore-t*.58-.25*swash);
       float net=fb(f*14.+6.*swell);
       float detail=fb(f*32.+t*.81);
       float edge=u+.13*(net-.5);
-      float froth=1.-smoothstep(.012,.125+.18*net,abs(edge));
-      froth+=smoothstep(.41,.65,net+.12*(detail-.55))*(1.-smoothstep(.09,.68,u))*smoothstep(-.037,.05,u);
-      float crest=d-.57*swell-.26*sin(lateral*.84)-.41*b+1.04*t;
-      float front=mod(crest+1.1,3.35);
-      float foam=smoothstep(.035,.16,front)*(1.-smoothstep(.16,.9+net*.52,front));
-      foam*=smoothstep(.23,.59,net+.22*b-.08*front);
-      foam*=smoothstep(.7,1.8,d)*(1.-smoothstep(4.,13.4,d));
-      float ripple=n(vec2(q.x*3.4,25.*q.y-2.*t)+2.3*swell);
-      float glint=smoothstep(.69,.92,ripple)*smoothstep(.31,.74,swell+.15*b);
+      float froth=1.-smoothstep(.038,.24+.21*net,abs(edge));
+      froth+=smoothstep(.34,.61,net+.18*(detail-.55))*(1.-smoothstep(.19,1.15,u))*smoothstep(-.037,.05,u);
+      float crest=d-.29*swell-.17*sin(lateral*.84)-.29*b+.15*lateral+1.32*t;
+      float front=mod(crest+.35,3.5);
+      float foam=smoothstep(.036,.19,front)*(1.-smoothstep(.31,.95+.71*net,front));
+      foam*=smoothstep(.14,.49,net+.22*b-.1*front+.12*detail);
+      float breakers=smoothstep(.29,1.23,d)*(1.-smoothstep(5.,15.4,d));
+      foam*=breakers;
+      float trough=smoothstep(2.38,3.37,front)+1.-smoothstep(0.,.21,front);
+      base*=1.-.23*trough*breakers;
+      float ripple=n(vec2(q.x*2.8-.57*t,18.*q.y-3.08*t)+2.3*swell);
+      float glint=smoothstep(.61,.89,ripple)*smoothstep(.26,.67,swell+.15*b);
       float nearWave=1.-smoothstep(12.,38.,range);
       base+=smoothstep(.12,.83,u)*vec3(.092,.17,.18)*(ripple-.37)*nearWave;
-      base+=glint*vec3(.97,.89,.66)*(.84-.62*deep)*smoothstep(0.,1.,d)*nearWave;
+      base+=glint*vec3(1.,.94,.8)*(1.04-.62*deep)*smoothstep(0.,1.,d)*nearWave;
       base=mix(base,vec3(.928,.99,.955),clamp(foam+froth,0.,1.));
       base=mix(base,vec3(.457,.696,.743),smoothstep(24.,160.,range));
       if(shore< -1.3)return base;
@@ -513,9 +556,9 @@ window.criarPraia = function criarPraia(canvas) {
     throw Error('Não foi possível criar as sombras da praia.');
   gl.bindFramebuffer(gl.FRAMEBUFFER,null);
   return function draw(t,p) {
-    const travel=smooth(.49,.99,p),e=smooth(0,1,p);
-    const eye=[-.72+.94*e+2.53*travel,1.53+.12*e+.13*travel,5.45-.57*e+.22*travel];
-    const aim=[.12+.24*e+2.84*travel,.918-.013*e-.084*travel,-.14-1.31*travel];
+    const travel=smooth(.35,.99,p),e=smooth(0,1,p);
+    const eye=[-.72+.94*e+1.19*travel,1.53+.12*e+.61*travel,5.45-.57*e+1.72*travel];
+    const aim=[.12+.24*e+.39*travel,.918-.013*e-.158*travel,-.14-.96*travel];
     const view=unit(sub(aim,eye)),right=unit(cross(view,[0,1,0])),up=cross(right,view);
     function use({pr,u},cast=0){
       gl.useProgram(pr);
