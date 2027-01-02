@@ -1,0 +1,110 @@
+{
+  "quadros": 1413,
+  "duracao_s": 47.1,
+  "legendas": 24,
+  "palavras": 139,
+  "voz_integral_s": 45.82,
+  "entrada_s": 0.42,
+  "cauda_s": 0.86,
+  "master": {
+    "i": -14.32,
+    "tp": -2.0,
+    "lra": 3.2,
+    "thresh": -24.87
+  },
+  "atraso": [
+    {
+      "second": 0.0,
+      "lag_samples": 0
+    },
+    {
+      "second": 23.12,
+      "lag_samples": 0
+    },
+    {
+      "second": 45.24,
+      "lag_samples": 0
+    }
+  ],
+  "amostras": [
+    40,
+    103,
+    163,
+    225,
+    278,
+    328,
+    388,
+    438,
+    509,
+    588,
+    651,
+    716,
+    776,
+    819,
+    869,
+    907,
+    952,
+    1011,
+    1046,
+    1083,
+    1145,
+    1210,
+    1286,
+    1355
+  ],
+  "srt_sha256": "871566b8c9b8736cb31b32724e36de99e7822a02d64ad1d3c149c260aa3956e7",
+  "timeline_sha256": "57281b61774a41f52582d9456d84b078f180374f6404fe92f1f9034ee069b654",
+  "master_sha256": "a1af538cf1c4837b0ab19f4cc929cafe035f7085d653c19b2c0af41b416e6d39",
+  "entregas": [
+    {
+      "file": "orbis_oceano_do_sul_previa_1080p.mp4",
+      "bytes": 108100808,
+      "size_MiB": 103.09,
+      "frames": 1413,
+      "width": 1920,
+      "height": 1080,
+      "video": 47.1,
+      "audio": 47.1,
+      "fps": "30/1",
+      "codec": "h264",
+      "color_space": "bt709",
+      "color_range": "pc",
+      "pixel_format": "yuvj420p",
+      "audio_codec": "aac",
+      "sample_rate": 48000,
+      "channels": 2,
+      "keyframes": 24,
+      "volume": {
+        "i": -14.2,
+        "tp": -1.9,
+        "lra": 3.0
+      },
+      "sha256": "7a56dde96464a75864a69e2469dd85edf3f470836683022fe1fdcce7934650d4"
+    },
+    {
+      "file": "orbis_oceano_do_sul_previa_celular.mp4",
+      "bytes": 17546628,
+      "size_MiB": 16.73,
+      "frames": 1413,
+      "width": 1280,
+      "height": 720,
+      "video": 47.1,
+      "audio": 47.1,
+      "fps": "30/1",
+      "codec": "h264",
+      "color_space": "bt709",
+      "color_range": "tv",
+      "pixel_format": "yuv420p",
+      "audio_codec": "aac",
+      "sample_rate": 48000,
+      "channels": 2,
+      "keyframes": 7,
+      "volume": {
+        "i": -14.3,
+        "tp": -1.7,
+        "lra": 2.9
+      },
+      "sha256": "4670d976af81622f4ccb55b34a52218574d7829576c5fad16a89687a077403a6"
+    }
+  ]
+}

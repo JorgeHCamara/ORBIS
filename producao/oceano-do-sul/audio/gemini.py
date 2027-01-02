@@ -1,0 +1,43 @@
+"""Use only on authorized sections. No automatic retries."""
+import sys,base64,os,hashlib,wave,json,io,re
+from pathlib import Path
+A=Path(__file__).resolve().parent
+ROOT=A.parents[2]
+sys.path.insert(0,str(ROOT/'010-orbis-video'/'.gemini_sdk'))
+from dotenv import dotenv_values
+from google import genai
+from importlib.metadata import version
+model='gemini-3.8-flash-tts'
+voice='voice_3h1dmgpmtylt'
+style='narrador brasileiro de documentário moderno, tom acolhedor, curioso e conversacional, ritmo envolvente, sem pressa. Mantenha o ritmo natural do canal, cerca de 155 palavras por minuto. Respire meio segundo entre frases e mantenha a entonação natural. Leia só o texto, em português do Brasil.'
+stem=sys.argv[1]
+script=json.loads((A/'roteiro.json').read_text(encoding='utf8'))[stem]
+dest=A/(stem+'.wav')
+log=A/(stem+'.usage.json')
+def sha(b):return hashlib.sha256(b).hexdigest()
+record=dict(model=model,voice=voice,style=style,version='v1beta',sdk=version('google-genai'),text=script,input_sha=sha(script.encode()))
+if dest.exists():
+    old=json.loads(log.read_text(encoding='utf-8'))
+    assert all(old[k]==v for k,v in record.items()) and old['sha256']==sha(dest.read_bytes())
+    print('Verified cached WAV',old['seconds']);sys.exit()
+if log.exists():sys.exit('Check existing request first.')
+key=os.getenv('GEMINI_API_KEY','').strip() or (dotenv_values(ROOT/'.env',encoding='utf-8-sig',interpolate=False).get('GEMINI_API_KEY') or '').strip()
+assert key
+for name in ['GOOGLE_API_KEY','GOOGLE_GENAI_USE_VERTEXAI','GOOGLE_GEMINI_BASE_URL','GOOGLE_GENAI_API_VERSION']:os.environ.pop(name,None)
+client=genai.Client(api_key=key,http_options={'api_version':'v1beta','timeout':600000,'retry_options':{'attempts':1}})
+print(stem,len(script.split()),record['sdk'],flush=True)
+try:
+    r=client.interactions.create(model=model,input=[{'type':'user_input','content':[{'type':'text','text':script,'annotations':[{'type':'speech_metadata','style':style}]}]}],response_format={'type':'audio'},generation_config={'speech_config':[{'voice':voice}]})
+    u=r.usage
+    record['usage']=u.model_dump(mode='json',exclude_none=True) if hasattr(u,'model_dump') else str(u)
+    log.write_text(json.dumps(record,ensure_ascii=False,indent=2),encoding='utf-8')
+    data=base64.b64decode(r.output_audio.data)
+    with wave.open(io.BytesIO(data),'rb') as w:
+        assert (w.getframerate(),w.getnchannels(),w.getsampwidth())==(24000,1,2)
+        record.update(seconds=w.getnframes()/24000,sha256=sha(data))
+    with dest.open('xb') as f:f.write(data)
+    log.write_text(json.dumps(record,ensure_ascii=False,indent=2),encoding='utf-8')
+    print(record['seconds'],record['usage'])
+except Exception as e:
+    print(type(e).__name__,str(e).replace(key,'[redacted]')[:320]);raise SystemExit(2)
+finally:client.close()
