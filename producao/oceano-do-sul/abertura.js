@@ -3,7 +3,7 @@
  const {engine,title,text,ease,mix,sat,fade,pin,dot,line,marfim,vermelho,azul}=ORBIS
  const s=i=>TEMPOS.sentences[i-1].start,w=i=>TEMPOS.words[i].start
  const image=document.querySelector('canvas')
- const objects={livro:criarLivro,terra:criarGlobo,praia:criarPraia}
+ const objects=ORBIS.objetos
  const praia=[122.24,-33.99]
  function tag(c,str,x,y,sz=33){
    c.save();c.font=ORBIS.font(sz,'Inter',600)

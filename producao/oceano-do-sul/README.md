@@ -21,7 +21,11 @@ O [texto enviado pelo ORBIS Bot](https://github.com/JorgeHCamara/ORBIS/pull/6#is
 
 [**Assistir à cópia de revisão**](previa/revisao.mp4) · [Quadros das 24 legendas](previa/quadros.jpg) · [Conferência das entregas](previa/controle.json)
 
-A prévia revisada dura **49,70 s**. A cópia do PR tem 960 × 540 pixels. As versões locais em 1080p e 720p têm os mesmos 1.491 quadros. A [conferência da narração](audio/escuta-previa-v4.md) inclui a transcrição da voz e do MP4, as palavras sinalizadas e a decisão sobre cada ocorrência.
+[**Comparar com o navio do Amapá**](previa/comparacao.jpg) · [Antes e depois nos mesmos instantes](previa/antes-agora.jpg)
+
+A prévia revisada dura **49,70 s**. A cópia do PR tem 960 × 540 pixels. As versões locais em 1080p e 720p têm os mesmos 1.491 quadros. A [conferência da narração](audio/escuta-previa-v5.md) inclui a transcrição da voz e do MP4, as palavras sinalizadas e a decisão sobre cada ocorrência.
+
+A [revisão visual](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8297312372) usa a luz baixa sobre a baía para destacar a pelagem, a areia molhada e as ondas em torno do granito. A vista polar tem luz lateral e textura no gelo. O relevo acrescentado ao gelo é ilustrativo. A projeção, as coordenadas e as legendas continuam as mesmas. As três cópias preservam, sem recodificação, o áudio da [versão anterior](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8297208921).
 
 Em [Lucky Bay](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8295676688), a câmera fica fixa e o adulto mantém as patas no mesmo ponto da areia. O filhote salta para a direita de 0:32,24 a 0:32,74. Veja [20 quadros consecutivos do salto](previa/salto.jpg).
 

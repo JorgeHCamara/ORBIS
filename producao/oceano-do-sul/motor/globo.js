@@ -14,7 +14,7 @@ window.criarGlobo=function criarGlobo(surface,atlas){
  uniform vec3 camera;
  uniform mat3 frame;
  uniform sampler2D earth;
- uniform float time;
+ uniform sampler2D fibres;
  uniform float limit;
  uniform float lineStrength;
  out vec4 color;
@@ -28,20 +28,50 @@ window.criarGlobo=function criarGlobo(surface,atlas){
    float f=noise(g);
    vec2 delta=fract(p/scale)-vec2(.12+.76*noise(g+1.),.12+.76*noise(g-1.));
    float l=length(delta)*scale;
-   return smoothstep(.78,.99,f)*(exp(-l*l*(3.2-2.75*f))+.08*exp(-.9*l))*.67;
+   return smoothstep(.865,.995,f)*(exp(-l*l*(3.2-2.75*f))+.105*exp(-.63*l))*.60;
+ }
+ // Grão do papel em coordenadas do planeta. Os níveis de detalhe filtram
+ // as fibras finas durante a aproximação e no horizonte.
+ vec2 paper(vec2 p){return texture(fibres,p/256.).rg-.5;}
+ const mat2 turn=mat2(.8,.6,-.6,.8);
+ const vec2 sun=vec2(-.80,.60);
+ float ridge(vec2 p,vec2 warp){
+   vec2 a=paper(p+warp),b=paper(turn*(p*2.41+warp*1.13));
+   vec2 c=paper((p*5.47+warp*2.87)*turn),d=paper(p*12.9+warp*5.7);
+   return abs(a.x+.47*b.x+.18*c.x)+.50*abs(b.y+.38*c.y)+.20*abs(c.x)+.056*d.x;
+ }
+ vec3 calota(vec3 pos,vec3 n,vec3 tx,float light){
+   // O relevo do atlas é preservado. A textura de gravura usa a projeção
+   // polar local; ela não se concentra nos meridianos nem cria uma costura.
+   vec2 p=pos.xy*28.;
+   vec2 warp=paper(p*.53)*1.73+paper(turn*p*1.29)*.69;
+   // Diferença central na direção da luz evita blocos de 2×2 na neve.
+   vec2 dir=(frame*vec3(sun,0.)).xy*.055;
+   float facet=clamp((ridge(p+dir,warp)-ridge(p-dir,warp))*2.9,-1.,1.)*smoothstep(.13,.65,n.z);
+   float body=smoothstep(.046,.32,length(pos.xy));
+   float cut=(.28+.72*body)*(.85+.30*warp.x);
+   float relief=clamp(.54+1.02*(tx.r-.90)+cut*(.35*facet+.10*warp.y),0.,1.);
+   vec3 ice=mix(vec3(.43,.68,.80),vec3(.91,.966,.982),smoothstep(.08,.67,relief));
+   ice=mix(ice,vec3(1.,.994,.946),smoothstep(.55,.92,relief));
+   return ice*mix(vec3(.59,.73,.82),vec3(1.025,1.018,1.),light);
  }
  void main(){
    vec2 pixel=gl_FragCoord.xy;
    vec2 q=(pixel-camera.xy)/camera.z;
    float r=length(q),dist=(r-1.)*camera.z;
-   vec3 glow=vec3(.20,.53,.73);
-   vec3 bg=mix(vec3(.018,.046,.086),vec3(.070,.151,.213),
-     exp(-.0000015*dot(pixel-vec2(860,730),pixel-vec2(860,730))));
+   float incidence=dot(q/max(r,.001),sun);
+   float skyLight=.36+.64*smoothstep(-.86,1.,incidence);
+   float sunrise=pow(max(0.,incidence),24.);
+   vec3 glow=mix(vec3(.096,.44,.86),vec3(.35,.76,.97),skyLight);
+   vec3 bg=vec3(.011,.029,.062);
    float grain=noise(pixel)-.5;
    if(dist>-.9){
-     vec2 starsXY=pixel+vec2(.91,-.56)*time;
-     bg+=vec3(.82,.93,1.)*(stars(starsXY,23.)+.45*stars(starsXY,14.));
-     bg+=glow*(.35*exp(-max(0.,dist)*.023)+.65*exp(-max(0.,dist)*.189));
+     float d=max(0.,dist);
+     vec2 dust=paper(pixel*.0048);
+     float scatter=.74+.22*dust.x+.09*dust.y;
+     bg+=vec3(.64,.83,.97)*(stars(pixel,25.)+.56*stars(pixel,17.));
+     bg+=glow*skyLight*(.21*scatter*exp(-d*.0048)+.23*exp(-d*.027)+.51*exp(-d*.154));
+     bg+=vec3(.35,.26,.128)*sunrise*(.7*exp(-d*.031)+.25*exp(-d*.007));
    }
    if(dist>.8){color=vec4(bg+grain*.023,1);return;}
    vec3 n=normalize(vec3(q,sqrt(max(0.,1.-dot(q,q)))));
@@ -54,29 +84,39 @@ window.criarGlobo=function criarGlobo(surface,atlas){
    vec3 tx=textureGrad(earth,uv,dx,dy).rgb;
    float land=smoothstep(.28,.60,tx.r-tx.b*.24);
    float ice=land*(1.-smoothstep(-1.11,-1.06,lat));
-   float deep=(1.-land);
-   vec3 rock=vec3(.985,.9,.76)*(.23+.79*tx.r);
-   vec3 snow=mix(vec3(.28,.54,.67),vec3(.96,.981,.983),smoothstep(.44,1.04,tx.r));
-   vec3 sea=tx*vec3(.95,1.13,1.19)+vec3(.006,.0,.015);
-   float wave=sin(uv.x*984.+sin(uv.y*431.)+time*1.21)*sin(uv.y*723.+cos(uv.x*302.)+time*1.48);
-   sea+=vec3(.01,.03,.032)*(wave*.42+.1);
-   // A cor da água e o paralelo geográfico podem ser animados separadamente.
-   vec3 rgb=mix(sea,rock,land);
-   rgb=mix(rgb,snow,ice);
+   vec3 key=normalize(vec3(sun,.82));
+   float light=smoothstep(-.42,1.06,dot(n,key));
+   vec3 rock=mix(vec3(.65,.48,.32),vec3(.988,.91,.765),clamp((tx.r-.4)*1.65,0.,1.));
+   rock+=clamp(tx.r-.88,-.16,.14)*vec3(.28,.38,.49);
+   rock*=mix(vec3(.57,.60,.67),vec3(1.04,1.01,.98),light);
+   vec3 snow=calota(pos,n,tx,light);
+   // O azul do atlas contém o sombreado do fundo submarino. Reservar as
+   // cores mais claras para a margem continental e a reflexão do sol.
+   vec2 water=pos.xy*6.8+pos.z*vec2(1.74,-1.73);
+   vec2 eddy=paper(water)+.46*paper(turn*water*2.41);
+   vec2 pool=paper(water*2.95+eddy*1.85);
+   float shelf=smoothstep(.257,.557,tx.b);
+   float tone=clamp((tx.b-.246)*1.33,-.079,.156);
+   vec3 sea=vec3(.026,.156,.279)+vec3(.16,.88,1.06)*tone;
+   sea+=vec3(.026,.095,.128)*(eddy.x+.43*pool.x);
+   sea+=vec3(.045,.185,.16)*shelf;
+   sea*=mix(vec3(.52,.49,.59),vec3(1.20,1.35,1.38),light);
    float aa=max(.0002,fwidth(lat));
    float polar=1.-smoothstep(limit-aa,limit+aa,lat);
-   rgb=mix(rgb,vec3(.08,.55,.64),polar*lineStrength*.41*deep);
-   vec3 light=normalize(vec3(-.49,.58,1.));
-   float f=dot(n,light);
-   rgb*=.55+.46*max(0.,f);
-   vec3 halfV=normalize(light+vec3(0.,0.,1.));
-   rgb+=deep*vec3(.11,.23,.28)*pow(max(0.,dot(n,halfV)),24.);
-   float limb=pow(1.-n.z,3.);
-   rgb+=vec3(.25,.56,.83)*limb+.10*glow*pow(1.-n.z,1.6);
-   rgb=mix(rgb,min(rgb,vec3(.988,.973,.952)),land);
-   rgb+=vec3(.48,.76,.84)*exp(-abs(dist)*.36);
+   sea+=vec3(.011,.123,.089)*polar*lineStrength*(.64+.36*light)*(1.-shelf*.68);
+   float spec=max(0.,dot(n,normalize(key+vec3(0.,0.,1.))));
+   float detail=paper((turn*water)*vec2(32.,107.)+eddy*27.).x;
+   sea+=vec3(.091,.16,.16)*pow(spec,19.)*(.94+.52*pool.y)*(1.-shelf*.54);
+   sea+=vec3(.125,.135,.124)*pow(spec,93.)*(.72+.59*detail+.32*eddy.y)*(1.-shelf*.74);
+   vec3 rgb=mix(mix(sea,rock,land),snow,ice);
+   // Atmosfera no limbo. A luz rasante é mais quente na face iluminada.
+   float limb=max(0.,1.-n.z);
+   float haze=skyLight*(.17*limb*limb+.83*pow(limb,4.6));
+   rgb=mix(rgb,glow,haze*.59);
+   rgb+=(glow*haze*.62+vec3(.43,.296,.121)*sunrise*pow(limb,2.93))*(1.-.59*land);
+   rgb+=vec3(.73,.92,1.)*(.32+.46*skyLight)*exp(-abs(dist)*.395);
    rgb=mix(rgb,bg,smoothstep(-.9,.8,dist));
-   color=vec4(rgb+grain*.021,1.);
+   color=vec4(rgb+grain*.019,1.);
  }`]]){
   let shader=gl.createShader(kind);gl.shaderSource(shader,source)
   gl.compileShader(shader)
@@ -87,17 +127,33 @@ window.criarGlobo=function criarGlobo(surface,atlas){
  if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program))
  gl.useProgram(program)
  const loc=s=>gl.getUniformLocation(program,s)
- const u={}; for(const n of ['camera','frame','time','limit','lineStrength'])u[n]=loc(n)
+ const u={}; for(const n of ['camera','frame','limit','lineStrength'])u[n]=loc(n)
+ gl.activeTexture(gl.TEXTURE0)
  gl.bindTexture(gl.TEXTURE_2D,gl.createTexture())
  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,atlas)
  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE)
  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR)
  gl.generateMipmap(gl.TEXTURE_2D)
+ const af=gl.getExtension('EXT_texture_filter_anisotropic')
+ if(af)gl.texParameterf(gl.TEXTURE_2D,af.TEXTURE_MAX_ANISOTROPY_EXT,Math.min(4,gl.getParameter(af.MAX_TEXTURE_MAX_ANISOTROPY_EXT)))
+ // Uma única textura de ruído, reproduzível e filtrada em todas as escalas.
+ const grain=new Uint8Array(256*256*2)
+ let seed=1937
+ for(let i=0;i<grain.length;i++){
+   seed=(Math.imul(1664525,seed)+1013904223)>>>0
+   grain[i]=seed>>>24
+ }
+ gl.activeTexture(gl.TEXTURE1)
+ gl.bindTexture(gl.TEXTURE_2D,gl.createTexture())
+ gl.texImage2D(gl.TEXTURE_2D,0,gl.RG8,256,256,0,gl.RG,gl.UNSIGNED_BYTE,grain)
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR)
+ gl.generateMipmap(gl.TEXTURE_2D)
+ gl.uniform1i(loc('fibres'),1)
  const rad=Math.PI/180, {sin,cos}=Math
  return function globe(t,{x=960,y=540,r=550,lon=0,lat=-90,limit=-60,amount=0}){
    let a=lon*rad,b=lat*rad,ca=cos(a),sa=sin(a),cb=cos(b),sb=sin(b)
    gl.uniformMatrix3fv(u.frame,false,[-sa,ca,0,-ca*sb,-sa*sb,cb,ca*cb,sa*cb,sb])
-   gl.uniform3f(u.camera,x,1080-y,r);gl.uniform1f(u.time,t)
+   gl.uniform3f(u.camera,x,1080-y,r)
    gl.uniform1f(u.limit,limit*rad);gl.uniform1f(u.lineStrength,amount)
    gl.viewport(0,0,1920,1080);gl.drawArrays(gl.TRIANGLES,0,3)
    function point(lon1,lat1){

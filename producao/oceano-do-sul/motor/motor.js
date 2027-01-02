@@ -124,5 +124,12 @@ window.ORBIS=(()=>{
     }}
     return api
   }
-  return {engine,canvas,fade,text,line,pin,dot,title,font,mix,sat,ease,marfim,vermelho,azul}
+  // Biblioteca comum a qualquer montagem. Cada fábrica só é chamada no
+  // primeiro plano que a usa. Os letreiros e os tempos pertencem ao episódio.
+  const objetos=Object.freeze({
+    livro:(canvas,atlas)=>criarLivro(canvas,atlas),
+    terra:(canvas,atlas)=>criarGlobo(canvas,atlas),
+    praia:canvas=>criarPraia(canvas)
+  })
+  return {engine,objetos,canvas,fade,text,line,pin,dot,title,font,mix,sat,ease,marfim,vermelho,azul}
 })();

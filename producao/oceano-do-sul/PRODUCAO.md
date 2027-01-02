@@ -1,5 +1,16 @@
 # Produção de O oceano que os mapas apagaram
 
+## Acabamento das cenas em 3D
+
+Antes de mostrar qualquer cena nova em 3D ao Jorge, compare um quadro dela com a [cena do navio na vila do Amapá](previa/comparacao.jpg), em tamanho equivalente. A cena só segue para revisão quando atingir o mesmo nível de acabamento. Confira quatro aspectos.
+
+- **Luz.** A direção da luz precisa explicar o brilho, a sombra projetada e a sombra de contato. Preserve o volume nas áreas escuras.
+- **Cenário.** Escolha elementos próprios do lugar. Separe primeiro plano, assunto e fundo. Em um mapa, use esse espaço para as feições geográficas e as indicações que ajudam a ler a distância ou o limite.
+- **Materiais.** Dê às superfícies textura, variação de cor e resposta à luz. Confira se a água reflete o entorno e se o relevo do gelo aparece sem prejudicar os nomes.
+- **Atmosfera.** Use névoa e luz de recorte para sugerir distância. Nos globos, verifique a transição entre luz e sombra e o brilho na borda. Preserve o caráter ilustrado e as cores do ORBIS, com azul-marinho, creme e carmim.
+
+Compare também o plano em movimento e em resolução de celular. Se faltar algum desses elementos, volte ao objeto na [biblioteca do motor](motor/README.md), ajuste o material ou o movimento e renderize o trecho de novo. Guarde o quadro comparativo junto da prévia.
+
 ## Movimento nas cenas em 3D
 
 O próprio cenário deve se mover, mesmo com a câmera parada. Dê aos animais movimentos discretos de respiração, postura, cabeça e orelhas em ritmos diferentes. Faça as ondas quebrarem e recuarem sobre a areia. A espuma, os reflexos e as sombras devem acompanhar o movimento.

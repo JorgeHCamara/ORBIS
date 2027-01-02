@@ -2,15 +2,21 @@
 
 A [abertura](../abertura.js) monta seis planos com três objetos 3D reutilizáveis. O [motor](motor.js) carrega os recursos, valida a ordem das cenas e combina os planos, as transições, os letreiros e as legendas. O relógio vem de [tempo.json](../tempo.json). Os horários são absolutos. É possível pedir qualquer quadro sem rodar a animação desde o início.
 
-## Objetos
+## Biblioteca de objetos
+
+O motor oferece as fábricas em `ORBIS.objetos`. A biblioteca é compartilhada entre planos. Cada episódio escolhe em que ordem usar os objetos, os tempos e os textos. As chaves do livro, do globo e da praia são `livro`, `terra` e `praia`. Para acrescentar um objeto a uma montagem, passe uma cópia com a nova fábrica para `ORBIS.engine`. A biblioteca original permanece disponível para outros episódios.
 
 | Fábrica | Parâmetros ao desenhar | Uso |
 | --- | --- | --- |
 | [criarLivro](livro.js) | tempo, progresso, posição da folha, aproximação | Duas páginas com mapas polares e datas, folha curva, sombra e perspectiva. |
-| [criarGlobo](globo.js) | tempo, câmera e paralelo | Globo com iluminação, grade, relevo do atlas e atmosfera. Os métodos `point` e `path` projetam marcadores e traçados com a mesma rotação da superfície. |
-| [criarPraia](praia.js) | tempo, progresso | Câmera fixa em Lucky Bay. O filhote salta na direção do corpo. O movimento das patas e a sombra na areia usam a mesma fase do salto. |
+| [criarGlobo](globo.js) | tempo, câmera e paralelo | Iluminação lateral, brilho atmosférico, relevo do atlas e gelo com textura ilustrativa. Os métodos `point` e `path` projetam os marcadores e os traçados com a mesma rotação da superfície. |
+| [criarPraia](praia.js) | tempo, progresso | Lucky Bay ao entardecer. Os animais recebem luz de recorte, textura de pelo e oclusão. A câmera fixa permite conferir as patas e a sombra de contato. O salto usa a mesma trajetória para o corpo e os reflexos. |
 
 Cada fábrica recebe uma tela WebGL 2 de 1920 × 1080 e o atlas. Ela devolve uma função de desenho. O motor reutiliza o contexto de cada objeto. Um plano define `asset`, `start`, `params`, a duração opcional da transição em `blend` e a função opcional `overlay`. O motor entrega o tempo total em `t`, o tempo local em `u` e o progresso de zero a um em `p`. A troca de plano ocorre na fala ou na pausa indicada pelos tempos das palavras. O campo opcional `holdAt` fixa o tempo do plano e de seus letreiros. As legendas e o escurecimento seguem o relógio da montagem.
+
+Na praia, uma passagem de profundidade gera as sombras. Uma segunda câmera espelha a geometria no plano da água. A espuma e a ondulação modulam o reflexo, que chega à faixa de areia molhada. O vento anima as folhas e as espigas. O movimento dos animais depende do tempo local e do progresso do plano. O salto começa aos 3,68 s e dura 0,50 s.
+
+O globo usa a mesma orientação para os pontos do atlas e os nomes. O grão do oceano e as marcas do gelo seguem a superfície na aproximação. O relevo ilustrativo não fornece cotas de altitude nem medições de profundidade. Para verificar o acabamento de uma nova cena, confira a [referência do navio](../previa/comparacao.jpg) e os [critérios de produção](../PRODUCAO.md).
 
 ## Repetir a montagem local
 
