@@ -7,6 +7,8 @@ import unicodedata
 
 ROOT = Path(__file__).resolve().parent.parent
 SCRIPT = ROOT / 'roteiro.md'
+LIMIT = .85
+PREPOSITIONS = {'do', 'no', 'da', 'na', 'de', 'em'}
 
 
 def digest(file):
@@ -33,6 +35,19 @@ def key(word):
     return unicodedata.normalize('NFC', word).casefold().strip('.,!?“”"()…:;')
 
 
+def review_reasons(r):
+    reasons = []
+    if not 0 <= r['confidence'] <= 1:
+        reasons.append('confiança inválida')
+    elif r['confidence'] < LIMIT:
+        reasons.append(f'abaixo de {LIMIT:.0%}')
+    if r['s'] >= r['e']:
+        reasons.append('duração inválida')
+    if key(r['w']) in PREPOSITIONS:
+        reasons.append('preposição')
+    return reasons
+
+
 def compare(expected, raw):
     if not raw:
         raise ValueError('Não foi possível transcrever a fala')
@@ -47,7 +62,7 @@ def compare(expected, raw):
         stop = raw[end-1]['e'] if end > k else start
         mismatches.append((start, stop, ' '.join(expected[i:j]) or '∅',
                            ' '.join(heard[k:end]) or '∅'))
-    uncertain = [r for r in raw if r['confidence'] < .75 or r['s'] >= r['e']]
+    uncertain = [r for r in raw if review_reasons(r)]
     return mismatches, uncertain
 
 
@@ -63,10 +78,16 @@ def section(path, expected, raw, sha):
             lines.append(f'| {a:.2f}–{b:.2f} | {written} | {heard} |')
         lines.append('')
     if checks:
-        lines.extend(['| Tempo no arquivo (s) | Palavra | Confiança do modelo |',
-                      '| --- | --- | --- |'])
+        lines.extend(['### Escuta por ocorrência', '',
+                      '| Tempo (s) | Palavra | Confiança | Motivo | Decisão e justificativa |',
+                      '| --- | --- | --- | --- | --- |'])
         for r in checks:
-            lines.append(f"| {r['s']:.2f}–{r['e']:.2f} | {r['w']} | {r['confidence']:.1%} |")
+            reasons = ', '.join(review_reasons(r))
+            value = r['confidence']
+            score = f'{value:.2%}'
+            if value < LIMIT and score == f'{LIMIT:.2%}':
+                score = f'&lt; {LIMIT:.0%}'
+            lines.append(f"| {r['s']:.2f}–{r['e']:.2f} | {r['w']} | {score} | {reasons} | Pendente |")
         lines.append('')
     return lines, bool(differences or checks)
 
@@ -91,9 +112,11 @@ def main():
               'O relógio parte do zero de cada arquivo. A comparação preserva acentos, '
               'contrações e números. Ignora maiúsculas e pontuação externa.', '',
               f'SHA-256 de roteiro.md `{script_sha}`', '',
-              'As diferenças de escrita exigem escuta. Os itens com confiança abaixo '
-              'de 75% ou duração nula também entram na lista. Uma coincidência de texto '
-              'não descarta erro de pronúncia nem anula uma correção pedida pelo Jorge.', '']
+              f'Ouvir cada divergência e cada palavra abaixo de {LIMIT:.0%} de confiança. '
+              'O limite é aplicado antes de arredondar. Conferir também durações inválidas '
+              'e todas as ocorrências de “do”, “no”, “da”, “na”, “de” e “em”. '
+              'Registrar a regravação ou justificar a manutenção após escuta isolada. '
+              'Uma coincidência de texto não anula uma correção pedida pelo Jorge.', '']
     flagged = False
     for path in args.arquivos:
         fingerprint = digest(path)

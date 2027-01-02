@@ -29,7 +29,7 @@ Na [sequência de 0:31,50 a 0:33,00](previa/apoio.jpg), as duas marcas vermelhas
 
 O mapa final permanece imóvel por 1,77 s depois da última legenda e antes do escurecimento. A tomada original de **45,82 s** continua inteira, com 0,42 s antes e 2,46 s depois da gravação.
 
-**A prévia de 48,70 s está em revisão.** A [conferência da voz e do MP4](audio/conferencia-70e14e6.md) registra duas [correções pendentes](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8296339672). O trecho “mas até hoje tem praia que muda de oceano quando você troca de mapa” saiu apressado. A última frase precisa deixar claro o “do” em “Oceano do Sul”. As duas regravações aguardam a confirmação direta do Jorge. Os demais capítulos dependem da aprovação da nova prévia.
+**A prévia de 48,70 s está em revisão.** A [lista de alertas e decisões por palavra](audio/escuta-70e14e6.md) registra duas [correções pendentes](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8296339672). O trecho “mas até hoje tem praia que muda de oceano quando você troca de mapa” saiu apressado. A última frase precisa deixar claro o “do” em “Oceano do Sul”. As duas regravações aguardam a confirmação direta do Jorge. Os demais capítulos dependem da aprovação da nova prévia.
 
 [Critérios de produção](PRODUCAO.md) · [Legendas em português](orbis_oceano_do_sul_previa_pt-BR.srt) · [Tempos de palavras e cenas](tempo.json) · [Motor 3D e montagem](motor/README.md)
 

@@ -27,9 +27,11 @@ Antes de enviar ao Jorge qualquer prévia ou vídeo final, faça uma transcriç�
    ```
 
 2. Para uma revisão, indique o WAV com as emendas e o MP4 correspondente. Para o vídeo completo, acrescente `--completo`. A saída 2 com relatório indica trechos para escuta. Uma falha de execução ou um relatório de outra versão também impede o envio.
-3. Ouça cada divergência, palavra incerta e corte de voz. Confira nomes, números e preposições mesmo quando a transcrição coincidir com o texto. Registre a conclusão de cada escuta. Uma grafia numérica, como “2.900”, precisa corresponder à leitura de todas as palavras. Não descarte automaticamente diferenças como “pra” e “para”.
+3. Sinalize **toda palavra com confiança abaixo de 85%**, antes de arredondar o valor. Sinalize também palavras sem duração válida e todas as ocorrências de **do, no, da, na, de, em**, mesmo com confiança alta. Confira essas preposições no roteiro para detectar omissões. Uma sílaba pode mudar o lugar ou o nome que o ouvinte entende.
+   - Ouça cada ocorrência isoladamente, com uma margem curta de áudio, e depois dentro da frase. Confira também os cortes, os nomes e os números por extenso. Preserve na lista as diferenças de escrita e as contrações, como “pra” e “para”.
+   - Para cada alerta, registre a regravação ou justifique no comentário do PR por que a fala original pode ser mantida. Se a escuta for inconclusiva, deixe a ocorrência pendente. A confiança do modelo não substitui a escuta.
 4. Se uma palavra dita for diferente da aprovada, regrave o trecho antes de postar. Um erro ouvido pelo Jorge continua pendente mesmo que o transcritor tenha previsto a palavra certa. Confira especialmente “Oceano **do** Sul” na última frase da abertura. Se faltar autorização para uma gravação paga, pare a entrega e peça a confirmação ao Jorge.
-5. Após cada emenda, refaça a transcrição e a comparação. Só envie o vídeo sem pendências. Publique junto dele o relatório da versão conferida, com os arquivos analisados, o modelo, as divergências, os tempos e a resolução de cada alerta.
+5. Após cada emenda, refaça a transcrição e a comparação. Só envie o vídeo sem pendências. Junto com a prévia ou o vídeo final, publique no PR o relatório dos arquivos conferidos e a lista de alertas. Para cada ocorrência, informe o tempo, a palavra, a confiança, o motivo e a decisão com justificativa. Se não houver alertas, registre isso no comentário.
 
 ## Emendas e aprovação
 

@@ -35,7 +35,7 @@ def transcribe(model,src):
         segs,_=model.transcribe(piece,language='pt',word_timestamps=True,beam_size=2,condition_on_previous_text=False,vad_filter=False)
         for s in segs:
             for w in s.words:
-                if w.word.strip():out.append(dict(w=w.word.strip(),s=tm(w.start),e=tm(w.end),confidence=round(w.probability,3)))
+                if w.word.strip():out.append(dict(w=w.word.strip(),s=tm(w.start),e=tm(w.end),confidence=float(w.probability)))
     return out
 
 
