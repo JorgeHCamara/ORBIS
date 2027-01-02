@@ -17,14 +17,17 @@ Cada fábrica recebe uma tela WebGL 2 de 1920 × 1080 e o atlas. Ela devolve uma
 Na pasta deste episódio, com o acervo do ORBIS já instalado, use PowerShell. A montagem precisa de Node, Chrome com WebGL 2 e WebCodecs, FFmpeg, ffprobe, Python, NumPy e OpenCV. Usa o atlas local de `pecem-ia/previa_v2/qc/base.npy`, as fontes de `010-orbis-video/assets/fontes` e as funções de áudio e controle do Amapá. A trilha e os efeitos vêm do acervo local usado em Amapá.
 
 ```powershell
+python -B audio/emendar.py
 python -B tempo.py
 python -B preparar.py
-node render.cjs provas 1 10 14 17.5 22 24 28.8 31.75 31.9 32.15 32.4 32.56 36.8 46.6 48.05
+node render.cjs provas 1 10 14 17.5 22 24 28.9 32.23 32.5 32.77 37 46.6 48.8
 node render.cjs export
 python -B finalizar.py
 python -B finalizar.py --verify
 ```
 
-O arquivo local `previa/index.html` permite inspecionar a animação sem som. A exportação inteira usa 1.461 quadros a 30 fps. A finalização junta a voz à trilha e aos efeitos, cria as duas cópias em MP4 e verifica duração, sincronismo, volume e decodificação. A verificação também confere a pausa de leitura do mapa prevista nos [critérios de produção](../PRODUCAO.md).
+O arquivo local `previa/index.html` permite inspecionar a animação sem som. A exportação inteira usa 1.491 quadros a 30 fps. A finalização junta a voz à trilha e aos efeitos, cria as duas cópias em MP4 e verifica duração, sincronismo, volume e decodificação. A verificação também confere a pausa de leitura do mapa prevista nos [critérios de produção](../PRODUCAO.md).
 
-Preserve os arquivos locais `audio/praia.wav`, `audio/praia.usage.json` e `audio/praia.asr.json`. Eles permitem refazer a montagem e conferir o áudio sem novas cobranças. Executar a geração de voz sem o arquivo original pode consumir créditos. Os arquivos de trabalho, o acervo e os segredos locais não acompanham o código do PR.
+O [editor da voz](../audio/emendar.py) lê as tomadas locais `audio/praia.wav` e `audio/retomadas.wav` e os dois recibos `.usage.json`. Confere o texto, a voz, as amostras e a integridade dos arquivos. O comando usa apenas áudio já gravado. A transcrição `audio/praia_revisada.asr.json` corresponde à montagem atual. Se a voz mudar, gere a transcrição da nova versão no ambiente local do Whisper antes de executar `tempo.py`. A auditoria do WAV e do MP4 é uma operação separada, descrita em [PRODUCAO.md](../PRODUCAO.md).
+
+As transições de 18 ms ficam nas pausas. A primeira fala nova recebeu −1,5 dB e a segunda manteve o volume de origem. A cadência é calculada por intervalo de montagem, com as pausas incluídas e sem contar duas vezes as transições. As 110 palavras mantidas dão 179,50 palavras por minuto. Os trechos de 14 e 15 palavras dão 178,57 e 169,11. Nenhuma amostra de fala foi acelerada ou esticada.

@@ -1,4 +1,4 @@
-"""Relógio da prévia. Execute python -B tempo.py após a transcrição local de praia.wav."""
+"""Relógio da prévia. Execute após a montagem e a transcrição local da voz revisada."""
 import hashlib
 import json
 import re
@@ -12,7 +12,7 @@ sys.path.insert(0, str(ROOT))
 from amapa.full.tempo import align, read
 
 AUDIO = HERE / 'audio'
-TAKE = AUDIO / 'praia.wav'
+TAKE = AUDIO / 'praia_revisada.wav'
 PREVIEW = HERE / 'previa'
 PREFIX = 'orbis_oceano_do_sul_previa_'
 SRT = HERE / (PREFIX + 'pt-BR.srt')
@@ -54,19 +54,24 @@ def timing():
         if (w.getframerate(), w.getnchannels(), w.getsampwidth()) != (RATE, 1, 2):
             raise ValueError('Esperado um WAV mono de 24 kHz e 16 bits')
         samples = w.getnframes()
-    log = AUDIO / 'praia.usage.json'
-    if log.exists():
-        receipt = read(log)
-        if (receipt['text'].split() != text.split() or
-                receipt['sha256'] != hashlib.sha256(TAKE.read_bytes()).hexdigest()):
-            raise ValueError('Confira a procedência de praia.wav')
+    receipt = read(TAKE.with_suffix('.emendas.json'))
+    if receipt['sha256'] != hashlib.sha256(TAKE.read_bytes()).hexdigest():
+        raise ValueError('A voz revisada difere do registro de emendas')
     tokens = text.split()
-    raw = join_thousands(read(AUDIO / 'praia.asr.json'))
+    raw = join_thousands(read(TAKE.with_suffix('.asr.json')))
     spans = align(tokens, raw, samples / RATE, 'praia')
     per_frame = RATE // FPS
     frames = (LEAD + samples + TAIL + per_frame - 1) // per_frame
     words = [dict(start=round(s + LEAD/RATE, 6), end=round(e + LEAD/RATE, 6), text=w)
              for w, (s, e) in zip(tokens, spans, strict=True)]
+    # Ajustes de exibição medidos no WAV. A transcrição da auditoria fica intacta.
+    if receipt['sha256'] == '432b62aaa853d10e3c924419482115e1933070f31c119e0f446d69a4716fc6f8':
+        # A fala nova começa em "mas". Pausas antes de "até" e de "são".
+        words[70].update(start=23.983, end=24.45)
+        words[71]['start'] = 24.60
+        words[131]['end'] = 44.40
+        words[132]['start'] = 44.74
+        words[-1]['end'] = round((samples + LEAD) / RATE, 6)
     last = LEAD / RATE
     for w in words:
         if not last <= w['start'] < w['end'] <= (LEAD + samples) / RATE + 1e-6:

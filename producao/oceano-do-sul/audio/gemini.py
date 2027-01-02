@@ -11,7 +11,20 @@ model='gemini-3.8-flash-tts'
 voice='voice_3h1dmgpmtylt'
 style='narrador brasileiro de documentário moderno, tom acolhedor, curioso e conversacional, ritmo envolvente, sem pressa. Mantenha o ritmo natural do canal, cerca de 155 palavras por minuto. Respire meio segundo entre frases e mantenha a entonação natural. Leia só o texto, em português do Brasil.'
 stem=sys.argv[1]
-script=json.loads((A/'roteiro.json').read_text(encoding='utf8'))[stem]
+if stem=='retomadas':
+    # Uma única sessão, somente os dois trechos da abertura confirmados pelo Jorge.
+    paragraphs=(ROOT/'producao/oceano-do-sul/roteiro.md').read_text(encoding='utf-8-sig').split('\n## ')[1]
+    words=paragraphs.partition('\n')[2].split()
+    script=' '.join(words[70:84])+'\n\n'+' '.join(words[124:139])
+    if len(words)!=139 or script!="mas até hoje tem praia que muda de oceano quando você troca de mapa.\n\nDa mesma praia até o Oceano do Sul são quase dois mil e novecentos quilômetros.":
+        sys.exit('O roteiro mudou. Verifique os dois trechos antes de gravar.')
+    style+=(' São duas falas do mesmo narrador. A primeira continua uma frase após uma vírgula. '
+            'Diga cada palavra com clareza, sem correr no fim, em cerca de quatro segundos. '
+            'Separe as falas com um segundo de silêncio. Na segunda, articule com nitidez '
+            'o D de “do” em “Oceano do Sul”, com a mesma naturalidade e sem soletrar. '
+            'Deixe a frase terminar por inteiro, em cerca de quatro segundos e meio.')
+else:
+    script=json.loads((A/'roteiro.json').read_text(encoding='utf8'))[stem]
 dest=A/(stem+'.wav')
 log=A/(stem+'.usage.json')
 def sha(b):return hashlib.sha256(b).hexdigest()

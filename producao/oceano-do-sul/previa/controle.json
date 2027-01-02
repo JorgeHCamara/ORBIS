@@ -1,17 +1,17 @@
 {
-  "quadros": 1461,
-  "duracao_s": 48.7,
+  "quadros": 1491,
+  "duracao_s": 49.7,
   "legendas": 24,
   "palavras": 139,
-  "voz_integral_s": 45.82,
+  "voz_integral_s": 46.793958333333336,
   "entrada_s": 0.42,
-  "cauda_s": 2.46,
-  "mapa_final_imovel_s": 1.77,
+  "cauda_s": 2.4860416666666665,
+  "mapa_final_imovel_s": 1.756,
   "master": {
-    "i": -14.33,
-    "tp": -2.0,
-    "lra": 3.5,
-    "thresh": -25.16
+    "i": -14.23,
+    "tp": -2.08,
+    "lra": 4.0,
+    "thresh": -25.06
   },
   "atraso": [
     {
@@ -19,11 +19,11 @@
       "lag_samples": 0
     },
     {
-      "second": 23.12,
+      "second": 23.606979166666665,
       "lag_samples": 0
     },
     {
-      "second": 45.24,
+      "second": 46.21395833333333,
       "lag_samples": 0
     }
   ],
@@ -39,33 +39,33 @@
     509,
     588,
     651,
-    716,
-    776,
-    819,
-    869,
-    907,
-    952,
-    1011,
-    1046,
-    1083,
-    1145,
-    1210,
-    1286,
-    1355
+    718,
+    782,
+    828,
+    880,
+    917,
+    963,
+    1020,
+    1056,
+    1093,
+    1155,
+    1221,
+    1301,
+    1381
   ],
-  "srt_sha256": "871566b8c9b8736cb31b32724e36de99e7822a02d64ad1d3c149c260aa3956e7",
-  "timeline_sha256": "3d9c0f9776d84268c83147cad4c46fa57c84b93a492105bbd5e23fdd91019656",
-  "master_sha256": "ac913f17de3a10e6e96408905edfe910476928754314d7c0451ecfeed743337c",
+  "srt_sha256": "899566d6b01300b8a2052fcd06baca588b712170b02682c9f052c219124766e5",
+  "timeline_sha256": "7d1b1b99d28017138e73308aedb4f40c65c50ef8379e388fa45fa574533a717d",
+  "master_sha256": "2d61270b0611c12a4a5908fa6f9947b13c01bfc14ece739b75fadf39e6c5feb7",
   "entregas": [
     {
       "file": "orbis_oceano_do_sul_previa_1080p.mp4",
-      "bytes": 108328921,
-      "size_MiB": 103.31,
-      "frames": 1461,
+      "bytes": 109327416,
+      "size_MiB": 104.26,
+      "frames": 1491,
       "width": 1920,
       "height": 1080,
-      "video": 48.7,
-      "audio": 48.7,
+      "video": 49.7,
+      "audio": 49.7,
       "fps": "30/1",
       "codec": "h264",
       "color_space": "bt709",
@@ -76,21 +76,21 @@
       "channels": 2,
       "keyframes": 25,
       "volume": {
-        "i": -14.3,
-        "tp": -2.0,
-        "lra": 3.1
+        "i": -14.2,
+        "tp": -1.8,
+        "lra": 3.3
       },
-      "sha256": "723c20342291b5a4c703e135cda46569c0771f25ef433cc454e31097db076dbe"
+      "sha256": "d731d7c76888843455226dd0a977cacc204b9d90375202c4e6b546bdce2d99e7"
     },
     {
       "file": "orbis_oceano_do_sul_previa_celular.mp4",
-      "bytes": 16308053,
-      "size_MiB": 15.55,
-      "frames": 1461,
+      "bytes": 16652376,
+      "size_MiB": 15.88,
+      "frames": 1491,
       "width": 1280,
       "height": 720,
-      "video": 48.7,
-      "audio": 48.7,
+      "video": 49.7,
+      "audio": 49.7,
       "fps": "30/1",
       "codec": "h264",
       "color_space": "bt709",
@@ -101,11 +101,11 @@
       "channels": 2,
       "keyframes": 7,
       "volume": {
-        "i": -14.3,
-        "tp": -1.7,
-        "lra": 3.1
+        "i": -14.2,
+        "tp": -1.9,
+        "lra": 3.3
       },
-      "sha256": "d200ace8bbdc0a574707212c439101705821eb0b6270c0a17506162bc8b21ffb"
+      "sha256": "fd696b7570e4a9c469c8dff5ff06d012c3e81fb1495da79773c3dbda6f17949d"
     }
   ]
 }

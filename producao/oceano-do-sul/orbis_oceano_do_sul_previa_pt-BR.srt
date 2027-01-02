@@ -43,53 +43,53 @@ esse nome sumiu da lista de oceanos.
 A água continuou no mesmo lugar.
 
 12
-00:00:22,680 --> 00:00:25,080
+00:00:22,680 --> 00:00:25,180
 O nome voltou, mas até hoje
 
 13
-00:00:25,080 --> 00:00:26,640
+00:00:25,180 --> 00:00:26,920
 tem praia que muda de oceano
 
 14
-00:00:26,640 --> 00:00:27,960
+00:00:26,920 --> 00:00:28,280
 quando você troca de mapa.
 
 15
-00:00:28,460 --> 00:00:29,500
+00:00:28,800 --> 00:00:29,840
 No sul da Austrália,
 
 16
-00:00:29,500 --> 00:00:30,960
+00:00:29,840 --> 00:00:31,300
 tem uma praia onde às vezes
 
 17
-00:00:30,960 --> 00:00:32,540
+00:00:31,300 --> 00:00:32,900
 aparecem cangurus na areia.
 
 18
-00:00:33,120 --> 00:00:34,280
+00:00:33,400 --> 00:00:34,620
 Pelo mapa australiano,
 
 19
-00:00:34,380 --> 00:00:35,340
+00:00:34,740 --> 00:00:35,680
 basta molhar o pé ali
 
 20
-00:00:35,340 --> 00:00:36,860
+00:00:35,680 --> 00:00:37,180
 pra entrar no Oceano do Sul.
 
 21
-00:00:37,140 --> 00:00:39,180
+00:00:37,500 --> 00:00:39,520
 Agora troque pro mapa internacional,
 
 22
-00:00:39,340 --> 00:00:41,340
+00:00:39,700 --> 00:00:41,680
 o da organização que cuida desse livro.
 
 23
-00:00:41,780 --> 00:00:43,940
+00:00:42,120 --> 00:00:44,600
 Da mesma praia até o Oceano do Sul
 
 24
-00:00:43,940 --> 00:00:46,400
+00:00:44,680 --> 00:00:47,414
 são quase dois mil e novecentos quilômetros.

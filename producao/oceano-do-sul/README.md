@@ -21,15 +21,15 @@ O [texto enviado pelo ORBIS Bot](https://github.com/JorgeHCamara/ORBIS/pull/6#is
 
 [**Assistir à cópia de revisão**](previa/revisao.mp4) · [Quadros das 24 legendas](previa/quadros.jpg) · [Conferência das entregas](previa/controle.json)
 
-A cópia do PR tem 960 × 540 pixels. As cópias locais em 1080p e 720p têm a mesma duração de 48,70 s. A conferência de sincronismo compara o áudio original com a mixagem no início, no meio e no fim.
+A prévia revisada dura **49,70 s**. A cópia do PR tem 960 × 540 pixels. As versões locais em 1080p e 720p têm os mesmos 1.491 quadros. A [conferência da narração](audio/escuta-previa-v4.md) inclui a transcrição da voz e do MP4, as palavras sinalizadas e a decisão sobre cada ocorrência.
 
-A [revisão de Lucky Bay](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8295455422) fixa a câmera na praia. O adulto mantém as patas no mesmo ponto da areia. O filhote salta para a direita de 0:31,90 a 0:32,40 e pousa na direção do focinho. Veja [20 quadros consecutivos do salto](previa/salto.jpg), com o mesmo recorte do início ao fim.
+Em [Lucky Bay](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8295676688), a câmera fica fixa e o adulto mantém as patas no mesmo ponto da areia. O filhote salta para a direita de 0:32,24 a 0:32,74. Veja [20 quadros consecutivos do salto](previa/salto.jpg).
 
-Na [sequência de 0:31,50 a 0:33,00](previa/apoio.jpg), as duas marcas vermelhas indicam o ponto de saída e o de chegada da pata mais próxima da câmera. Os 46 quadros vêm do MP4 de revisão. No quadro 957, a ponta da pata está sobre a primeira marca. No quadro 972, ela alcança a segunda e permanece ali enquanto o filhote flexiona as pernas.
+Na [sequência de 0:31,83 a 0:33,33](previa/apoio.jpg), as marcas vermelhas indicam a saída e a chegada da pata mais próxima da câmera. O quadro 967 mostra o último apoio antes do salto. No quadro 983, a pata já está sobre a marca da direita e fica ali enquanto o filhote dobra as pernas.
 
-O mapa final permanece imóvel por 1,77 s depois da última legenda e antes do escurecimento. A tomada original de **45,82 s** continua inteira, com 0,42 s antes e 2,46 s depois da gravação.
+A última legenda sai em 0:47,41. A distância de quase 2.900 km permanece visível por 1,76 s antes de a imagem escurecer.
 
-**A prévia de 48,70 s está em revisão.** A [lista de alertas e decisões por palavra](audio/escuta-70e14e6.md) registra duas [correções pendentes](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8296339672). O trecho “mas até hoje tem praia que muda de oceano quando você troca de mapa” saiu apressado. A última frase precisa deixar claro o “do” em “Oceano do Sul”. As duas regravações aguardam a confirmação direta do Jorge. Os demais capítulos dependem da aprovação da nova prévia.
+Com a confirmação direta do Jorge, o narrador regravou as [duas passagens](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8296339672) na mesma sessão. Em 0:24, a nova leitura começa em “mas até hoje”. Em 0:42, ouvimos a frase completa “Da mesma praia até o Oceano do Sul são quase dois mil e novecentos quilômetros”. As [emendas](audio/praia_revisada.emendas.json) preservam a velocidade da gravação. Os demais capítulos aguardam a aprovação da nova prévia pelo Jorge.
 
 [Critérios de produção](PRODUCAO.md) · [Legendas em português](orbis_oceano_do_sul_previa_pt-BR.srt) · [Tempos de palavras e cenas](tempo.json) · [Motor 3D e montagem](motor/README.md)
 
