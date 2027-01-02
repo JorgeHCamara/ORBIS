@@ -18,13 +18,13 @@ No sul da Austrália, tem uma praia onde às vezes aparecem cangurus na areia.
 
 Pelo mapa australiano, basta molhar o pé ali pra entrar no Oceano do Sul.
 
-Agora troque pro mapa internacional, com os limites que a organização responsável pelo livro adota hoje.
+Agora troque pro mapa internacional, o da organização que cuida desse livro.
 
 Da mesma praia até o Oceano do Sul são quase dois mil e novecentos quilômetros.
 
 ## Dois alfinetes no mesmo lugar
 
-Pra achar esse limite, abra um mapa retangular que mostre o mundo inteiro até o Polo Sul.
+Imagine um mapa retangular que mostre o mundo inteiro até o Polo Sul.
 
 Espete um alfinete no canto de baixo à esquerda e outro no meio da borda de baixo.
 
@@ -38,7 +38,7 @@ O limite do Oceano do Sul fica a sessenta graus ao sul do Equador.
 
 No mapa retangular, essa linha parece tão comprida quanto o Equador.
 
-Num globo em forma de bola, uma volta pelo Equador equivale a duas pelo círculo de sessenta graus sul.
+Mas, num globo, uma volta pelo Equador é tão comprida quanto duas voltas nesse círculo.
 
 Um navio pode seguir esse círculo sempre pra leste e dar a volta no mundo sem esbarrar num continente.
 
@@ -48,15 +48,15 @@ No Canadá, por exemplo, a linha passa por terra firme.
 
 ## Do Brasil à Antártida sem sair do Atlântico
 
-E no sul, sem terra no caminho, onde termina o Atlântico?
+Em mil novecentos e cinquenta e três, era difícil decidir onde o Oceano do Sul começava.
 
 Existe uma faixa onde a água gelada da Antártida encontra a água mais quente que vem do norte.
 
 Vamos chamar essa faixa de borda da água gelada.
 
-Era difícil marcar esse limite no mapa porque a borda muda de lugar com as estações.
+Essa borda muda de lugar com as estações, e por isso não servia como limite fixo no mapa.
 
-Em mil novecentos e cinquenta e três, o livro dividiu o mar em volta da Antártida entre três oceanos.
+Então, os autores do livro dividiram o mar em volta da Antártida entre três oceanos.
 
 Uma linha ia do cabo Horn, na ponta da América do Sul, até a Antártida.
 
@@ -76,7 +76,7 @@ Os dois países discordavam sobre o nome desse mar.
 
 A disputa travou a publicação do livro inteiro.
 
-Em dois mil e vinte e três, a organização responsável pelo livro mudou só os limites em volta da Antártida.
+Em dois mil e vinte e três, a organização que cuida do livro mudou só os limites em volta da Antártida.
 
 O Oceano do Sul voltou ao mapa internacional sem uma edição nova.
 
@@ -88,7 +88,7 @@ A sessenta graus sul, o navio sai do Atlântico e entra no Oceano do Sul.
 
 Por que um veleiro na ponta da América do Sul virou em direção à África pra chegar ao Taiti?
 
-Em mil setecentos e oitenta e oito, o plano do Bounty era entrar no Pacífico pelo cabo Horn.
+Em mil setecentos e oitenta e oito, um veleiro chamado Bounty tentou contornar o cabo Horn.
 
 Pra chegar ao Taiti por ali, o veleiro precisava seguir pra oeste.
 
@@ -102,15 +102,13 @@ Os marinheiros apelidaram essa faixa do sul de quarenta rugidores.
 
 Mais ao sul vêm os cinquenta furiosos e os sessenta uivantes.
 
-O Bounty chegou até os sessenta uivantes.
+O Bounty chegou até os sessenta uivantes, onde hoje fica o Oceano do Sul.
 
-Pelo mapa de hoje, já estava dentro do Oceano do Sul.
-
-Quando o Bounty voltou aos cinquenta furiosos, o vento e as ondas empurraram o veleiro pra leste.
+Mesmo assim, o vento e as ondas empurraram o Bounty de volta pra leste.
 
 Em doze dias, o veleiro recuou quase quatrocentos quilômetros.
 
-A tripulação chegou a bombear água pra fora do navio de hora em hora.
+As ondas entravam no navio, e a tripulação tinha que bombear água pra fora de hora em hora.
 
 Depois de um mês tentando contornar o cabo Horn, o capitão desistiu dessa rota.
 
@@ -156,10 +154,6 @@ Essas áreas do continente parecem fatias de pizza que vão se estreitando na di
 
 Do lado do Pacífico, sobra um pedaço do continente que nenhum país diz ser seu.
 
-No mar, perto desse trecho da costa, fica a ilha Pedro Primeiro, quase toda coberta de gelo.
-
-A Noruega diz que essa ilha é dela.
-
 Um acordo entre vários países congelou as disputas por terra na Antártida.
 
 Nenhum deles precisou abrir mão do que já dizia ser seu.
@@ -168,9 +162,7 @@ Enquanto o acordo valer, nenhum país pode reivindicar uma fatia nova nem amplia
 
 ## O alfinete que sai do lugar
 
-Pelo mapa internacional, o Oceano do Sul banha várias ilhas, mas só um continente, a Antártida.
-
-O Polo Sul fica nesse continente.
+O Polo Sul fica em terra firme, no meio da Antártida.
 
 Já o Polo Norte fica no meio de um oceano.
 
@@ -194,19 +186,15 @@ E no mar, dá pra marcar o começo do Oceano do Sul com um termômetro?
 
 Em dois mil e onze, um navio de pesquisa saiu do Chile rumo à Antártida.
 
-Na passagem de Drake, o navio cruzou uma faixa de setenta e quatro quilômetros de norte a sul.
+Na passagem de Drake, a água da superfície esfriou de repente.
 
-Nesse trecho, a temperatura da água na superfície caiu de cerca de cinco graus pra dois e meio.
+Em apenas setenta e quatro quilômetros, a temperatura caiu de cerca de cinco graus pra dois e meio.
 
-Na volta, a temperatura subiu três graus no mesmo trecho.
+O navio tinha cruzado a borda da água gelada.
 
-Era a borda da água gelada.
+Mas, no mapa, o Oceano do Sul começa no círculo dos sessenta graus.
 
-Na ida, o navio já tinha cruzado a faixa inteira.
-
-Mas, pelo mapa, ainda faltavam quase cento e cinquenta quilômetros pra entrar no Oceano do Sul.
-
-O dobro da largura da faixa.
+Por isso, ainda faltavam quase cento e cinquenta quilômetros pra entrar nesse oceano.
 
 ## A ilha do lado frio
 
@@ -230,10 +218,12 @@ Na Geórgia do Sul, ele é o principal alimento dos lobos-marinhos.
 
 Certas espécies de krill são comuns de um lado da borda e raras do outro.
 
-Pelas espécies que vinham na rede, os cientistas conseguiam saber de que lado da borda o navio estava.
+Em navios de pesquisa, cientistas puxavam krill com redes e, pelo tipo encontrado, sabiam de que lado da borda estavam.
 
-O Oceano do Sul voltou ao mapa.
+Em mil novecentos e cinquenta e três, os mapas apagaram o Oceano do Sul.
 
-Mas se o mapa fosse seu, onde você marcaria o começo dele?
+Hoje, o nome voltou, mas ainda dá pra desenhar o começo dele de dois jeitos.
+
+E se o mapa fosse seu, onde você marcaria o começo dele?
 
 No círculo a sessenta graus ao sul do Equador ou na borda da água gelada?

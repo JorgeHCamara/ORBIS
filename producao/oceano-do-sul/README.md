@@ -11,16 +11,17 @@ A capa repete a vista do globo pelo Polo Sul em 1937 e em 1953. A água ocupa o 
 
 A pergunta que guia o roteiro é como marcar o fim de um oceano em volta de um continente sem outra costa à frente. A abertura compara duas edições da publicação sobre limites dos oceanos. O fim contrapõe o círculo de 60° sul à mudança da água e à distribuição do krill.
 
-## Quinta versão
+## Quinta versão revisada
 
 [Roteiro completo](roteiro.md) · [Fontes, mapas e cálculos](fontes.md) · [Decisões de revisão](revisao.md)
 
-O texto tem 1.471 palavras de narração. A 159,56 palavras por minuto, a estimativa é de 9min13s. O Bounty entra em 3min17s. O círculo de sessenta graus reaparece na rota do veleiro e na comparação entre a temperatura da água e o limite do mapa.
+O [texto enviado pelo ORBIS Bot](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8294530164) tem 1.426 palavras de narração. A 159,56 palavras por minuto, a estimativa é de 8min56s. O primeiro capítulo termina na comparação de quase 2.900 km, por volta de 52 segundos.
 
-## Próximas decisões
+## Prévia e aprovações
 
-1. ORBIS Bot revisa o texto e leva a versão ao Jorge. Qualquer gravação aguarda a aprovação do Jorge.
-2. Depois da aprovação do roteiro, preparar uma prévia curta. A proposta combina globo 3D nas viagens e mapas planos nas cenas com muitos nomes.
-3. A produção completa aguarda a aprovação da prévia pelo Jorge.
+1. O ORBIS Bot comunicou a aprovação do roteiro. A gravação paga aguarda confirmação direta do Jorge.
+2. Antes de animar, concluir o motor reutilizável de cenas e a biblioteca de objetos. Usar 3D por padrão e mapas planos quando houver muitos nomes.
+3. A primeira entrega é uma prévia curta. Preservar a velocidade e as pausas da narração. Adaptar a animação à voz e encerrar a prévia numa pausa natural.
+4. A produção completa aguarda a aprovação da prévia pelo Jorge.
 
 Discussão no [PR de produção](https://github.com/JorgeHCamara/ORBIS/pull/6). O [estudo técnico do Amapá](https://github.com/JorgeHCamara/ORBIS/pull/5) permanece separado.
