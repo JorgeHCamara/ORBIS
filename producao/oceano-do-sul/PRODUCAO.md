@@ -23,6 +23,12 @@ Antes de postar cada prévia, avance quadro a quadro e confira a direção de to
 
 Nos animais, acompanhe cada pata na impulsão, no voo e na chegada. Enquanto sustenta o peso, a pata deve permanecer no mesmo ponto do chão. A sombra de contato se desfaz no salto e volta na aterrissagem. Se o corpo parecer andar de costas ou flutuar, corrija a trajetória ou mantenha o animal em posição de descanso. Repita a checagem na cópia que vai para o PR.
 
+## Pedido de inscrição no capítulo 3
+
+Siga a [regra do canal](../../REGRAS.md). Depois de “sem sair do Atlântico”, grave as duas frases do pedido no mesmo trecho, com a mesma voz e o mesmo ritmo. Inclua ambas nas legendas e na conferência integral com `--completo`. Confira especialmente “do Rio”, “do Atlântico” e “no ORBIS”.
+
+Mantenha visíveis a rota e os nomes do mapa de 1953. Quando o narrador disser “se inscreve no ORBIS”, faça aparecer um botão discreto “Inscreva-se” em creme sobre carmim na margem azul-marinho, fora do mapa e da área das legendas. Retire o botão ao fim de “uma história”, antes da pausa de leitura. Confira o enquadramento na versão para celular.
+
 ## Fim de cada capítulo
 
 Quando a última legenda sair, mantenha o quadro final legível por 1,5 a 2 segundos antes da transição. Desconte o tempo de escurecimento. Na abertura, mantenha o ponto de Lucky Bay, a régua, o paralelo de 60° S e a distância de quase 2.900 km no mesmo lugar durante a pausa.

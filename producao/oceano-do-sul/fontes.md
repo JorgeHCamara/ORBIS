@@ -1,21 +1,21 @@
 # Fontes e indicações para os mapas
 
-[Quinta versão revisada](roteiro.md) · [Ajustes após a escuta](revisao.md)
+[Roteiro com pedido de inscrição](roteiro.md) · [Ajustes após a escuta](revisao.md)
 
-**1.426 palavras faladas · 8min56s** a 159,56 palavras por minuto. A contagem exclui os títulos e separa palavras por espaços. “Lobos-marinhos” conta como uma palavra. A duração da voz gravada determinará os tempos definitivos.
+**1.454 palavras faladas · 9min07s** a 159,56 palavras por minuto. A contagem exclui os títulos e separa palavras por espaços. “Lobos-marinhos” conta como uma palavra. A duração da voz gravada determinará os tempos definitivos.
 
 | Início previsto | Capítulo | Palavras |
 | --- | --- | ---: |
 | 0:00 | A praia dos cangurus | 139 |
 | 0:52 | Dois alfinetes no mesmo lugar | 138 |
-| 1:44 | Do Brasil à Antártida sem sair do Atlântico | 131 |
-| 2:33 | As duas páginas que faltavam | 109 |
-| 3:14 | O caminho mais longo pro Taiti | 220 |
-| 4:37 | Onde a corrente se aperta | 116 |
-| 5:21 | Três países, uma ilha e uma estação brasileira | 130 |
-| 6:10 | O alfinete que sai do lugar | 118 |
-| 6:54 | A água fria chega antes | 94 |
-| 7:29 | A ilha do lado frio | 231 |
+| 1:44 | Do Brasil à Antártida sem sair do Atlântico | 159 |
+| 2:44 | As duas páginas que faltavam | 109 |
+| 3:25 | O caminho mais longo pro Taiti | 220 |
+| 4:48 | Onde a corrente se aperta | 116 |
+| 5:31 | Três países, uma ilha e uma estação brasileira | 130 |
+| 6:20 | O alfinete que sai do lugar | 118 |
+| 7:05 | A água fria chega antes | 94 |
+| 7:40 | A ilha do lado frio | 231 |
 
 Usar o motor de cenas e a biblioteca de objetos em 3D. Quando houver muitos nomes simultâneos, apresentar um mapa plano. Identificar o círculo fixo em carmim e a borda da água gelada como uma faixa azul.
 
@@ -40,6 +40,7 @@ Usar o motor de cenas e a biblioteca de objetos em 3D. Quando houver muitos nome
 - A passagem pelo cabo Horn fica visível no mapa antes da divisão. O Atlântico de 1953 se estende da costa brasileira à Antártida. O percurso ilustrativo parte do litoral do Rio de Janeiro e segue para o sul pelo setor atlântico.
 - [Nota da terceira edição, página impressa 4, página 6 do PDF](https://iho.int/uploads/user/pubs/standards/s-23/S-23_Ed3_1953_EN.pdf#page=6) e [transcrição oficial da nota](https://legacy.iho.int/mtg_docs/circular_letters/english/1999/Cl26_e.pdf#page=1). A maioria dos pareceres recebidos questionava a classificação. A nota cita o deslocamento sazonal do limite norte e a autonomia dos serviços nacionais. A explicação física da mudança de temperatura está nos capítulos 9 e 10. Evitar desenhar uma única frente medida em 1953.
 - A “borda da água gelada” é o nome informal, explicado uma vez, para a faixa de encontro das águas indicada pela Frente Polar. A [descrição do Programa Antártico Australiano](https://www.antarctica.gov.au/magazine/issue-4-spring-2002/feature2/the-southern-oceans-global-reach/) distingue várias frentes. Desenhar uma faixa azul, sem confundi-la com a borda do gelo marinho. O deslocamento dessa faixa ajuda a explicar a dificuldade de fixar o limite. A nota de 1953 cita também as opiniões nacionais.
+- [Pedido de inscrição](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8297846066). Depois da viagem do Rio à Antártida, mantenha na tela a divisão de 1953. A rota continua dentro do Atlântico durante as duas frases. A chamada começa por volta de 2:33 e termina perto de 2:44, com os tempos definitivos definidos pela voz.
 
 ## 4. As duas páginas que faltavam
 

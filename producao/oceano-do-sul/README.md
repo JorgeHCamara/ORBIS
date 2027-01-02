@@ -11,11 +11,11 @@ A capa repete a vista do globo pelo Polo Sul em 1937 e em 1953. A água ocupa o 
 
 A pergunta que guia o roteiro é como marcar o fim de um oceano em volta de um continente sem outra costa à frente. A abertura compara duas edições da publicação sobre limites dos oceanos. O fim contrapõe o círculo de 60° sul à mudança da água e à distribuição do krill.
 
-## Quinta versão revisada
+## Roteiro com pedido de inscrição
 
 [Roteiro completo](roteiro.md) · [Fontes, mapas e cálculos](fontes.md) · [Decisões de revisão](revisao.md)
 
-O [texto enviado pelo ORBIS Bot](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8294530164) tem 1.426 palavras de narração. A 159,56 palavras por minuto, a estimativa é de 8min56s.
+O [pedido de inscrição](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8297846066) acrescenta duas frases ao fim do terceiro capítulo. O texto passa a ter **1.454 palavras**. A 159,56 palavras por minuto, a estimativa é de **9min07s**. As 139 palavras da abertura continuam iguais. Restam 1.315 para gravar após a confirmação do Jorge. A [regra do canal](../../REGRAS.md) mantém a pergunta final para os comentários.
 
 ## Prévia · A praia dos cangurus
 

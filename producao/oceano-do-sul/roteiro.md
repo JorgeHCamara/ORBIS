@@ -66,6 +66,10 @@ Entre a África e a Tasmânia, o Índico ia até a Antártida.
 
 Dava pra embarcar no Rio de Janeiro e chegar à Antártida sem sair do Atlântico.
 
+Se você não sabia que dava pra ir do Rio à Antártida sem sair do Atlântico, se inscreve no ORBIS.
+
+Toda semana tem um mapa escondendo uma história.
+
 ## As duas páginas que faltavam
 
 Em dois mil e dois, os autores prepararam uma nova edição com o Oceano do Sul de volta.
