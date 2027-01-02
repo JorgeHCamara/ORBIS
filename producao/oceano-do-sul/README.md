@@ -25,6 +25,8 @@ A cópia do PR tem 960 × 540 pixels. As cópias locais em 1080p e 720p têm a m
 
 A [revisão de Lucky Bay](https://github.com/JorgeHCamara/ORBIS/pull/6#issuecomment-8295455422) fixa a câmera na praia. O adulto mantém as patas no mesmo ponto da areia. O filhote salta para a direita de 0:31,90 a 0:32,40 e pousa na direção do focinho. Veja [20 quadros consecutivos do salto](previa/salto.jpg), com o mesmo recorte do início ao fim.
 
+Na [sequência de 0:31,50 a 0:33,00](previa/apoio.jpg), as duas marcas vermelhas indicam o ponto de saída e o de chegada da pata mais próxima da câmera. Os 46 quadros vêm do MP4 de revisão. No quadro 957, a ponta da pata está sobre a primeira marca. No quadro 972, ela alcança a segunda e permanece ali enquanto o filhote flexiona as pernas.
+
 O mapa final permanece imóvel por 1,77 s depois da última legenda e antes do escurecimento. A tomada original de **45,82 s** continua inteira, com 0,42 s antes e 2,46 s depois da gravação. A nova leitura de “mas até hoje tem praia que muda de oceano quando você troca de mapa” aguarda autorização do Jorge. Os demais capítulos aguardam a aprovação da prévia.
 
 [Critérios de produção](PRODUCAO.md) · [Legendas em português](orbis_oceano_do_sul_previa_pt-BR.srt) · [Tempos de palavras e cenas](tempo.json) · [Motor 3D e montagem](motor/README.md)
