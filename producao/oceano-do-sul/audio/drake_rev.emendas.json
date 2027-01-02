@@ -1,0 +1,27 @@
+{
+  "original": "a0574ffc4368908fcc2e27b3cb64dd35c07f22005bee1dac94cdc3757bf5d202",
+  "replacement": "cb271881a1e7a62f0832851acd220bdfdd4cb3af2db7c3abc29b08d887fc5755",
+  "voice": "voice_3h1dmgpmtylt",
+  "model": "gemini-3.8-flash-tts",
+  "text": "Os mesmos ventos que empurraram o Bounty também movem uma corrente de água que dá a volta na Antártida.\n\nA África fica a milhares de quilômetros da Antártida.\n\nA América do Sul chega bem mais perto.\n\nE da Antártida sai uma península comprida que aponta de volta pra América do Sul.\n\nEntre as duas pontas fica a passagem de Drake.\n\nCom cerca de oitocentos quilômetros de largura, é o trecho mais estreito da volta.\n\nA corrente inteira tem que passar por ali.\n\nImagine toda a água que os rios do mundo despejam juntos no mar em um segundo.\n\nNo mesmo tempo, a corrente leva pela passagem de Drake mais de cem vezes esse volume, em média.",
+  "splices": [
+    {
+      "sentence": 2,
+      "text": "A África fica a milhares de quilômetros da Antártida.",
+      "old": [
+        160560,
+        248160
+      ],
+      "source": [
+        213840,
+        295680
+      ],
+      "gain_db": 0.95,
+      "samples": 81840,
+      "wpm": 158.36,
+      "original_speed": true
+    }
+  ],
+  "transition": 432,
+  "sha256": "a2c1b818d6ff5ed7472d108cfb54a34e49fda41642f71dc2da5b0e743ee366ed"
+}

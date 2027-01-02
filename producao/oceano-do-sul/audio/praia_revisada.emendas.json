@@ -1,0 +1,42 @@
+{
+  "sha256": "432b62aaa853d10e3c924419482115e1933070f31c119e0f446d69a4716fc6f8",
+  "original_sha256": "de7232c8ea81749aa2a81ebba2492e3ea079c16dc86294974888186fe32248dd",
+  "retakes_sha256": "6e647a85951080f7dcdba0933a61b540928c35bdc0edbd069d0e814f7e7dc913",
+  "rate": 24000,
+  "samples": 1123055,
+  "original_ranges": [
+    [
+      562818,
+      667706
+    ],
+    [
+      987319,
+      1099680
+    ]
+  ],
+  "new_ranges": [
+    [
+      562818,
+      675714
+    ],
+    [
+      995327,
+      1123055
+    ]
+  ],
+  "overlap_samples": 432,
+  "gain_db": [
+    -1.5,
+    0.0
+  ],
+  "original_speed": true,
+  "original_remainder_wpm": 179.5,
+  "replacement_wpm": [
+    178.57,
+    169.11
+  ],
+  "difference_percent": [
+    -0.52,
+    -5.79
+  ]
+}

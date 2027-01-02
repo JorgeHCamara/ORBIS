@@ -1,0 +1,43 @@
+{
+  "original": "a350903aeb00410b44f9ebaeffe20fcd835d4f0c2342f93ec19822b6492fa17f",
+  "replacement": "cb271881a1e7a62f0832851acd220bdfdd4cb3af2db7c3abc29b08d887fc5755",
+  "voice": "voice_3h1dmgpmtylt",
+  "model": "gemini-3.8-flash-tts",
+  "text": "E no mar, dá pra marcar o começo do Oceano do Sul com um termômetro?\n\nEm dois mil e onze, um navio de pesquisa saiu do Chile rumo à Antártida.\n\nNa passagem de Drake, a água da superfície esfriou de repente.\n\nEm apenas setenta e quatro quilômetros, a temperatura caiu de cerca de cinco graus pra dois e meio.\n\nO navio tinha cruzado a borda da água gelada.\n\nMas, no mapa, o Oceano do Sul começa no círculo dos sessenta graus.\n\nPor isso, ainda faltavam quase cento e cinquenta quilômetros pra entrar nesse oceano.",
+  "splices": [
+    {
+      "sentence": 3,
+      "text": "Na passagem de Drake, a água da superfície esfriou de repente.",
+      "old": [
+        219840,
+        315840
+      ],
+      "source": [
+        448800,
+        545040
+      ],
+      "gain_db": 0.33,
+      "samples": 96240,
+      "wpm": 164.59,
+      "original_speed": true
+    },
+    {
+      "sentence": 5,
+      "text": "O navio tinha cruzado a borda da água gelada.",
+      "old": [
+        459840,
+        535680
+      ],
+      "source": [
+        552480,
+        618000
+      ],
+      "gain_db": -0.22,
+      "samples": 72240,
+      "wpm": 179.4,
+      "original_speed": true
+    }
+  ],
+  "transition": 432,
+  "sha256": "610a6f256b5fa66cad7607c4997897e38c4f895cbd61ac5dc79bf0f5d81ca74f"
+}

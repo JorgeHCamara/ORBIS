@@ -1,0 +1,923 @@
+1
+00:00:00,360 --> 00:00:02,320
+Em mil novecentos e trinta e sete,
+
+2
+00:00:02,480 --> 00:00:04,400
+um livro mostrava onde começava
+
+3
+00:00:04,400 --> 00:00:06,440
+e terminava cada oceano.
+
+4
+00:00:06,500 --> 00:00:08,520
+Quem fazia mapas e guias de navegação
+
+5
+00:00:08,520 --> 00:00:09,980
+consultava o livro pra saber
+
+6
+00:00:09,980 --> 00:00:11,880
+o nome de cada trecho do mar.
+
+7
+00:00:12,180 --> 00:00:13,720
+Nele, o Oceano do Sul
+
+8
+00:00:13,720 --> 00:00:15,460
+dava a volta na Antártida.
+
+9
+00:00:15,880 --> 00:00:18,080
+Na edição de mil novecentos e cinquenta e três,
+
+10
+00:00:18,460 --> 00:00:20,740
+esse nome sumiu da lista de oceanos.
+
+11
+00:00:20,880 --> 00:00:22,520
+A água continuou no mesmo lugar.
+
+12
+00:00:22,680 --> 00:00:25,180
+O nome voltou, mas até hoje
+
+13
+00:00:25,180 --> 00:00:26,920
+tem praia que muda de oceano
+
+14
+00:00:26,920 --> 00:00:28,280
+quando você troca de mapa.
+
+15
+00:00:28,800 --> 00:00:29,840
+No sul da Austrália,
+
+16
+00:00:29,840 --> 00:00:31,300
+tem uma praia onde às vezes
+
+17
+00:00:31,300 --> 00:00:32,900
+aparecem cangurus na areia.
+
+18
+00:00:33,400 --> 00:00:34,620
+Pelo mapa australiano,
+
+19
+00:00:34,740 --> 00:00:35,680
+basta molhar o pé ali
+
+20
+00:00:35,680 --> 00:00:37,180
+pra entrar no Oceano do Sul.
+
+21
+00:00:37,500 --> 00:00:39,520
+Agora troque pro mapa internacional,
+
+22
+00:00:39,700 --> 00:00:41,680
+o da organização que cuida desse livro.
+
+23
+00:00:42,120 --> 00:00:44,600
+Da mesma praia até o Oceano do Sul
+
+24
+00:00:44,680 --> 00:00:47,414
+são quase dois mil e novecentos quilômetros.
+
+25
+00:00:50,060 --> 00:00:52,360
+Imagine um mapa retangular que mostre
+
+26
+00:00:52,360 --> 00:00:54,640
+o mundo inteiro até o Polo Sul.
+
+27
+00:00:54,780 --> 00:00:56,560
+Espete um alfinete no canto de baixo
+
+28
+00:00:56,560 --> 00:00:59,500
+à esquerda e outro no meio da borda de baixo.
+
+29
+00:00:59,960 --> 00:01:01,360
+Na Terra, que distância
+
+30
+00:01:01,360 --> 00:01:02,680
+separa os dois alfinetes?
+
+31
+00:01:03,440 --> 00:01:04,080
+Zero.
+
+32
+00:01:04,740 --> 00:01:07,640
+Nesse mapa, o Polo Sul, que é um ponto só,
+
+33
+00:01:07,640 --> 00:01:10,020
+fica esticado pela borda de baixo inteira.
+
+34
+00:01:10,300 --> 00:01:12,280
+O limite do Oceano do Sul fica
+
+35
+00:01:12,280 --> 00:01:14,460
+a sessenta graus ao sul do Equador.
+
+36
+00:01:14,860 --> 00:01:16,340
+No mapa retangular, essa linha
+
+37
+00:01:16,340 --> 00:01:18,640
+parece tão comprida quanto o Equador.
+
+38
+00:01:19,060 --> 00:01:21,740
+Mas, num globo, uma volta pelo Equador é tão
+
+39
+00:01:21,740 --> 00:01:24,110
+comprida quanto duas voltas nesse círculo.
+
+40
+00:01:24,110 --> 00:01:26,690
+Um navio pode seguir esse círculo sempre
+
+41
+00:01:26,690 --> 00:01:28,950
+pra leste e dar a volta no mundo
+
+42
+00:01:28,950 --> 00:01:30,610
+sem esbarrar num continente.
+
+43
+00:01:30,700 --> 00:01:32,860
+A sessenta graus ao norte do Equador,
+
+44
+00:01:32,920 --> 00:01:34,640
+o navio não completaria a volta.
+
+45
+00:01:34,850 --> 00:01:36,710
+No Canadá, por exemplo,
+
+46
+00:01:36,710 --> 00:01:38,180
+a linha passa por terra firme.
+
+47
+00:01:40,827 --> 00:01:42,467
+Em mil novecentos e cinquenta e três,
+
+48
+00:01:42,827 --> 00:01:44,687
+era difícil decidir onde
+
+49
+00:01:44,687 --> 00:01:46,807
+o Oceano do Sul começava.
+
+50
+00:01:46,807 --> 00:01:49,067
+Existe uma faixa onde a água gelada
+
+51
+00:01:49,067 --> 00:01:50,787
+da Antártida encontra a água
+
+52
+00:01:50,787 --> 00:01:52,347
+mais quente que vem do norte.
+
+53
+00:01:52,767 --> 00:01:53,747
+Vamos chamar essa faixa
+
+54
+00:01:53,747 --> 00:01:55,707
+de borda da água gelada.
+
+55
+00:01:56,347 --> 00:01:58,547
+Essa borda muda de lugar com as estações,
+
+56
+00:01:58,827 --> 00:02:01,707
+e por isso não servia como limite fixo no mapa.
+
+57
+00:02:01,887 --> 00:02:04,747
+Então, os autores do livro dividiram o mar
+
+58
+00:02:04,747 --> 00:02:08,027
+em volta da Antártida entre três oceanos.
+
+59
+00:02:08,027 --> 00:02:09,527
+Uma linha ia do cabo Horn,
+
+60
+00:02:09,527 --> 00:02:12,767
+na ponta da América do Sul, até a Antártida.
+
+61
+00:02:12,767 --> 00:02:14,687
+Outras duas linhas saíam do sul
+
+62
+00:02:14,687 --> 00:02:17,647
+da África e da Tasmânia, na Austrália.
+
+63
+00:02:17,647 --> 00:02:19,307
+Entre a África e a Tasmânia,
+
+64
+00:02:19,307 --> 00:02:21,227
+o Índico ia até a Antártida.
+
+65
+00:02:21,747 --> 00:02:23,467
+Dava pra embarcar no Rio de Janeiro
+
+66
+00:02:23,467 --> 00:02:26,067
+e chegar à Antártida sem sair do Atlântico.
+
+67
+00:02:26,752 --> 00:02:28,487
+Se você não sabia que dava pra ir do Rio
+
+68
+00:02:28,487 --> 00:02:30,507
+à Antártida sem sair do Atlântico,
+
+69
+00:02:30,507 --> 00:02:31,887
+se inscreve no ORBIS.
+
+70
+00:02:31,927 --> 00:02:33,167
+Toda semana tem um mapa
+
+71
+00:02:33,167 --> 00:02:34,477
+escondendo uma história.
+
+72
+00:02:37,127 --> 00:02:39,487
+Em dois mil e dois, os autores prepararam
+
+73
+00:02:39,487 --> 00:02:42,347
+uma nova edição com o Oceano do Sul de volta.
+
+74
+00:02:42,847 --> 00:02:45,127
+Mas faltavam duas páginas sobre o mar
+
+75
+00:02:45,127 --> 00:02:47,327
+entre o Japão e a Coreia do Sul.
+
+76
+00:02:47,747 --> 00:02:49,347
+Os dois países discordavam
+
+77
+00:02:49,347 --> 00:02:50,567
+sobre o nome desse mar.
+
+78
+00:02:51,087 --> 00:02:53,707
+A disputa travou a publicação do livro inteiro.
+
+79
+00:02:54,447 --> 00:02:55,527
+Em dois mil e vinte e três,
+
+80
+00:02:55,807 --> 00:02:58,027
+a organização que cuida do livro mudou só
+
+81
+00:02:58,027 --> 00:02:59,867
+os limites em volta da Antártida.
+
+82
+00:03:00,097 --> 00:03:02,217
+O Oceano do Sul voltou ao mapa
+
+83
+00:03:02,217 --> 00:03:04,517
+internacional sem uma edição nova.
+
+84
+00:03:05,417 --> 00:03:07,031
+Hoje, a mesma viagem do Rio
+
+85
+00:03:07,031 --> 00:03:09,957
+à Antártida atravessa dois oceanos.
+
+86
+00:03:10,037 --> 00:03:12,077
+A sessenta graus sul, o navio sai
+
+87
+00:03:12,077 --> 00:03:14,347
+do Atlântico e entra no Oceano do Sul.
+
+88
+00:03:16,993 --> 00:03:18,653
+Por que um veleiro na ponta
+
+89
+00:03:18,653 --> 00:03:20,373
+da América do Sul virou em direção
+
+90
+00:03:20,373 --> 00:03:22,533
+à África pra chegar ao Taiti?
+
+91
+00:03:22,973 --> 00:03:24,713
+Em mil setecentos e oitenta e oito,
+
+92
+00:03:24,893 --> 00:03:26,233
+um veleiro chamado Bounty
+
+93
+00:03:26,233 --> 00:03:28,173
+tentou contornar o cabo Horn.
+
+94
+00:03:28,693 --> 00:03:30,253
+Pra chegar ao Taiti por ali,
+
+95
+00:03:30,333 --> 00:03:32,273
+o veleiro precisava seguir pra oeste.
+
+96
+00:03:32,673 --> 00:03:34,253
+Só que perto do cabo
+
+97
+00:03:34,253 --> 00:03:36,113
+o vento costuma soprar pra leste.
+
+98
+00:03:36,533 --> 00:03:38,273
+No sul, tem menos terra
+
+99
+00:03:38,273 --> 00:03:39,873
+pra frear o vento do que no norte.
+
+100
+00:03:40,333 --> 00:03:41,785
+Por isso, os ventos dos quarenta
+
+101
+00:03:41,785 --> 00:03:43,613
+graus sul costumam ser mais fortes
+
+102
+00:03:43,613 --> 00:03:45,173
+que os dos quarenta graus norte.
+
+103
+00:03:45,733 --> 00:03:47,553
+Os marinheiros apelidaram essa faixa
+
+104
+00:03:47,553 --> 00:03:49,513
+do sul de quarenta rugidores.
+
+105
+00:03:49,893 --> 00:03:52,353
+Mais ao sul vêm os cinquenta furiosos
+
+106
+00:03:52,353 --> 00:03:54,013
+e os sessenta uivantes.
+
+107
+00:03:54,593 --> 00:03:57,273
+O Bounty chegou até os sessenta uivantes,
+
+108
+00:03:57,313 --> 00:03:59,313
+onde hoje fica o Oceano do Sul.
+
+109
+00:03:59,813 --> 00:04:02,513
+Mesmo assim, o vento e as ondas empurraram
+
+110
+00:04:02,513 --> 00:04:04,133
+o Bounty de volta pra leste.
+
+111
+00:04:04,533 --> 00:04:06,333
+Em doze dias, o veleiro recuou
+
+112
+00:04:06,333 --> 00:04:08,153
+quase quatrocentos quilômetros.
+
+113
+00:04:08,933 --> 00:04:10,593
+As ondas entravam no navio,
+
+114
+00:04:10,593 --> 00:04:12,513
+e a tripulação tinha que bombear água
+
+115
+00:04:12,513 --> 00:04:14,513
+pra fora de hora em hora.
+
+116
+00:04:14,793 --> 00:04:16,573
+Depois de um mês tentando contornar
+
+117
+00:04:16,573 --> 00:04:19,273
+o cabo Horn, o capitão desistiu dessa rota.
+
+118
+00:04:19,703 --> 00:04:22,383
+Virou o navio pra leste, a favor do vento,
+
+119
+00:04:22,383 --> 00:04:25,003
+e atravessou o Atlântico rumo à África.
+
+120
+00:04:25,423 --> 00:04:27,463
+O Bounty contornou o sul da África,
+
+121
+00:04:27,623 --> 00:04:30,883
+cruzou o Índico e passou pelo sul da Austrália.
+
+122
+00:04:30,903 --> 00:04:32,263
+Assim, chegou ao Taiti
+
+123
+00:04:32,263 --> 00:04:33,663
+pelo outro lado do Pacífico.
+
+124
+00:04:36,293 --> 00:04:38,133
+Os mesmos ventos que empurraram
+
+125
+00:04:38,133 --> 00:04:40,433
+o Bounty também movem uma corrente
+
+126
+00:04:40,433 --> 00:04:43,293
+de água que dá a volta na Antártida.
+
+127
+00:04:43,373 --> 00:04:45,093
+A África fica a milhares
+
+128
+00:04:45,093 --> 00:04:46,613
+de quilômetros da Antártida.
+
+129
+00:04:46,693 --> 00:04:48,773
+A América do Sul chega bem mais perto.
+
+130
+00:04:49,293 --> 00:04:51,793
+E da Antártida sai uma península comprida
+
+131
+00:04:51,793 --> 00:04:54,533
+que aponta de volta pra América do Sul.
+
+132
+00:04:54,713 --> 00:04:57,473
+Entre as duas pontas fica a passagem de Drake.
+
+133
+00:04:57,793 --> 00:05:00,593
+Com cerca de oitocentos quilômetros de largura,
+
+134
+00:05:00,593 --> 00:05:02,453
+é o trecho mais estreito da volta.
+
+135
+00:05:03,173 --> 00:05:05,393
+A corrente inteira tem que passar por ali.
+
+136
+00:05:05,973 --> 00:05:07,873
+Imagine toda a água que os rios
+
+137
+00:05:07,873 --> 00:05:10,853
+do mundo despejam juntos no mar em um segundo.
+
+138
+00:05:11,553 --> 00:05:13,433
+No mesmo tempo, a corrente leva
+
+139
+00:05:13,433 --> 00:05:15,613
+pela passagem de Drake mais de cem
+
+140
+00:05:15,613 --> 00:05:17,363
+vezes esse volume, em média.
+
+141
+00:05:19,993 --> 00:05:22,053
+Do sul do Chile, navios da Marinha
+
+142
+00:05:22,053 --> 00:05:23,973
+do Brasil atravessam essa corrente
+
+143
+00:05:23,973 --> 00:05:25,913
+até a ilha Rei George.
+
+144
+00:05:26,253 --> 00:05:29,033
+Argentina, Chile e Reino Unido dizem
+
+145
+00:05:29,033 --> 00:05:30,873
+que essa mesma ilha é deles.
+
+146
+00:05:31,513 --> 00:05:32,993
+O Brasil mantém ali a estação
+
+147
+00:05:32,993 --> 00:05:34,773
+de pesquisa Comandante Ferraz.
+
+148
+00:05:35,473 --> 00:05:37,893
+Mas o Brasil não reivindica a ilha
+
+149
+00:05:37,893 --> 00:05:39,973
+nem qualquer outra parte da Antártida.
+
+150
+00:05:40,553 --> 00:05:41,993
+Ao todo, sete países
+
+151
+00:05:41,993 --> 00:05:43,713
+reivindicam terras na Antártida.
+
+152
+00:05:44,193 --> 00:05:46,713
+Essas áreas do continente parecem fatias
+
+153
+00:05:46,713 --> 00:05:48,493
+de pizza que vão se estreitando
+
+154
+00:05:48,493 --> 00:05:49,833
+na direção do Polo Sul.
+
+155
+00:05:50,553 --> 00:05:52,493
+Do lado do Pacífico, sobra um pedaço
+
+156
+00:05:52,493 --> 00:05:54,693
+do continente que nenhum país diz ser seu.
+
+157
+00:05:55,493 --> 00:05:57,813
+Um acordo entre vários países congelou
+
+158
+00:05:57,813 --> 00:05:59,753
+as disputas por terra na Antártida.
+
+159
+00:06:00,213 --> 00:06:01,853
+Nenhum deles precisou abrir mão
+
+160
+00:06:01,853 --> 00:06:03,213
+do que já dizia ser seu.
+
+161
+00:06:03,993 --> 00:06:05,413
+Enquanto o acordo valer,
+
+162
+00:06:05,493 --> 00:06:06,733
+nenhum país pode reivindicar
+
+163
+00:06:06,733 --> 00:06:09,133
+uma fatia nova nem ampliar a anterior.
+
+164
+00:06:11,760 --> 00:06:14,060
+O Polo Sul fica em terra firme,
+
+165
+00:06:14,100 --> 00:06:15,500
+no meio da Antártida.
+
+166
+00:06:15,960 --> 00:06:18,580
+Já o Polo Norte fica no meio de um oceano.
+
+167
+00:06:19,200 --> 00:06:21,420
+Se você furasse o gelo no Polo Norte,
+
+168
+00:06:21,600 --> 00:06:23,160
+encontraria água do mar.
+
+169
+00:06:23,560 --> 00:06:25,702
+No Polo Sul, são cerca de dois mil
+
+170
+00:06:25,702 --> 00:06:28,680
+e setecentos metros de gelo até a rocha.
+
+171
+00:06:28,880 --> 00:06:30,720
+Mesmo apoiada em terra firme,
+
+172
+00:06:30,720 --> 00:06:32,200
+essa camada de gelo se move.
+
+173
+00:06:32,380 --> 00:06:35,500
+O que aconteceria se você espetasse um alfinete
+
+174
+00:06:35,500 --> 00:06:37,900
+de verdade no gelo pra marcar o Polo Sul?
+
+175
+00:06:38,760 --> 00:06:40,900
+Um ano depois, o alfinete estaria
+
+176
+00:06:40,900 --> 00:06:42,880
+a uns dez metros do lugar certo.
+
+177
+00:06:43,660 --> 00:06:45,140
+O gelo carrega até os prédios
+
+178
+00:06:45,140 --> 00:06:47,100
+da estação de pesquisa do Polo Sul.
+
+179
+00:06:47,860 --> 00:06:49,320
+Todo primeiro de janeiro,
+
+180
+00:06:49,320 --> 00:06:50,960
+a equipe coloca uma nova marca
+
+181
+00:06:50,960 --> 00:06:52,420
+no lugar exato do polo.
+
+182
+00:06:55,060 --> 00:06:57,380
+E no mar, dá pra marcar o começo
+
+183
+00:06:57,380 --> 00:06:59,480
+do Oceano do Sul com um termômetro?
+
+184
+00:07:00,000 --> 00:07:01,600
+Em dois mil e onze, um navio
+
+185
+00:07:01,600 --> 00:07:04,540
+de pesquisa saiu do Chile rumo à Antártida.
+
+186
+00:07:04,600 --> 00:07:05,860
+Na passagem de Drake,
+
+187
+00:07:06,040 --> 00:07:08,180
+a água da superfície esfriou de repente.
+
+188
+00:07:08,720 --> 00:07:10,700
+Em apenas setenta e quatro quilômetros,
+
+189
+00:07:10,880 --> 00:07:12,140
+a temperatura caiu de cerca
+
+190
+00:07:12,140 --> 00:07:14,100
+de cinco graus pra dois e meio.
+
+191
+00:07:14,420 --> 00:07:17,100
+O navio tinha cruzado a borda da água gelada.
+
+192
+00:07:17,100 --> 00:07:20,020
+Mas, no mapa, o Oceano do Sul começa
+
+193
+00:07:20,020 --> 00:07:22,240
+no círculo dos sessenta graus.
+
+194
+00:07:22,300 --> 00:07:24,347
+Por isso, ainda faltavam quase cento
+
+195
+00:07:24,347 --> 00:07:25,400
+e cinquenta quilômetros
+
+196
+00:07:25,400 --> 00:07:26,850
+pra entrar nesse oceano.
+
+197
+00:07:29,493 --> 00:07:31,693
+O círculo que marca o começo do Oceano
+
+198
+00:07:31,693 --> 00:07:34,413
+do Sul no mapa fica sempre no mesmo lugar.
+
+199
+00:07:34,673 --> 00:07:37,033
+Já a borda da água gelada dá a volta
+
+200
+00:07:37,033 --> 00:07:39,353
+na Antártida passando ora por dentro,
+
+201
+00:07:39,373 --> 00:07:41,153
+ora por fora desse círculo.
+
+202
+00:07:42,173 --> 00:07:43,733
+Entre o trecho mais ao norte
+
+203
+00:07:43,733 --> 00:07:45,573
+e o mais ao sul da borda,
+
+204
+00:07:45,573 --> 00:07:48,033
+a diferença passa de dois mil quilômetros.
+
+205
+00:07:49,173 --> 00:07:50,473
+No sul do Atlântico,
+
+206
+00:07:50,493 --> 00:07:53,013
+a ilha da Geórgia do Sul fica a centenas
+
+207
+00:07:53,013 --> 00:07:54,853
+de quilômetros ao norte do círculo.
+
+208
+00:07:55,543 --> 00:07:58,503
+Mas a borda da água gelada passa ainda
+
+209
+00:07:58,503 --> 00:08:00,403
+mais ao norte, além da ilha.
+
+210
+00:08:01,423 --> 00:08:03,523
+Assim, a Geórgia do Sul fica fora
+
+211
+00:08:03,523 --> 00:08:04,963
+do Oceano do Sul no mapa,
+
+212
+00:08:05,143 --> 00:08:07,283
+mas cercada de água antártica.
+
+213
+00:08:08,183 --> 00:08:09,903
+A borda da água gelada também
+
+214
+00:08:09,903 --> 00:08:11,643
+separa grupos de animais.
+
+215
+00:08:11,683 --> 00:08:12,963
+Um exemplo é o krill,
+
+216
+00:08:13,123 --> 00:08:14,963
+um bichinho parecido com um camarão.
+
+217
+00:08:15,443 --> 00:08:17,643
+Na Geórgia do Sul, ele é o principal
+
+218
+00:08:17,643 --> 00:08:19,403
+alimento dos lobos-marinhos.
+
+219
+00:08:20,203 --> 00:08:22,243
+Certas espécies de krill são comuns
+
+220
+00:08:22,243 --> 00:08:24,503
+de um lado da borda e raras do outro.
+
+221
+00:08:25,163 --> 00:08:28,083
+Em navios de pesquisa, cientistas puxavam krill
+
+222
+00:08:28,083 --> 00:08:30,623
+com redes e, pelo tipo encontrado,
+
+223
+00:08:30,623 --> 00:08:32,463
+sabiam de que lado da borda estavam.
+
+224
+00:08:33,863 --> 00:08:35,203
+Em mil novecentos e cinquenta e três,
+
+225
+00:08:35,583 --> 00:08:37,763
+os mapas apagaram o Oceano do Sul.
+
+226
+00:08:38,523 --> 00:08:40,843
+Hoje, o nome voltou, mas ainda
+
+227
+00:08:40,843 --> 00:08:43,503
+dá pra desenhar o começo dele de dois jeitos.
+
+228
+00:08:44,303 --> 00:08:45,643
+E se o mapa fosse seu,
+
+229
+00:08:45,963 --> 00:08:47,803
+onde você marcaria o começo dele?
+
+230
+00:08:48,643 --> 00:08:50,583
+No círculo a sessenta graus ao sul
+
+231
+00:08:50,583 --> 00:08:53,033
+do Equador ou na borda da água gelada?

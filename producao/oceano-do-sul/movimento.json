@@ -1,0 +1,196 @@
+{
+  "metodo": 1,
+  "fps": 30,
+  "escala": [
+    320,
+    180
+  ],
+  "altura_sem_legendas": 150,
+  "criterio": "Parada visual de 60 quadros na fala. Movimento reinicia ao variar 8 níveis de luminância em 12 pixels.",
+  "quadros_verificados": 16059,
+  "pendentes": [],
+  "rever": [],
+  "completo": true,
+  "capitulos": [
+    {
+      "capitulo": 1,
+      "video_sha256": "1b7c783d9c3c9e38da90336fddc6aa1e8358498e4c8ea71297a798b679759623",
+      "tempo_sha256": "f208be950b752ad33184a130b425133dfe6e8043414a63043ffc44ba40f76135",
+      "quadros": 1491,
+      "maior_parada_s": 0.433,
+      "paradas_locais_s": [],
+      "pausa_s": 1.767,
+      "pausa_delta_medio_max": 0.166,
+      "pausa_pixels_max": 0,
+      "entrada": true,
+      "saida": true,
+      "erro_fades": [
+        0.017,
+        0.014
+      ],
+      "ok": true
+    },
+    {
+      "capitulo": 2,
+      "video_sha256": "43a5ba70a9fa9b393e8789b5f91d6635ac4e24466555a41851a3fe3cdd221430",
+      "tempo_sha256": "7e8f624919a878e7d82cbc7d9d7f0aa688e9aafa3aa5db7f15d15f67208b68ff",
+      "quadros": 1523,
+      "maior_parada_s": 0.1,
+      "paradas_locais_s": [],
+      "pausa_s": 1.767,
+      "pausa_delta_medio_max": 0.2,
+      "pausa_pixels_max": 0,
+      "entrada": true,
+      "saida": true,
+      "erro_fades": [
+        0.042,
+        0.005
+      ],
+      "ok": true
+    },
+    {
+      "capitulo": 3,
+      "video_sha256": "b60632b2328cb9ba30e71ca293d2246c71e9249fbcc1308c51e743969115f836",
+      "tempo_sha256": "955cb025d130d817dcc1ba0a0044609b6697510becd8e52c6f4910936b3f00f9",
+      "quadros": 1689,
+      "maior_parada_s": 0.067,
+      "paradas_locais_s": [],
+      "pausa_s": 1.767,
+      "pausa_delta_medio_max": 0.017,
+      "pausa_pixels_max": 0,
+      "entrada": true,
+      "saida": true,
+      "erro_fades": [
+        0.016,
+        0.012
+      ],
+      "ok": true
+    },
+    {
+      "capitulo": 4,
+      "video_sha256": "9d63b69ce4278c33fc28e0f6593c35bec4771b25ae35e30741f90daa7b5b976e",
+      "tempo_sha256": "cec5c568310e00f400208348c10deb9d186a23c4dfaa324fc7c73518bea4f4b4",
+      "quadros": 1196,
+      "maior_parada_s": 0.067,
+      "paradas_locais_s": [],
+      "pausa_s": 1.767,
+      "pausa_delta_medio_max": 0.196,
+      "pausa_pixels_max": 0,
+      "entrada": true,
+      "saida": true,
+      "erro_fades": [
+        0.037,
+        0.013
+      ],
+      "ok": true
+    },
+    {
+      "capitulo": 5,
+      "video_sha256": "a496b2ad6e69a8c94ba879ac575f021ad97f55458af09e3830ee7dd08e992236",
+      "tempo_sha256": "748cc8d808c8c60e583f5425273bca5ccf2dd5b3db9539b58f5157d314a494ac",
+      "quadros": 2379,
+      "maior_parada_s": 0.167,
+      "paradas_locais_s": [],
+      "pausa_s": 1.767,
+      "pausa_delta_medio_max": 0.168,
+      "pausa_pixels_max": 0,
+      "entrada": true,
+      "saida": true,
+      "erro_fades": [
+        0.042,
+        0.011
+      ],
+      "ok": true
+    },
+    {
+      "capitulo": 6,
+      "video_sha256": "757f7e1d1d7fb2ca51de856c3b9938c8cb0c6a2fe5ae38e3ddab1e503df0ef71",
+      "tempo_sha256": "a02e6b844c06ac96136bb08349e88a439cc4b693ed8d3767acfcfa565dca2c11",
+      "quadros": 1311,
+      "maior_parada_s": 0.033,
+      "paradas_locais_s": [],
+      "pausa_s": 1.767,
+      "pausa_delta_medio_max": 0.151,
+      "pausa_pixels_max": 0,
+      "entrada": true,
+      "saida": true,
+      "erro_fades": [
+        0.024,
+        0.008
+      ],
+      "ok": true
+    },
+    {
+      "capitulo": 7,
+      "video_sha256": "adf35234c16dc637b27bf347844e6d69a45115dfa7778ff290245b2c6c6799c8",
+      "tempo_sha256": "e6a5ac8a3ef15da77b1095ac33bed2dd450ef66e60402a4a4145877098f4e96b",
+      "quadros": 1553,
+      "maior_parada_s": 0.067,
+      "paradas_locais_s": [],
+      "pausa_s": 1.767,
+      "pausa_delta_medio_max": 0.158,
+      "pausa_pixels_max": 0,
+      "entrada": true,
+      "saida": true,
+      "erro_fades": [
+        0.045,
+        0.012
+      ],
+      "ok": true
+    },
+    {
+      "capitulo": 8,
+      "video_sha256": "5afcaffcd87667df4acef68350612491186942cd8e8aa29d323ff4c121b7ca16",
+      "tempo_sha256": "dccf628706e962422c9644a466ba448fe163ded73158e921616f961ef6b01352",
+      "quadros": 1299,
+      "maior_parada_s": 0.1,
+      "paradas_locais_s": [],
+      "pausa_s": 1.767,
+      "pausa_delta_medio_max": 0.176,
+      "pausa_pixels_max": 0,
+      "entrada": true,
+      "saida": true,
+      "erro_fades": [
+        0.013,
+        0.004
+      ],
+      "ok": true
+    },
+    {
+      "capitulo": 9,
+      "video_sha256": "e7cacc70d6aead2a5c49dee31624ede2771a1405fa4f015a689ecf84284eb74f",
+      "tempo_sha256": "2e064f1ce62579fb30df24c8da832ed89789695baa3af271de589dd99d318c19",
+      "quadros": 1033,
+      "maior_parada_s": 0.533,
+      "paradas_locais_s": [],
+      "pausa_s": 1.767,
+      "pausa_delta_medio_max": 0.001,
+      "pausa_pixels_max": 0,
+      "entrada": true,
+      "saida": true,
+      "erro_fades": [
+        0.043,
+        0.025
+      ],
+      "ok": true
+    },
+    {
+      "capitulo": 10,
+      "video_sha256": "bdba4db76f739989f576683bceae4a066c59c8f1fffed2d9dac0d30366b5e852",
+      "tempo_sha256": "d935d7d3581cd662ef5678c45989e0e0c43c59aae5e0d1d83c0979495601ff28",
+      "quadros": 2585,
+      "maior_parada_s": 0.1,
+      "paradas_locais_s": [],
+      "pausa_s": 1.767,
+      "pausa_delta_medio_max": 0.17,
+      "pausa_pixels_max": 0,
+      "entrada": true,
+      "saida": true,
+      "erro_fades": [
+        0.018,
+        0.008
+      ],
+      "ok": true
+    }
+  ]
+}

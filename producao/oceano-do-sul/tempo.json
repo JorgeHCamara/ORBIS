@@ -1,0 +1,874 @@
+{
+  "duration": 49.7,
+  "sentences": [
+    {
+      "start": 0.42,
+      "end": 6.24,
+      "text": "Em mil novecentos e trinta e sete, um livro mostrava onde começava e terminava cada oceano."
+    },
+    {
+      "start": 6.56,
+      "end": 11.68,
+      "text": "Quem fazia mapas e guias de navegação consultava o livro pra saber o nome de cada trecho do mar."
+    },
+    {
+      "start": 12.24,
+      "end": 15.26,
+      "text": "Nele, o Oceano do Sul dava a volta na Antártida."
+    },
+    {
+      "start": 15.94,
+      "end": 20.54,
+      "text": "Na edição de mil novecentos e cinquenta e três, esse nome sumiu da lista de oceanos."
+    },
+    {
+      "start": 20.94,
+      "end": 22.32,
+      "text": "A água continuou no mesmo lugar."
+    },
+    {
+      "start": 22.74,
+      "end": 28.08,
+      "text": "O nome voltou, mas até hoje tem praia que muda de oceano quando você troca de mapa."
+    },
+    {
+      "start": 28.86,
+      "end": 32.7,
+      "text": "No sul da Austrália, tem uma praia onde às vezes aparecem cangurus na areia."
+    },
+    {
+      "start": 33.46,
+      "end": 36.98,
+      "text": "Pelo mapa australiano, basta molhar o pé ali pra entrar no Oceano do Sul."
+    },
+    {
+      "start": 37.56,
+      "end": 41.48,
+      "text": "Agora troque pro mapa internacional, o da organização que cuida desse livro."
+    },
+    {
+      "start": 42.18,
+      "end": 47.213958,
+      "text": "Da mesma praia até o Oceano do Sul são quase dois mil e novecentos quilômetros."
+    }
+  ],
+  "words": [
+    {
+      "start": 0.42,
+      "end": 0.66,
+      "text": "Em"
+    },
+    {
+      "start": 0.66,
+      "end": 0.864595,
+      "text": "mil"
+    },
+    {
+      "start": 0.864595,
+      "end": 1.301619,
+      "text": "novecentos"
+    },
+    {
+      "start": 1.301619,
+      "end": 1.439806,
+      "text": "e"
+    },
+    {
+      "start": 1.439806,
+      "end": 1.744013,
+      "text": "trinta"
+    },
+    {
+      "start": 1.744013,
+      "end": 1.882201,
+      "text": "e"
+    },
+    {
+      "start": 1.882201,
+      "end": 2.12,
+      "text": "sete,"
+    },
+    {
+      "start": 2.54,
+      "end": 2.62,
+      "text": "um"
+    },
+    {
+      "start": 2.62,
+      "end": 2.86,
+      "text": "livro"
+    },
+    {
+      "start": 2.86,
+      "end": 3.46,
+      "text": "mostrava"
+    },
+    {
+      "start": 3.46,
+      "end": 3.82,
+      "text": "onde"
+    },
+    {
+      "start": 3.82,
+      "end": 4.4,
+      "text": "começava"
+    },
+    {
+      "start": 4.4,
+      "end": 4.62,
+      "text": "e"
+    },
+    {
+      "start": 4.62,
+      "end": 5.16,
+      "text": "terminava"
+    },
+    {
+      "start": 5.16,
+      "end": 5.46,
+      "text": "cada"
+    },
+    {
+      "start": 5.46,
+      "end": 6.24,
+      "text": "oceano."
+    },
+    {
+      "start": 6.56,
+      "end": 6.68,
+      "text": "Quem"
+    },
+    {
+      "start": 6.68,
+      "end": 7.06,
+      "text": "fazia"
+    },
+    {
+      "start": 7.06,
+      "end": 7.4,
+      "text": "mapas"
+    },
+    {
+      "start": 7.4,
+      "end": 7.52,
+      "text": "e"
+    },
+    {
+      "start": 7.52,
+      "end": 7.76,
+      "text": "guias"
+    },
+    {
+      "start": 7.76,
+      "end": 7.98,
+      "text": "de"
+    },
+    {
+      "start": 7.98,
+      "end": 8.52,
+      "text": "navegação"
+    },
+    {
+      "start": 8.52,
+      "end": 9.1,
+      "text": "consultava"
+    },
+    {
+      "start": 9.1,
+      "end": 9.22,
+      "text": "o"
+    },
+    {
+      "start": 9.22,
+      "end": 9.46,
+      "text": "livro"
+    },
+    {
+      "start": 9.46,
+      "end": 9.7,
+      "text": "pra"
+    },
+    {
+      "start": 9.7,
+      "end": 9.98,
+      "text": "saber"
+    },
+    {
+      "start": 9.98,
+      "end": 10.16,
+      "text": "o"
+    },
+    {
+      "start": 10.16,
+      "end": 10.32,
+      "text": "nome"
+    },
+    {
+      "start": 10.32,
+      "end": 10.66,
+      "text": "de"
+    },
+    {
+      "start": 10.66,
+      "end": 10.94,
+      "text": "cada"
+    },
+    {
+      "start": 10.94,
+      "end": 11.18,
+      "text": "trecho"
+    },
+    {
+      "start": 11.18,
+      "end": 11.36,
+      "text": "do"
+    },
+    {
+      "start": 11.36,
+      "end": 11.68,
+      "text": "mar."
+    },
+    {
+      "start": 12.24,
+      "end": 12.54,
+      "text": "Nele,"
+    },
+    {
+      "start": 12.76,
+      "end": 12.9,
+      "text": "o"
+    },
+    {
+      "start": 12.9,
+      "end": 13.22,
+      "text": "Oceano"
+    },
+    {
+      "start": 13.22,
+      "end": 13.48,
+      "text": "do"
+    },
+    {
+      "start": 13.48,
+      "end": 13.72,
+      "text": "Sul"
+    },
+    {
+      "start": 13.72,
+      "end": 14.24,
+      "text": "dava"
+    },
+    {
+      "start": 14.24,
+      "end": 14.32,
+      "text": "a"
+    },
+    {
+      "start": 14.32,
+      "end": 14.54,
+      "text": "volta"
+    },
+    {
+      "start": 14.54,
+      "end": 14.72,
+      "text": "na"
+    },
+    {
+      "start": 14.72,
+      "end": 15.26,
+      "text": "Antártida."
+    },
+    {
+      "start": 15.94,
+      "end": 16.04,
+      "text": "Na"
+    },
+    {
+      "start": 16.04,
+      "end": 16.38,
+      "text": "edição"
+    },
+    {
+      "start": 16.38,
+      "end": 16.7,
+      "text": "de"
+    },
+    {
+      "start": 16.7,
+      "end": 16.854796,
+      "text": "mil"
+    },
+    {
+      "start": 16.854796,
+      "end": 17.185448,
+      "text": "novecentos"
+    },
+    {
+      "start": 17.185448,
+      "end": 17.29,
+      "text": "e"
+    },
+    {
+      "start": 17.29,
+      "end": 17.595529,
+      "text": "cinquenta"
+    },
+    {
+      "start": 17.595529,
+      "end": 17.700081,
+      "text": "e"
+    },
+    {
+      "start": 17.700081,
+      "end": 17.88,
+      "text": "três,"
+    },
+    {
+      "start": 18.52,
+      "end": 18.6,
+      "text": "esse"
+    },
+    {
+      "start": 18.6,
+      "end": 18.8,
+      "text": "nome"
+    },
+    {
+      "start": 18.8,
+      "end": 19.34,
+      "text": "sumiu"
+    },
+    {
+      "start": 19.34,
+      "end": 19.48,
+      "text": "da"
+    },
+    {
+      "start": 19.48,
+      "end": 19.7,
+      "text": "lista"
+    },
+    {
+      "start": 19.7,
+      "end": 19.92,
+      "text": "de"
+    },
+    {
+      "start": 19.92,
+      "end": 20.54,
+      "text": "oceanos."
+    },
+    {
+      "start": 20.94,
+      "end": 21.08,
+      "text": "A"
+    },
+    {
+      "start": 21.08,
+      "end": 21.24,
+      "text": "água"
+    },
+    {
+      "start": 21.24,
+      "end": 21.72,
+      "text": "continuou"
+    },
+    {
+      "start": 21.72,
+      "end": 21.86,
+      "text": "no"
+    },
+    {
+      "start": 21.86,
+      "end": 22.02,
+      "text": "mesmo"
+    },
+    {
+      "start": 22.02,
+      "end": 22.32,
+      "text": "lugar."
+    },
+    {
+      "start": 22.74,
+      "end": 23.12,
+      "text": "O"
+    },
+    {
+      "start": 23.12,
+      "end": 23.32,
+      "text": "nome"
+    },
+    {
+      "start": 23.32,
+      "end": 23.88,
+      "text": "voltou,"
+    },
+    {
+      "start": 23.983,
+      "end": 24.45,
+      "text": "mas"
+    },
+    {
+      "start": 24.6,
+      "end": 24.82,
+      "text": "até"
+    },
+    {
+      "start": 24.82,
+      "end": 25.18,
+      "text": "hoje"
+    },
+    {
+      "start": 25.18,
+      "end": 25.46,
+      "text": "tem"
+    },
+    {
+      "start": 25.46,
+      "end": 25.82,
+      "text": "praia"
+    },
+    {
+      "start": 25.82,
+      "end": 26.12,
+      "text": "que"
+    },
+    {
+      "start": 26.12,
+      "end": 26.36,
+      "text": "muda"
+    },
+    {
+      "start": 26.36,
+      "end": 26.56,
+      "text": "de"
+    },
+    {
+      "start": 26.56,
+      "end": 26.92,
+      "text": "oceano"
+    },
+    {
+      "start": 26.92,
+      "end": 27.12,
+      "text": "quando"
+    },
+    {
+      "start": 27.12,
+      "end": 27.46,
+      "text": "você"
+    },
+    {
+      "start": 27.46,
+      "end": 27.68,
+      "text": "troca"
+    },
+    {
+      "start": 27.68,
+      "end": 27.86,
+      "text": "de"
+    },
+    {
+      "start": 27.86,
+      "end": 28.08,
+      "text": "mapa."
+    },
+    {
+      "start": 28.86,
+      "end": 28.96,
+      "text": "No"
+    },
+    {
+      "start": 28.96,
+      "end": 29.16,
+      "text": "sul"
+    },
+    {
+      "start": 29.16,
+      "end": 29.42,
+      "text": "da"
+    },
+    {
+      "start": 29.42,
+      "end": 29.84,
+      "text": "Austrália,"
+    },
+    {
+      "start": 29.84,
+      "end": 30.06,
+      "text": "tem"
+    },
+    {
+      "start": 30.06,
+      "end": 30.26,
+      "text": "uma"
+    },
+    {
+      "start": 30.26,
+      "end": 30.54,
+      "text": "praia"
+    },
+    {
+      "start": 30.54,
+      "end": 30.76,
+      "text": "onde"
+    },
+    {
+      "start": 30.76,
+      "end": 31.02,
+      "text": "às"
+    },
+    {
+      "start": 31.02,
+      "end": 31.3,
+      "text": "vezes"
+    },
+    {
+      "start": 31.3,
+      "end": 31.74,
+      "text": "aparecem"
+    },
+    {
+      "start": 31.74,
+      "end": 32.26,
+      "text": "cangurus"
+    },
+    {
+      "start": 32.26,
+      "end": 32.44,
+      "text": "na"
+    },
+    {
+      "start": 32.44,
+      "end": 32.7,
+      "text": "areia."
+    },
+    {
+      "start": 33.46,
+      "end": 33.62,
+      "text": "Pelo"
+    },
+    {
+      "start": 33.62,
+      "end": 33.8,
+      "text": "mapa"
+    },
+    {
+      "start": 33.8,
+      "end": 34.42,
+      "text": "australiano,"
+    },
+    {
+      "start": 34.8,
+      "end": 34.88,
+      "text": "basta"
+    },
+    {
+      "start": 34.88,
+      "end": 35.2,
+      "text": "molhar"
+    },
+    {
+      "start": 35.2,
+      "end": 35.36,
+      "text": "o"
+    },
+    {
+      "start": 35.36,
+      "end": 35.44,
+      "text": "pé"
+    },
+    {
+      "start": 35.44,
+      "end": 35.68,
+      "text": "ali"
+    },
+    {
+      "start": 35.68,
+      "end": 35.92,
+      "text": "pra"
+    },
+    {
+      "start": 35.92,
+      "end": 36.12,
+      "text": "entrar"
+    },
+    {
+      "start": 36.12,
+      "end": 36.32,
+      "text": "no"
+    },
+    {
+      "start": 36.32,
+      "end": 36.62,
+      "text": "Oceano"
+    },
+    {
+      "start": 36.62,
+      "end": 36.82,
+      "text": "do"
+    },
+    {
+      "start": 36.82,
+      "end": 36.98,
+      "text": "Sul."
+    },
+    {
+      "start": 37.56,
+      "end": 37.84,
+      "text": "Agora"
+    },
+    {
+      "start": 37.96,
+      "end": 38.24,
+      "text": "troque"
+    },
+    {
+      "start": 38.24,
+      "end": 38.5,
+      "text": "pro"
+    },
+    {
+      "start": 38.5,
+      "end": 38.66,
+      "text": "mapa"
+    },
+    {
+      "start": 38.66,
+      "end": 39.32,
+      "text": "internacional,"
+    },
+    {
+      "start": 39.76,
+      "end": 39.86,
+      "text": "o"
+    },
+    {
+      "start": 39.86,
+      "end": 40.02,
+      "text": "da"
+    },
+    {
+      "start": 40.02,
+      "end": 40.54,
+      "text": "organização"
+    },
+    {
+      "start": 40.54,
+      "end": 40.76,
+      "text": "que"
+    },
+    {
+      "start": 40.76,
+      "end": 40.96,
+      "text": "cuida"
+    },
+    {
+      "start": 40.96,
+      "end": 41.18,
+      "text": "desse"
+    },
+    {
+      "start": 41.18,
+      "end": 41.48,
+      "text": "livro."
+    },
+    {
+      "start": 42.18,
+      "end": 42.4,
+      "text": "Da"
+    },
+    {
+      "start": 42.4,
+      "end": 42.76,
+      "text": "mesma"
+    },
+    {
+      "start": 42.76,
+      "end": 43.24,
+      "text": "praia"
+    },
+    {
+      "start": 43.24,
+      "end": 43.42,
+      "text": "até"
+    },
+    {
+      "start": 43.42,
+      "end": 43.68,
+      "text": "o"
+    },
+    {
+      "start": 43.68,
+      "end": 44.0,
+      "text": "Oceano"
+    },
+    {
+      "start": 44.0,
+      "end": 44.28,
+      "text": "do"
+    },
+    {
+      "start": 44.28,
+      "end": 44.4,
+      "text": "Sul"
+    },
+    {
+      "start": 44.74,
+      "end": 45.04,
+      "text": "são"
+    },
+    {
+      "start": 45.04,
+      "end": 45.58,
+      "text": "quase"
+    },
+    {
+      "start": 45.58,
+      "end": 45.804338,
+      "text": "dois"
+    },
+    {
+      "start": 45.804338,
+      "end": 45.997351,
+      "text": "mil"
+    },
+    {
+      "start": 45.997351,
+      "end": 46.127716,
+      "text": "e"
+    },
+    {
+      "start": 46.127716,
+      "end": 46.54,
+      "text": "novecentos"
+    },
+    {
+      "start": 46.54,
+      "end": 47.213958,
+      "text": "quilômetros."
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.36,
+      "end": 2.32,
+      "text": "Em mil novecentos e trinta e sete,"
+    },
+    {
+      "start": 2.48,
+      "end": 4.4,
+      "text": "um livro mostrava onde começava"
+    },
+    {
+      "start": 4.4,
+      "end": 6.44,
+      "text": "e terminava cada oceano."
+    },
+    {
+      "start": 6.5,
+      "end": 8.52,
+      "text": "Quem fazia mapas e guias de navegação"
+    },
+    {
+      "start": 8.52,
+      "end": 9.98,
+      "text": "consultava o livro pra saber"
+    },
+    {
+      "start": 9.98,
+      "end": 11.88,
+      "text": "o nome de cada trecho do mar."
+    },
+    {
+      "start": 12.18,
+      "end": 13.72,
+      "text": "Nele, o Oceano do Sul"
+    },
+    {
+      "start": 13.72,
+      "end": 15.46,
+      "text": "dava a volta na Antártida."
+    },
+    {
+      "start": 15.88,
+      "end": 18.08,
+      "text": "Na edição de mil novecentos e cinquenta e três,"
+    },
+    {
+      "start": 18.46,
+      "end": 20.74,
+      "text": "esse nome sumiu da lista de oceanos."
+    },
+    {
+      "start": 20.88,
+      "end": 22.52,
+      "text": "A água continuou no mesmo lugar."
+    },
+    {
+      "start": 22.68,
+      "end": 25.18,
+      "text": "O nome voltou, mas até hoje"
+    },
+    {
+      "start": 25.18,
+      "end": 26.92,
+      "text": "tem praia que muda de oceano"
+    },
+    {
+      "start": 26.92,
+      "end": 28.28,
+      "text": "quando você troca de mapa."
+    },
+    {
+      "start": 28.8,
+      "end": 29.84,
+      "text": "No sul da Austrália,"
+    },
+    {
+      "start": 29.84,
+      "end": 31.3,
+      "text": "tem uma praia onde às vezes"
+    },
+    {
+      "start": 31.3,
+      "end": 32.9,
+      "text": "aparecem cangurus na areia."
+    },
+    {
+      "start": 33.4,
+      "end": 34.62,
+      "text": "Pelo mapa australiano,"
+    },
+    {
+      "start": 34.74,
+      "end": 35.68,
+      "text": "basta molhar o pé ali"
+    },
+    {
+      "start": 35.68,
+      "end": 37.18,
+      "text": "pra entrar no Oceano do Sul."
+    },
+    {
+      "start": 37.5,
+      "end": 39.52,
+      "text": "Agora troque pro mapa internacional,"
+    },
+    {
+      "start": 39.7,
+      "end": 41.68,
+      "text": "o da organização que cuida desse livro."
+    },
+    {
+      "start": 42.12,
+      "end": 44.6,
+      "text": "Da mesma praia até o Oceano do Sul"
+    },
+    {
+      "start": 44.68,
+      "end": 47.414,
+      "text": "são quase dois mil e novecentos quilômetros."
+    }
+  ]
+}

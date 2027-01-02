@@ -1,0 +1,27 @@
+{
+  "original": "6fed54f4d36c47fbd1634ddef90206c2ecf3f31735369cb5f66a58dabd197c42",
+  "replacement": "cb271881a1e7a62f0832851acd220bdfdd4cb3af2db7c3abc29b08d887fc5755",
+  "voice": "voice_3h1dmgpmtylt",
+  "model": "gemini-3.8-flash-tts",
+  "text": "Do sul do Chile, navios da Marinha do Brasil atravessam essa corrente até a ilha Rei George.\n\nArgentina, Chile e Reino Unido dizem que essa mesma ilha é deles.\n\nO Brasil mantém ali a estação de pesquisa Comandante Ferraz.\n\nMas o Brasil não reivindica a ilha nem qualquer outra parte da Antártida.\n\nAo todo, sete países reivindicam terras na Antártida.\n\nEssas áreas do continente parecem fatias de pizza que vão se estreitando na direção do Polo Sul.\n\nDo lado do Pacífico, sobra um pedaço do continente que nenhum país diz ser seu.\n\nUm acordo entre vários países congelou as disputas por terra na Antártida.\n\nNenhum deles precisou abrir mão do que já dizia ser seu.\n\nEnquanto o acordo valer, nenhum país pode reivindicar uma fatia nova nem ampliar a anterior.",
+  "splices": [
+    {
+      "sentence": 6,
+      "text": "Essas áreas do continente parecem fatias de pizza que vão se estreitando na direção do Polo Sul.",
+      "old": [
+        575520,
+        710400
+      ],
+      "source": [
+        302160,
+        442800
+      ],
+      "gain_db": 1.68,
+      "samples": 140640,
+      "wpm": 174.06,
+      "original_speed": true
+    }
+  ],
+  "transition": 432,
+  "sha256": "05cd64089bd3a93dbed4a13cf7b8b2d9a41f70800dae76bd9b349c52aa3dac49"
+}
